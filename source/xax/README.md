@@ -1,7 +1,11 @@
-Current canonical source is release 1.4.0/code 165 plus [Music 9.47.52 fixes](transactions/music-fixes-20261130/README.md)
+Current canonical source is release **1.4.1/code 166** (store SHA-256
+`38d2af8557c44cfb52494ce0a810a61d2d7be5c2baff948b80a6352a47cf3423`): the Music 9.47.52 fixes below with 1.4.1
+version strings. [Version transactions](transactions/release-1.4.1/README.md).
+
+Previously the canonical source was release 1.4.0/code 165 plus [Music 9.47.52 fixes](transactions/music-fixes-20261130/README.md)
 (store SHA-256 `97c3c899069b8e75fd07df17d2e594586d243f339ab3d41d05b04d9b60edfa7f`): kids-policy discovery
 without the removed experiment literal, Music settings that apply without a restart, and the release signing
-identity moved to the key shared with TwitterHideAds (`1218cf62…`). Still versionCode 165; bump it before release.
+identity moved to the key shared with TwitterHideAds (`1218cf62…`).
 
 Previously the canonical source was release **1.4.0/code 165** (store SHA-256
 `955e18b9e59c99330c2f5b2bfef1bcf0e99df3becda16bfca10f690311e43205`): build 164 with 1.4.0 version strings.

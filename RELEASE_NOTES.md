@@ -1,3 +1,51 @@
+# YouTube Hide Ads v1.4.1
+
+## What's new since 1.4.0
+
+- **YouTube Music 9.47.52: background playback works again.** Music removed the value the module used to find its
+  kids-policy check; the module now finds that check another way.
+- **Music settings apply without a restart.** After you change a switch, Music's main screen is rebuilt once when you
+  go back to it (for example, the Upgrade tab appears or disappears at once).
+
+### New signing key: reinstall required
+
+1.4.1 is signed with a new key (certificate SHA-256 `1218cf62…4c0f`, shared with TwitterHideAds). Android cannot
+update 1.4.0 or older in place:
+
+1. Uninstall YouTube Hide Ads.
+2. Install this APK.
+3. In Vector or LSPosed enable the module again for `com.google.android.youtube` and, for Music,
+   `com.google.android.apps.youtube.music`, then force-stop and reopen the apps.
+
+Your settings stay, because they are stored in YouTube and YouTube Music.
+
+### Known issues
+
+- SponsorBlock, Return YouTube Dislike and DeArrow are YouTube only.
+- Downloads: private, paid, DRM or restricted videos are not supported; an export stops if the app is closed.
+- AdGuard and similar apps with a system HTTPS certificate stop SponsorBlock, dislikes, Audio/Video search and the
+  update check from connecting. [Details](README.md#sponsorblock-or-update-check-never-connects).
+- New strings are English only.
+
+### Verified
+
+Pixel 8 Pro, Android 17, Vector, YouTube Music 9.47.52 and YouTube 21.45.88, on a development build of the same code
+(versionCode 165): Music startup checks passed and every hook installed, a track kept playing at Home and with the
+screen off, the Upgrade tab followed the Premium switch without a restart, and YouTube's startup self-checks passed.
+[Checks](evidence/music_947_20261130/README.md). The 1.4.1 version transactions change only version strings, the
+update-check constant and the module record.
+
+Other app versions, devices and 32-bit/x86 ABIs are not certified. The APK is arm64-v8a only.
+
+### Version metadata
+
+- Version name: `1.4.1`
+- Android version code: `166`
+- Package: `io.github.mrxsin.youtubehideads`
+- Git tag: `v1.4.1`
+- APK filename: `YouTubeHideAds-v1.4.1.apk`
+- Signing certificate SHA-256: `1218cf622afdf8ecec0d46b7a13b6377013d865ec7dc86303098a27a065e4c0f`
+
 # YouTube Hide Ads v1.4.0
 
 ## What's new since 1.3.0

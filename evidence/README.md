@@ -1,6 +1,6 @@
 # Evidence index
 
-The canonical source is release **1.4.0, versionCode 165**, which is also the latest release
+The canonical source is release **1.4.1, versionCode 166**. The latest published release is **1.4.0, versionCode 165**
 (`io.github.mrxsin.youtubehideads`). Dated
 directories are immutable measurements of their named builds; their prose may say canonical/installed
 relative to that session. Those statements do not identify today's source store or APK. Preserve
@@ -8,7 +8,7 @@ original hashes, screenshots, logs and measurements when documentation changes.
 
 | Session | Builds and scope |
 | --- | --- |
-| [Music 9.47.52](music_947_20261130/README.md) | Unreleased source after 165: kids-policy discovery fix, Music live settings and the new signing key; before/after Music startup, screen-off playback, live Upgrade-tab toggle, YouTube startup regression |
+| [Music 9.47.52](music_947_20261130/README.md) | 1.4.1 (166) code, measured on a versionCode 165 development APK: kids-policy discovery fix, Music live settings and the new signing key; before/after Music startup, screen-off playback, live Upgrade-tab toggle, YouTube startup regression |
 | [Release 1.4.0](release_1_4_0_20261118/README.md) | 165. Version transactions, release-signed APK installed over 1.3.0, YouTube and Music startup and video-open checks |
 | [Hot-path fixes](perf_20261118/README.md) | 164. Progress-hook null guard, hot-path regex and resource-lookup removal in YouTube and Music, before/after device profiles, latest XAX reproduction |
 | [Music audio playback](music_audio_20261118/README.md) | 163. Native replay, both queue transitions, exclusive-audio hooks, negative controls and YouTube regression |

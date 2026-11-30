@@ -1,6 +1,9 @@
 # Build
 
-Unreleased source after 1.4.0 changes the signing identity to certificate `1218cf62…`, the key shared with
+Release **1.4.1 (versionCode 166)** applies seven [version transactions](../source/xax/transactions/release-1.4.1/README.md)
+to the Music 9.47.52 source below, with the branding archive rebuilt for versionName 1.4.1.
+
+The source after 1.4.0 changes the signing identity to certificate `1218cf62…`, the key shared with
 TwitterHideAds, and documents how a build snapshot and the inputs are made:
 [transactions](../source/xax/transactions/music-fixes-20261130/README.md). Users of 1.4.0 or older must uninstall
 before installing a build signed with it.
