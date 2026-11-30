@@ -8,7 +8,7 @@ module and shared settings scaffold as Music ad hiding. No Music APK is patched.
 Open **Account → Settings → YouTube Hide Ads → Settings → Player controls → Background playback**.
 The independent switch defaults on, matching YouTube. It uses `background_playback` in Music's own
 `youtubehideads` preference file. Changing it does not change YouTube's preference or depend on
-Hide ads. Restart Music after changing the switch because Music can cache capabilities. Clearing
+Hide ads. The switch is read on every eligible call. After a change, Music's main screen is recreated the next time it resumes (see [live settings](MUSIC_ADS.md#live-settings)); a playback session Music had already classified can keep its state until the next track. Clearing
 the preference through the existing preference lifecycle restores the on default; this increment
 does not add a Music reset control.
 
@@ -26,7 +26,7 @@ YouTube's player-context observer and its background installers remain specific 
 | Role | Structural contract | Authorized action |
 | --- | --- | --- |
 | Eligibility | Unique `ZL` shorty, the upstream nine-opcode sequence and integer protobuf discriminator `64657230`; reflection requires public static and a reference parameter | Keep native true; replace native false with true only for a non-null argument and validated Music Context |
-| Kids policy | Unique `VILZ` shorty and long experiment anchor `45638079`; reflection requires public final instance and an enum second parameter | Skip this controller only for a non-null receiver and enum argument with validated Music Context |
+| Kids policy | Unique `VILZ` shorty whose body invokes a method of the public `WatchWhileLayout` class (replaces the experiment anchor `45638079`, absent from Music 9.47.52); reflection requires public final instance and an enum second parameter | Skip this controller only for a non-null receiver and enum argument with validated Music Context |
 
 Both roles must resolve uniquely and pass reflection checks before installation. Their direct callers
 are deoptimized through the existing bounded helper (at most 128 per role), and deoptimization of

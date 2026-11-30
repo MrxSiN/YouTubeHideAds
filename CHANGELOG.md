@@ -1,5 +1,19 @@
 # Changelog
 
+## 1.4.1 — 2026-11-30 (versionCode 166)
+
+- Music 9.47.52: background playback works again. The kids-policy lookup no longer needs the
+  experiment number Music removed; it now matches the method that calls `WatchWhileLayout`.
+- Music settings apply without restarting Music. After a switch changes, Music's main screen is
+  rebuilt once when you return to it (for example, the Upgrade tab appears or disappears at once).
+- **New signing key.** Releases are now signed with the key shared with TwitterHideAds
+  (`1218cf62…`). Android cannot update 1.4.0 or older in place: uninstall the module, install the
+  new APK, then enable it again in Vector for YouTube and YouTube Music. Your settings stay, because
+  they are stored in YouTube and YouTube Music.
+- Version strings, the update-check version (1004001) and the branding archive move to 1.4.1 through seven
+  [version transactions](source/xax/transactions/release-1.4.1/README.md).
+- [Evidence](evidence/music_947_20261130/README.md).
+
 ## 1.4.0 — 2026-11-18 (versionCode 165)
 
 Release of development builds 158-164: YouTube Music support (ads, Premium promotions, background playback,
