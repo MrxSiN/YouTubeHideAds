@@ -32,7 +32,8 @@ Your settings stay, because they are stored in YouTube and YouTube Music.
 Pixel 8 Pro, Android 17, Vector, YouTube Music 9.47.52 and YouTube 21.45.88, on a development build of the same code
 (versionCode 165): Music startup checks passed and every hook installed, a track kept playing at Home and with the
 screen off, the Upgrade tab followed the Premium switch without a restart, and YouTube's startup self-checks passed.
-[Checks](evidence/music_947_20261130/README.md). The 1.4.1 version transactions change only version strings, the
+This APK then installed as an update and passed YouTube and Music startup checks.
+[Release checks](evidence/release_1_4_1_20261130/README.md) · [feature checks](evidence/music_947_20261130/README.md). The 1.4.1 version transactions change only version strings, the
 update-check constant and the module record.
 
 Other app versions, devices and 32-bit/x86 ABIs are not certified. The APK is arm64-v8a only.
@@ -44,6 +45,7 @@ Other app versions, devices and 32-bit/x86 ABIs are not certified. The APK is ar
 - Package: `io.github.mrxsin.youtubehideads`
 - Git tag: `v1.4.1`
 - APK filename: `YouTubeHideAds-v1.4.1.apk`
+- APK SHA-256: `3f513905ca239254ed96e82fb9298f4ee5fee1178a8d515e5628ed954e9a0398`
 - Signing certificate SHA-256: `1218cf622afdf8ecec0d46b7a13b6377013d865ec7dc86303098a27a065e4c0f`
 
 # YouTube Hide Ads v1.4.0
