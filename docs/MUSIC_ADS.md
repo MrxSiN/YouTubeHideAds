@@ -58,6 +58,15 @@ The existing dialog holder supplies only its page stack and dialog bookkeeping i
 scaffold runs the SponsorBlock color-picker checks in YouTube only; Music does not initialize
 SponsorBlock playback or networking to display its ad settings.
 
+## Live settings
+
+Music's switches apply without restarting Music. Every switch row commits its preference, republishes
+the BF snapshot and sets `music_reload_pending` in the same `youtubehideads` preferences. The
+background, exclusive audio and Audio/Video gates already read their saved switch on each call.
+The existing MusicActivity resume callback runs after `onResume`; when the flag is set it clears it and
+calls `Activity.recreate()` once, so Upgrade-tab, navigation and other surfaces Music built earlier are
+rebuilt with the new values. Playback continues in Music's service. YouTube never reads the flag.
+
 ## Reference and scope
 
 Behavior was checked against Morphe commit

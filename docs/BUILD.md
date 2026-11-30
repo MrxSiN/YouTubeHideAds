@@ -1,5 +1,10 @@
 # Build
 
+Unreleased source after 1.4.0 changes the signing identity to certificate `1218cf62…`, the key shared with
+TwitterHideAds, and documents how a build snapshot and the inputs are made:
+[transactions](../source/xax/transactions/music-fixes-20261130/README.md). Users of 1.4.0 or older must uninstall
+before installing a build signed with it.
+
 Release **1.4.0 (versionCode 165)** applies seven [version transactions](../source/xax/transactions/release-1.4.0/manifest.json)
 to build 164 and is built the same way as build 164 below, with the branding archive rebuilt for versionName 1.4.0.
 [Release record](../evidence/release_1_4_0_20261118/README.md).

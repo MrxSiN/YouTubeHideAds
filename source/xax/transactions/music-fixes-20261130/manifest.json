@@ -1,0 +1,51 @@
+{
+  "schema": "youtubehideads-native-transactions-v1",
+  "baseline_commit": "05f2ed42f6a93aa86bc8cd1555aabab958d5f013",
+  "baseline_source_sha256": "955e18b9e59c99330c2f5b2bfef1bcf0e99df3becda16bfca10f690311e43205",
+  "toolchains": "../../../../toolchains.json",
+  "stages": [
+    {
+      "transaction": "00-kids-discovery.batch",
+      "sha256": "83afe4b74e031dd6dfe3f31615e42bee3bb2cab3891a5617b9e88d2fd2641fb8",
+      "input_root": "c3369a31da0d8a9cb6ed83f978cd73f3a73b65e4551c6accaed5a3ed0a5f5bdf",
+      "output_root": "0c0c101e9d77fac14a8f06055c750b45a3a65fbf5b905788e3d637d8c38ab8db",
+      "output_sha256": "59e9d288d9caa398fb8a7f83440ee8d9045f45b3ab11adcbcbc63ff00bd456a3",
+      "verification": "EXECUTED"
+    },
+    {
+      "transaction": "01-toggle-reload-flag.batch",
+      "sha256": "23745ef43a1fa388e7b71ebb02f647e3c025f198e30a8c99b312fb049464f8a5",
+      "input_root": "0c0c101e9d77fac14a8f06055c750b45a3a65fbf5b905788e3d637d8c38ab8db",
+      "output_root": "4669fd0e52b76a93f51e2b960e759de5062f2c9748cdb3a691b096823eb9a96f",
+      "output_sha256": "5e40d92d6b08fec49d0d00f45aafcd9aa10a7c8ad5c2f8e42127cf1372289204",
+      "verification": "EXECUTED"
+    },
+    {
+      "transaction": "02-music-activity-reload.batch",
+      "sha256": "f9ff566d2a4fb6b64f7866b69b8b66ce98012686154d596b50343954bd55bc9d",
+      "input_root": "4669fd0e52b76a93f51e2b960e759de5062f2c9748cdb3a691b096823eb9a96f",
+      "output_root": "5dee3e27afbbf2765920b2c0e6e5ca18713263a257b1bc0cc584a499512594ad",
+      "output_sha256": "a281f84d1aebf5962f5fdd9054e4d9f5cf2444a5377074bc7312344b70ad3910",
+      "verification": "EXECUTED"
+    },
+    {
+      "transaction": "03-signing-key.edit",
+      "sha256": "60495d2548a3ee6ac79606a516417a0c933d95f8793f30d733b7990045f6eda2",
+      "input_root": "5dee3e27afbbf2765920b2c0e6e5ca18713263a257b1bc0cc584a499512594ad",
+      "output_root": "f4b08d5b4c250c90926bbc9e3dd3b3db9f2e677dab45da194fc60ea00cf4c118",
+      "output_sha256": "607aae03255927f80fe0588a11fded223336a7c0ab38d0d05c5dcf289e1cf008",
+      "verification": "EXECUTED"
+    },
+    {
+      "transaction": "04-music-toggle-reload-flag.batch",
+      "sha256": "bd7cc1cce724575bfbd69e928f12a0449e243f0aa469d07170a6919d5aa36165",
+      "input_root": "f4b08d5b4c250c90926bbc9e3dd3b3db9f2e677dab45da194fc60ea00cf4c118",
+      "output_root": "aca322e8eda6d388cb75488fc5feb0bc98094cce72cc9dc24925f6a30e28b238",
+      "output_sha256": "97c3c899069b8e75fd07df17d2e594586d243f339ab3d41d05b04d9b60edfa7f",
+      "verification": "EXECUTED"
+    }
+  ],
+  "final_root": "aca322e8eda6d388cb75488fc5feb0bc98094cce72cc9dc24925f6a30e28b238",
+  "final_source_sha256": "97c3c899069b8e75fd07df17d2e594586d243f339ab3d41d05b04d9b60edfa7f",
+  "XAX_REQUIRE_NATIVE": "1"
+}
