@@ -1,0 +1,49 @@
+--------- beginning of main
+12-02 00:34:42.594 I/YouTubeHideAds(20191): Music background playback self-check passed (12 cases)
+12-02 00:34:42.933 I/YouTubeHideAds(20191): Background playback candidates: [public static boolean aakx.k(amda)]
+12-02 00:34:43.127 I/YouTubeHideAds(20191): Background playback candidates: [public final void jlr.c(int, hux, boolean)]
+12-02 00:34:43.164 I/YouTubeHideAds(20191): Music background playback hooks installed (eligibility, kids policy)
+12-02 00:34:43.165 I/YouTubeHideAds(20191): Music Premium UI self-check passed (15 cases)
+12-02 00:34:43.407 I/YouTubeHideAds(20191): Music Premium role account: Livc;->l()V
+12-02 00:34:43.408 I/YouTubeHideAds(20191): Music Premium role membership: Laiak;->aj()Ljava/lang/CharSequence;
+12-02 00:34:43.408 I/YouTubeHideAds(20191): Music Premium role floating layout: Lcom/google/android/apps/youtube/music/activities/MusicActivity;->d()Landroid/view/View;
+12-02 00:34:43.410 I/YouTubeHideAds(20191): Music Premium role navigation enum converter: Lalqo;->a(I)Lalqo;
+12-02 00:34:43.514 I/YouTubeHideAds(20191): Music Premium role navigation: Lhic;->a(Ljava/lang/Object;)V
+12-02 00:34:43.680 I/YouTubeHideAds(20191): Music Premium UI hooks installed (account, membership, Upgrade tab, mealbar)
+12-02 00:34:43.680 I/YouTubeHideAds(20191): Music audio policy/scope self-check passed (12 cases)
+12-02 00:34:43.868 I/YouTubeHideAds(20191): Music exclusive audio hooks installed (capability, scoped external restriction)
+12-02 00:34:43.908 I/YouTubeHideAds(20191): Music Audio/Video counterpart self-check passed (39 cases)
+12-02 00:34:43.963 I/YouTubeHideAds(20191): Music Audio/Video queue discovery accepted: enqueue
+12-02 00:34:43.969 I/YouTubeHideAds(20191): Music Audio/Video queue discovery accepted: storage
+12-02 00:34:43.973 I/YouTubeHideAds(20191): Music Audio/Video queue discovery accepted: index and displays
+12-02 00:34:43.987 I/YouTubeHideAds(20191): Music Audio/Video queue discovery accepted: remover
+12-02 00:34:43.990 I/YouTubeHideAds(20191): Music Audio/Video queue discovery accepted: ID, executor and constructor
+12-02 00:34:43.992 I/YouTubeHideAds(20191): Music Audio/Video queue discovery accepted: deoptimization
+12-02 00:34:43.994 I/YouTubeHideAds(20191): Music Audio/Video queue roles installed
+12-02 00:34:43.998 I/YouTubeHideAds(20191): Music Audio/Video Activity dispatcher installed
+12-02 00:34:44.000 I/YouTubeHideAds(20191): Downloads protocol self-check passed (12 cases)
+12-02 00:34:44.049 I/YouTubeHideAds(20191): Downloads command hook installed
+12-02 00:34:44.101 I/YouTubeHideAds(20191): Downloads offlineability hook installed
+12-02 00:34:44.179 I/YouTubeHideAds(20191): Downloads host protobuf parser resolved
+12-02 00:34:44.185 I/YouTubeHideAds(20191): Downloads offline response hook installed
+12-02 00:34:44.189 I/YouTubeHideAds(20191): Music download current-track hook installed
+12-02 00:34:44.236 I/YouTubeHideAds(20191): Downloads policy refresh hooks installed
+12-02 00:34:44.259 I/YouTubeHideAds(20191): Downloads plain-stream request hook installed
+12-02 00:34:44.309 I/YouTubeHideAds(20191): Downloads activity command router installed
+12-02 00:34:44.310 I/YouTubeHideAds(20191): Music welcome offer self-check passed (12 cases)
+12-02 00:34:44.354 I/YouTubeHideAds(20191): Music welcome offer binding: Lsrd;->d(Lammz;)V
+12-02 00:34:44.361 I/YouTubeHideAds(20191): Music welcome offer hook installed
+12-02 00:34:44.371 I/YouTubeHideAds(20191): Music ad self-check passed (26 cases)
+12-02 00:34:44.426 I/YouTubeHideAds(20191): Playables typed element serializer resolved
+12-02 00:34:44.503 I/YouTubeHideAds(20191): Ad component hook installed
+12-02 00:34:44.548 I/YouTubeHideAds(20191): Fullscreen dialog hook installed
+12-02 00:34:44.609 I/YouTubeHideAds(20191): Music video ad activation hook installed
+12-02 00:34:44.609 I/YouTubeHideAds(20191): Music ad hook discovery finished
+12-02 00:34:44.689 I/YouTubeHideAds(20191): Settings lifecycle hook installed
+12-02 00:34:44.691 I/YouTubeHideAds(20191): Music settings root page hook installed
+12-02 00:34:44.774 I/YouTubeHideAds(20191): Music application ad snapshot: [1, 1, 1, 1, 1, 1, 1, 1, 1]
+12-02 00:34:45.137 I/YouTubeHideAds(20191): Music exclusive audio authorized: audio-only capability
+12-02 00:34:45.662 I/YouTubeHideAds(20191): Music Audio/Video queue captured
+12-02 00:34:46.012 I/YouTubeHideAds(20191): Music Audio/Video Activity resume callback received
+12-02 00:34:46.013 I/YouTubeHideAds(20191): Music Audio/Video Music Activity matched
+12-02 00:34:46.590 I/YouTubeHideAds(20191): Music Premium UI hidden: Upgrade tab

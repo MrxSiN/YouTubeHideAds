@@ -1,4 +1,8 @@
-Current canonical source is release 1.4.1 plus [YouTube 21.47.483 fixes and Music settings UI](transactions/youtube-21.47-20261201/README.md)
+Current canonical source is release **1.4.2/code 167** (store SHA-256
+`9ea0f476f9e951b724d0a914e3f525477a43b35d08b53f8bb74e678df98c9dcc`): the YouTube 21.47 fixes below with 1.4.2
+version strings. [Version transactions](transactions/release-1.4.2/README.md).
+
+Previously the canonical source was release 1.4.1 plus [YouTube 21.47.483 fixes and Music settings UI](transactions/youtube-21.47-20261201/README.md)
 (store SHA-256 `7ff724be31e50699cf9f568095bc1815c79ed02eda28293a16fd4759cac7b06f`): a second kids-policy fingerprint for
 background playback, a second offline player-response anchor for downloads, a Music Settings entry that aligns with
 Music's rows and survives sub-page navigation, and Music colors and insets on the module page. Development builds tested
