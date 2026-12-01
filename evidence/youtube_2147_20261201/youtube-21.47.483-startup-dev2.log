@@ -1,0 +1,77 @@
+--------- beginning of main
+I/YouTubeHideAds( 7937): Playables self-check (16 cases)=true
+I/YouTubeHideAds( 7937): Playables complete self-check (24 cases)=true
+I/YouTubeHideAds( 7937): Player swipe self-check (28 cases)=true
+I/YouTubeHideAds( 7937): Feed content self-check (72 cases)=true
+I/YouTubeHideAds( 7937): Downloads protocol self-check passed (12 cases)
+I/YouTubeHideAds( 7937): Downloads command hook installed
+I/YouTubeHideAds( 7937): Downloads offlineability hook installed
+I/YouTubeHideAds( 7937): Downloads host protobuf parser resolved
+I/YouTubeHideAds( 7937): Downloads offline response hook installed
+I/YouTubeHideAds( 7937): Music download current-track hook installed
+I/YouTubeHideAds( 7937): Downloads policy refresh hooks installed
+I/YouTubeHideAds( 7937): Downloads plain-stream request hook installed
+I/YouTubeHideAds( 7937): Downloads plain-stream request hook installed
+I/YouTubeHideAds( 7937): Downloads activity command router installed
+I/YouTubeHideAds( 7937): YouTube Premium header hook installed
+I/YouTubeHideAds( 7937): SponsorBlock seekbar constructor candidates=1
+I/YouTubeHideAds( 7937): SponsorBlock seekbar draw candidates=1
+I/YouTubeHideAds( 7937): SponsorBlock seekbar rectangle candidates=1
+I/YouTubeHideAds( 7937): SponsorBlock seekbar Canvas hook installed with typed rectangle
+I/YouTubeHideAds( 7937): Background playback player observer installed at startup
+I/YouTubeHideAds( 7937): Ad policy self-check passed (70 cases)
+I/YouTubeHideAds( 7937): Video ad activation hook installed
+I/YouTubeHideAds( 7937): Player ad layout hook installed
+I/YouTubeHideAds( 7937): Ad component hook installed
+I/YouTubeHideAds( 7937): Premium offer hook installed
+I/YouTubeHideAds( 7937): Fullscreen dialog hook installed
+I/YouTubeHideAds( 7937): Typed engagement panel identifier resolved
+I/YouTubeHideAds( 7937): Engagement ad panel hook installed
+I/YouTubeHideAds( 7937): SponsorBlock self-check passed (277 cases)
+I/YouTubeHideAds( 7937): SponsorBlock network self-check (18 cases)=true
+I/YouTubeHideAds( 7937): SponsorBlock controls self-check (20 cases)=true
+I/YouTubeHideAds( 7937): SponsorBlock integration self-check (67 cases)=true
+I/YouTubeHideAds( 7937): SponsorBlock player hook installed
+I/YouTubeHideAds( 7937): Player seek source: SEEK_SOURCE_UNKNOWN
+I/YouTubeHideAds( 7937): Player video ID and seek bridge resolved
+I/YouTubeHideAds( 7937): Player duration and active-generation bridge resolved
+I/YouTubeHideAds( 7937): Shorts ad selection hook installed
+I/YouTubeHideAds( 7937): Ad hook discovery finished
+I/YouTubeHideAds( 7937): Shorts feed removal hooks installed (paired, insert, response, restore, seed)
+I/YouTubeHideAds( 7937): Playables typed element serializer resolved
+I/YouTubeHideAds( 7937): Fullscreen swipe state hook installed; touch binds to the actual player Activity
+I/YouTubeHideAds( 7937): Feed context bindings resolved height=d touch=k
+I/YouTubeHideAds( 7937): AI/audio self-check (60 cases)=true
+I/YouTubeHideAds( 7937): Original audio hook installed: public final void asdb.a(apgk)
+I/YouTubeHideAds( 7937): Playback speed hook installed
+I/YouTubeHideAds( 7937): Captions hook installed: public final void atbk.n(aror)
+I/YouTubeHideAds( 7937): Return YouTube Dislike ready
+I/YouTubeHideAds( 7937): Speed button hook installed
+I/YouTubeHideAds( 7937): Loop video hook installed
+I/YouTubeHideAds( 7937): Tap to seek hook installed
+I/YouTubeHideAds( 7937): Default video quality hooks installed
+I/YouTubeHideAds( 7937): DeArrow thumbnail hook installed
+I/YouTubeHideAds( 7937): Settings lifecycle hook installed
+I/YouTubeHideAds( 7937): Downloads command context captured
+I/YouTubeHideAds( 7937): Downloads resolver callback active
+I/YouTubeHideAds( 7937): Background playback self-check (28 cases)=true
+I/YouTubeHideAds( 7937): Background playback candidates: [public static boolean armf.l(bhsg)]
+I/YouTubeHideAds( 7937): Background playback candidates: []
+I/YouTubeHideAds( 7937): Background playback candidates: [private final void rpp.s(int, boolean, boolean, boolean, bkbg)]
+I/YouTubeHideAds( 7937): Background playback candidates: [static void jhq.<clinit>()]
+I/YouTubeHideAds( 7937): Background playback candidates: [public final java.lang.Object oqs.a(java.lang.Object)]
+I/YouTubeHideAds( 7937): Background playback candidates: [public final boolean iwv.f()]
+I/YouTubeHideAds( 7937): Background playback candidates: [public final boolean qbw.e()]
+I/YouTubeHideAds( 7937): Background playback candidates: [public final boolean akzx.m(int, long, boolean)]
+I/YouTubeHideAds( 7937): Background playback candidates: [public final void com.google.android.apps.youtube.app.player.YouTubePlayerViewNotForReflection.l(jhq)]
+I/YouTubeHideAds( 7937): Background playback hooks installed (manager, kids, settings, scoped resume flag, player context)
+I/YouTubeHideAds( 7937): Component replaced: full_width_square_image_carousel_layout.eml-fe|7f73e72fb0f3090e|
+I/YouTubeHideAds( 7937): Video ad suppressed
+I/YouTubeHideAds( 7937): Music download current-track binding published
+I/YouTubeHideAds( 7937): Player calibration playbackType=1 durationMs=60096
+I/YouTubeHideAds( 7937): SponsorBlock playback generation changed
+I/YouTubeHideAds( 7937): SponsorBlock hash-prefix request started
+I/YouTubeHideAds( 7937): Player calibration playbackType=1 durationMs=60096
+I/YouTubeHideAds( 7937): Player calibration playbackType=1 durationMs=60096
+I/YouTubeHideAds( 7937): SponsorBlock response cached
+I/YouTubeHideAds( 7937): Default video quality: no quality list for this video, nothing selected

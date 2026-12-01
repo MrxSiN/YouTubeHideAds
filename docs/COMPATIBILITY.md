@@ -1,5 +1,11 @@
 # Tested compatibility
 
+YouTube **21.47.483** broke two roles in 1.4.1: the background-playback kids controller (new signature) and the
+downloads offline player-response anchor (string removed). The source after 1.4.1 adds a second fingerprint for each,
+tried only when the first is not unique. A development build of it passed startup, background playback
+(regular and kids video, screen off) and an in-app download on YouTube 21.47.483, and Music 9.47.52 startup.
+[Evidence](../evidence/youtube_2147_20261201/README.md).
+
 Build **164** changes no discovery role. On the same Pixel 8 Pro, YouTube 21.45.88 passed its startup
 suites, and Music **9.46.51** (newer than the 9.45.51 used for build 163) installed every Music hook
 and passed every Music self-check at startup. Music playback features were not re-run on 9.46.51.

@@ -1,0 +1,67 @@
+--------- beginning of main
+12-02 00:35:06.719 I/YouTubeHideAds(20837): Playables self-check (16 cases)=true
+12-02 00:35:06.719 I/YouTubeHideAds(20837): Playables complete self-check (24 cases)=true
+12-02 00:35:06.720 I/YouTubeHideAds(20837): Player swipe self-check (28 cases)=true
+12-02 00:35:06.720 I/YouTubeHideAds(20837): Feed content self-check (72 cases)=true
+12-02 00:35:06.721 I/YouTubeHideAds(20837): Downloads protocol self-check passed (12 cases)
+12-02 00:35:06.726 I/YouTubeHideAds(20837): Downloads command hook installed
+12-02 00:35:06.730 I/YouTubeHideAds(20837): Downloads offlineability hook installed
+12-02 00:35:06.732 I/YouTubeHideAds(20837): Downloads host protobuf parser resolved
+12-02 00:35:06.733 I/YouTubeHideAds(20837): Downloads offline response hook installed
+12-02 00:35:06.734 I/YouTubeHideAds(20837): Music download current-track hook installed
+12-02 00:35:06.734 I/YouTubeHideAds(20837): Downloads policy refresh hooks installed
+12-02 00:35:06.735 I/YouTubeHideAds(20837): Downloads plain-stream request hook installed
+12-02 00:35:06.736 I/YouTubeHideAds(20837): Downloads plain-stream request hook installed
+12-02 00:35:06.736 I/YouTubeHideAds(20837): Downloads activity command router installed
+12-02 00:35:06.737 I/YouTubeHideAds(20837): YouTube Premium header hook installed
+12-02 00:35:06.737 I/YouTubeHideAds(20837): SponsorBlock seekbar constructor candidates=1
+12-02 00:35:06.737 I/YouTubeHideAds(20837): SponsorBlock seekbar draw candidates=1
+12-02 00:35:06.738 I/YouTubeHideAds(20837): SponsorBlock seekbar rectangle candidates=1
+12-02 00:35:06.739 I/YouTubeHideAds(20837): SponsorBlock seekbar Canvas hook installed with typed rectangle
+12-02 00:35:06.739 I/YouTubeHideAds(20837): Background playback player observer installed at startup
+12-02 00:35:06.739 I/YouTubeHideAds(20837): Ad policy self-check passed (70 cases)
+12-02 00:35:06.740 I/YouTubeHideAds(20837): Video ad activation hook installed
+12-02 00:35:06.740 I/YouTubeHideAds(20837): Player ad layout hook installed
+12-02 00:35:06.742 I/YouTubeHideAds(20837): Ad component hook installed
+12-02 00:35:06.743 I/YouTubeHideAds(20837): Premium offer hook installed
+12-02 00:35:06.744 I/YouTubeHideAds(20837): Fullscreen dialog hook installed
+12-02 00:35:06.744 I/YouTubeHideAds(20837): Typed engagement panel identifier resolved
+12-02 00:35:06.745 I/YouTubeHideAds(20837): Engagement ad panel hook installed
+12-02 00:35:06.749 I/YouTubeHideAds(20837): SponsorBlock self-check passed (277 cases)
+12-02 00:35:06.749 I/YouTubeHideAds(20837): SponsorBlock network self-check (18 cases)=true
+12-02 00:35:06.750 I/YouTubeHideAds(20837): SponsorBlock controls self-check (20 cases)=true
+12-02 00:35:06.751 I/YouTubeHideAds(20837): SponsorBlock integration self-check (67 cases)=true
+12-02 00:35:06.753 I/YouTubeHideAds(20837): SponsorBlock player hook installed
+12-02 00:35:06.753 I/YouTubeHideAds(20837): Player seek source: SEEK_SOURCE_UNKNOWN
+12-02 00:35:06.753 I/YouTubeHideAds(20837): Player video ID and seek bridge resolved
+12-02 00:35:06.753 I/YouTubeHideAds(20837): Player duration and active-generation bridge resolved
+12-02 00:35:06.754 I/YouTubeHideAds(20837): Shorts ad selection hook installed
+12-02 00:35:06.754 I/YouTubeHideAds(20837): Ad hook discovery finished
+12-02 00:35:06.757 I/YouTubeHideAds(20837): Shorts feed removal hooks installed (paired, insert, response, restore, seed)
+12-02 00:35:06.757 I/YouTubeHideAds(20837): Playables typed element serializer resolved
+12-02 00:35:06.757 I/YouTubeHideAds(20837): Fullscreen swipe state hook installed; touch binds to the actual player Activity
+12-02 00:35:06.758 I/YouTubeHideAds(20837): Feed context bindings resolved height=d touch=k
+12-02 00:35:06.758 I/YouTubeHideAds(20837): AI/audio self-check (60 cases)=true
+12-02 00:35:06.760 I/YouTubeHideAds(20837): Original audio hook installed: public final void asdb.a(apgk)
+12-02 00:35:06.760 I/YouTubeHideAds(20837): Playback speed hook installed
+12-02 00:35:06.761 I/YouTubeHideAds(20837): Captions hook installed: public final void atbk.n(aror)
+12-02 00:35:06.761 I/YouTubeHideAds(20837): Return YouTube Dislike ready
+12-02 00:35:06.761 I/YouTubeHideAds(20837): Speed button hook installed
+12-02 00:35:06.761 I/YouTubeHideAds(20837): Loop video hook installed
+12-02 00:35:06.763 I/YouTubeHideAds(20837): Tap to seek hook installed
+12-02 00:35:06.764 I/YouTubeHideAds(20837): Default video quality hooks installed
+12-02 00:35:06.765 I/YouTubeHideAds(20837): DeArrow thumbnail hook installed
+12-02 00:35:06.765 I/YouTubeHideAds(20837): Settings lifecycle hook installed
+12-02 00:35:07.956 I/YouTubeHideAds(20837): Downloads command context captured
+12-02 00:35:07.957 I/YouTubeHideAds(20837): Downloads resolver callback active
+12-02 00:35:08.350 I/YouTubeHideAds(20837): Background playback self-check (28 cases)=true
+12-02 00:35:08.699 I/YouTubeHideAds(20837): Background playback candidates: [public static boolean armf.l(bhsg)]
+12-02 00:35:08.800 I/YouTubeHideAds(20837): Background playback candidates: []
+12-02 00:35:08.833 I/YouTubeHideAds(20837): Background playback candidates: [private final void rpp.s(int, boolean, boolean, boolean, bkbg)]
+12-02 00:35:08.833 I/YouTubeHideAds(20837): Background playback candidates: [static void jhq.<clinit>()]
+12-02 00:35:08.901 I/YouTubeHideAds(20837): Background playback candidates: [public final java.lang.Object oqs.a(java.lang.Object)]
+12-02 00:35:08.932 I/YouTubeHideAds(20837): Background playback candidates: [public final boolean iwv.f()]
+12-02 00:35:09.062 I/YouTubeHideAds(20837): Background playback candidates: [public final boolean qbw.e()]
+12-02 00:35:09.064 I/YouTubeHideAds(20837): Background playback candidates: [public final boolean akzx.m(int, long, boolean)]
+12-02 00:35:09.064 I/YouTubeHideAds(20837): Background playback candidates: [public final void com.google.android.apps.youtube.app.player.YouTubePlayerViewNotForReflection.l(jhq)]
+12-02 00:35:09.274 I/YouTubeHideAds(20837): Background playback hooks installed (manager, kids, settings, scoped resume flag, player context)

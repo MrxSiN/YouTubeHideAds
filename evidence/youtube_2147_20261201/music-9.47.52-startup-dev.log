@@ -1,0 +1,58 @@
+--------- beginning of main
+12-01 23:13:20.986 I/YouTubeHideAds(19105): Music background playback self-check passed (12 cases)
+12-01 23:13:21.081 I/YouTubeHideAds(19105): Background playback candidates: [public static boolean aakx.k(amda)]
+12-01 23:13:21.131 I/YouTubeHideAds(19105): Background playback candidates: [public final void jlr.c(int, hux, boolean)]
+12-01 23:13:21.134 I/YouTubeHideAds(19105): Music background playback hooks installed (eligibility, kids policy)
+12-01 23:13:21.134 I/YouTubeHideAds(19105): Music Premium UI self-check passed (15 cases)
+12-01 23:13:21.204 I/YouTubeHideAds(19105): Music Premium role account: Livc;->l()V
+12-01 23:13:21.204 I/YouTubeHideAds(19105): Music Premium role membership: Laiak;->aj()Ljava/lang/CharSequence;
+12-01 23:13:21.204 I/YouTubeHideAds(19105): Music Premium role floating layout: Lcom/google/android/apps/youtube/music/activities/MusicActivity;->d()Landroid/view/View;
+12-01 23:13:21.205 I/YouTubeHideAds(19105): Music Premium role navigation enum converter: Lalqo;->a(I)Lalqo;
+12-01 23:13:21.220 I/YouTubeHideAds(19105): Music Premium role navigation: Lhic;->a(Ljava/lang/Object;)V
+12-01 23:13:21.244 I/YouTubeHideAds(19105): Music Premium UI hooks installed (account, membership, Upgrade tab, mealbar)
+12-01 23:13:21.244 I/YouTubeHideAds(19105): Music audio policy/scope self-check passed (12 cases)
+12-01 23:13:21.284 I/YouTubeHideAds(19105): Music exclusive audio hooks installed (capability, scoped external restriction)
+12-01 23:13:21.290 I/YouTubeHideAds(19105): Music Audio/Video counterpart self-check passed (39 cases)
+12-01 23:13:21.299 I/YouTubeHideAds(19105): Music Audio/Video queue discovery accepted: enqueue
+12-01 23:13:21.300 I/YouTubeHideAds(19105): Music Audio/Video queue discovery accepted: storage
+12-01 23:13:21.300 I/YouTubeHideAds(19105): Music Audio/Video queue discovery accepted: index and displays
+12-01 23:13:21.302 I/YouTubeHideAds(19105): Music Audio/Video queue discovery accepted: remover
+12-01 23:13:21.302 I/YouTubeHideAds(19105): Music Audio/Video queue discovery accepted: ID, executor and constructor
+12-01 23:13:21.303 I/YouTubeHideAds(19105): Music Audio/Video queue discovery accepted: deoptimization
+12-01 23:13:21.303 I/YouTubeHideAds(19105): Music Audio/Video queue roles installed
+12-01 23:13:21.304 I/YouTubeHideAds(19105): Music Audio/Video Activity dispatcher installed
+12-01 23:13:21.305 I/YouTubeHideAds(19105): Downloads protocol self-check passed (12 cases)
+12-01 23:13:21.314 I/YouTubeHideAds(19105): Downloads command hook installed
+12-01 23:13:21.326 I/YouTubeHideAds(19105): Downloads offlineability hook installed
+12-01 23:13:21.342 I/YouTubeHideAds(19105): Downloads host protobuf parser resolved
+12-01 23:13:21.343 I/YouTubeHideAds(19105): Downloads offline response hook installed
+12-01 23:13:21.344 I/YouTubeHideAds(19105): Music download current-track hook installed
+12-01 23:13:21.354 I/YouTubeHideAds(19105): Downloads policy refresh hooks installed
+12-01 23:13:21.357 I/YouTubeHideAds(19105): Downloads plain-stream request hook installed
+12-01 23:13:21.368 I/YouTubeHideAds(19105): Downloads activity command router installed
+12-01 23:13:21.368 I/YouTubeHideAds(19105): Music welcome offer self-check passed (12 cases)
+12-01 23:13:21.381 I/YouTubeHideAds(19105): Music welcome offer binding: Lsrd;->d(Lammz;)V
+12-01 23:13:21.382 I/YouTubeHideAds(19105): Music welcome offer hook installed
+12-01 23:13:21.383 I/YouTubeHideAds(19105): Music ad self-check passed (26 cases)
+12-01 23:13:21.392 I/YouTubeHideAds(19105): Playables typed element serializer resolved
+12-01 23:13:21.408 I/YouTubeHideAds(19105): Ad component hook installed
+12-01 23:13:21.416 I/YouTubeHideAds(19105): Fullscreen dialog hook installed
+12-01 23:13:21.427 I/YouTubeHideAds(19105): Music video ad activation hook installed
+12-01 23:13:21.427 I/YouTubeHideAds(19105): Music ad hook discovery finished
+12-01 23:13:21.442 I/YouTubeHideAds(19105): Settings lifecycle hook installed
+12-01 23:13:21.495 I/YouTubeHideAds(19105): Music application ad snapshot: [1, 1, 1, 1, 1, 1, 1, 1, 1]
+12-01 23:13:21.581 I/YouTubeHideAds(19105): Music exclusive audio authorized: audio-only capability
+12-01 23:13:21.691 I/YouTubeHideAds(19105): Music Audio/Video queue captured
+12-01 23:13:21.732 I/YouTubeHideAds(19105): Music Audio/Video Activity resume callback received
+12-01 23:13:21.732 I/YouTubeHideAds(19105): Music Audio/Video Music Activity matched
+12-01 23:13:21.801 I/YouTubeHideAds(19105): Downloads command context captured
+12-01 23:13:21.801 I/YouTubeHideAds(19105): Downloads resolver callback active
+12-01 23:13:21.811 I/YouTubeHideAds(19105): Music Premium UI hidden: Upgrade tab
+12-01 23:13:21.840 I/YouTubeHideAds(19105): Component replaced: music_compact_banner.eml-fe|82bbbcee99c869a6|CellType|ContainerType|ContainerType|
+12-01 23:13:21.841 I/YouTubeHideAds(19105): Component replaced: music_compact_banner.eml-fe|82bbbcee99c869a6|CellType|ContainerType|ContainerType|
+12-01 23:13:21.841 I/YouTubeHideAds(19105): Component replaced: music_compact_banner.eml-fe|82bbbcee99c869a6|CellType|ContainerType|
+12-01 23:13:21.841 I/YouTubeHideAds(19105): Component replaced: music_compact_banner.eml-fe|82bbbcee99c869a6|CellType|
+12-01 23:13:22.009 I/YouTubeHideAds(19105): Music background playback authorized: kids policy
+12-01 23:13:23.606 I/YouTubeHideAds(19105): Music background playback authorized: eligibility
+12-01 23:13:23.613 I/YouTubeHideAds(19105): Music download current-track binding published
+12-01 23:13:23.625 I/YouTubeHideAds(19105): Music exclusive audio authorized: external playback restriction

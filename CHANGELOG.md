@@ -1,5 +1,18 @@
 # Changelog
 
+## 1.4.2 — 2026-12-02 (versionCode 167)
+
+- YouTube 21.47.483: background playback (kids-policy controller now `void(int, boolean, boolean, boolean, ref)`) and
+  in-app downloads (offline player-response anchor string removed) resolve again through a second fingerprint that
+  runs only when the first is not unique.
+- YouTube Music: the Settings entry uses Music's own row layout and is attached again whenever Music recreates its
+  root settings page; the module page uses a black background and Music's 24 dp row inset.
+- Dead discovery work and an unreachable color fallback removed; DEX 312 bytes smaller.
+- Toolchains: XAX `f02b613` (ledger 0048), BBC `ff47c76`, XAX-MCP `543ac3c`.
+- [Transactions](source/xax/transactions/youtube-21.47-20261201/README.md) ·
+  [version transactions](source/xax/transactions/release-1.4.2/README.md) ·
+  [evidence](evidence/youtube_2147_20261201/README.md) · [release checks](evidence/release_1_4_2_20261202/README.md).
+
 ## 1.4.1 — 2026-11-30 (versionCode 166)
 
 - Music 9.47.52: background playback works again. The kids-policy lookup no longer needs the

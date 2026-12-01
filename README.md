@@ -50,6 +50,7 @@ Needs Android 9 or newer on arm64, and root for the framework. The module itself
 
 | YouTube | Module | Status |
 |---|---|---|
+| 21.47.483, YouTube Music 9.47.52 | 1.4.2 (build 167) | ✅ Working |
 | 21.45.88, YouTube Music 9.47.52 | 1.4.1 (build 166) | ✅ Working (reinstall: new signing key) |
 | 21.45.88, YouTube Music 9.46.51 | 1.4.0 (build 165) | ✅ Working |
 | 21.45.88 | 1.3.0 (build 157) | ✅ Working |

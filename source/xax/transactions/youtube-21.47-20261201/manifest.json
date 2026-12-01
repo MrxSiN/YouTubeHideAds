@@ -1,0 +1,51 @@
+{
+  "schema": "youtubehideads-native-transactions-v1",
+  "baseline_commit": "003710e3eb5d4c61280af0519ae44540640dc7b1",
+  "baseline_source_sha256": "38d2af8557c44cfb52494ce0a810a61d2d7be5c2baff948b80a6352a47cf3423",
+  "toolchains": "../../../../toolchains.json",
+  "stages": [
+    {
+      "transaction": "00-background-kids-shape.batch",
+      "sha256": "a6f3ad7d1f41622b3a7d661a0258f361fa2e814d8805aebaacc89d888b168e38",
+      "input_root": "cba195cf549d6c7aeefe623342d028951278ab46da5f6a9e150ec86a6bfdf64e",
+      "output_root": "e54c052d5219978a38986feb06686e5fd7c21d759b93226c054f2ddbd65f3069",
+      "output_sha256": "54ace69bd8496ede8754ee22bf7dd3c56f0d239b65ed90fc1ae33d6cae274b82",
+      "verification": "EXECUTED"
+    },
+    {
+      "transaction": "01-downloads-offline-anchor.batch",
+      "sha256": "9430ef442a0f94c3a41c96b67c4ab7e409a59163e98b748b1648a86e01c5647f",
+      "input_root": "e54c052d5219978a38986feb06686e5fd7c21d759b93226c054f2ddbd65f3069",
+      "output_root": "c6de78a037e104080f3fe07d7e6f3422c30ed7a2cb4454b4d1f2869633ada270",
+      "output_sha256": "f4fed5fcf8937f70c12caff319c333abef26aa09978b5d2c05e8341b3044aff4",
+      "verification": "EXECUTED"
+    },
+    {
+      "transaction": "02-music-settings-entry.batch",
+      "sha256": "f681fb1d5b5515cae46c01f1fedada8afeedbb2764ccef2b46816757c0a3c82d",
+      "input_root": "c6de78a037e104080f3fe07d7e6f3422c30ed7a2cb4454b4d1f2869633ada270",
+      "output_root": "b3d831c7da522438be4eb93d9d489c93dbed1bff0bb8221d87b4d587a986518c",
+      "output_sha256": "cd695d31e09414e7ec8336e3c22d8eb111ffca1d367e5736e1540a3cd3bb37cd",
+      "verification": "EXECUTED"
+    },
+    {
+      "transaction": "03-music-theme-colors-inset.batch",
+      "sha256": "ca8223d964a54cda6b3589e35e33b2b0cd79ab327d15f77ea08659ba37838c5c",
+      "input_root": "b3d831c7da522438be4eb93d9d489c93dbed1bff0bb8221d87b4d587a986518c",
+      "output_root": "b7f84a442591c838d93aee4049bb3720c34bdb73095313e54716d6933353323a",
+      "output_sha256": "46811e1afde0bd21993f2233e327b06dff1d361bbf69db19558ecd2861715760",
+      "verification": "EXECUTED"
+    },
+    {
+      "transaction": "04-trim-dead-work.batch",
+      "sha256": "de493974a6a3cf7fc4e61e5978bc6009274c751db04d7a98fcf79058ad471849",
+      "input_root": "b7f84a442591c838d93aee4049bb3720c34bdb73095313e54716d6933353323a",
+      "output_root": "f3def409b1fd97a2c74a9e7d74aa572f2fd3d204b71e4491302871d8b58956ed",
+      "output_sha256": "7ff724be31e50699cf9f568095bc1815c79ed02eda28293a16fd4759cac7b06f",
+      "verification": "EXECUTED"
+    }
+  ],
+  "final_root": "f3def409b1fd97a2c74a9e7d74aa572f2fd3d204b71e4491302871d8b58956ed",
+  "final_source_sha256": "7ff724be31e50699cf9f568095bc1815c79ed02eda28293a16fd4759cac7b06f",
+  "XAX_REQUIRE_NATIVE": "1"
+}

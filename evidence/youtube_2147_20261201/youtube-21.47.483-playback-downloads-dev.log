@@ -1,0 +1,256 @@
+12-01 23:01:40.191 I/YouTubeHideAds(14921): Playables self-check (16 cases)=true
+12-01 23:01:40.191 I/YouTubeHideAds(14921): Playables complete self-check (24 cases)=true
+12-01 23:01:40.191 I/YouTubeHideAds(14921): Player swipe self-check (28 cases)=true
+12-01 23:01:40.191 I/YouTubeHideAds(14921): Feed content self-check (72 cases)=true
+12-01 23:01:40.192 I/YouTubeHideAds(14921): Downloads protocol self-check passed (12 cases)
+12-01 23:01:40.198 I/YouTubeHideAds(14921): Downloads command hook installed
+12-01 23:01:40.200 I/YouTubeHideAds(14921): Downloads offlineability hook installed
+12-01 23:01:40.202 I/YouTubeHideAds(14921): Downloads host protobuf parser resolved
+12-01 23:01:40.203 I/YouTubeHideAds(14921): Downloads offline response hook installed
+12-01 23:01:40.203 I/YouTubeHideAds(14921): Music download current-track hook installed
+12-01 23:01:40.204 I/YouTubeHideAds(14921): Downloads policy refresh hooks installed
+12-01 23:01:40.205 I/YouTubeHideAds(14921): Downloads plain-stream request hook installed
+12-01 23:01:40.205 I/YouTubeHideAds(14921): Downloads plain-stream request hook installed
+12-01 23:01:40.205 I/YouTubeHideAds(14921): Downloads activity command router installed
+12-01 23:01:40.206 I/YouTubeHideAds(14921): YouTube Premium header hook installed
+12-01 23:01:40.206 I/YouTubeHideAds(14921): SponsorBlock seekbar constructor candidates=1
+12-01 23:01:40.207 I/YouTubeHideAds(14921): SponsorBlock seekbar draw candidates=1
+12-01 23:01:40.207 I/YouTubeHideAds(14921): SponsorBlock seekbar rectangle candidates=1
+12-01 23:01:40.207 I/YouTubeHideAds(14921): SponsorBlock seekbar Canvas hook installed with typed rectangle
+12-01 23:01:40.208 I/YouTubeHideAds(14921): Background playback player observer installed at startup
+12-01 23:01:40.208 I/YouTubeHideAds(14921): Ad policy self-check passed (70 cases)
+12-01 23:01:40.208 I/YouTubeHideAds(14921): Video ad activation hook installed
+12-01 23:01:40.208 I/YouTubeHideAds(14921): Player ad layout hook installed
+12-01 23:01:40.209 I/YouTubeHideAds(14921): Ad component hook installed
+12-01 23:01:40.210 I/YouTubeHideAds(14921): Premium offer hook installed
+12-01 23:01:40.211 I/YouTubeHideAds(14921): Fullscreen dialog hook installed
+12-01 23:01:40.211 I/YouTubeHideAds(14921): Typed engagement panel identifier resolved
+12-01 23:01:40.211 I/YouTubeHideAds(14921): Engagement ad panel hook installed
+12-01 23:01:40.213 I/YouTubeHideAds(14921): SponsorBlock self-check passed (277 cases)
+12-01 23:01:40.213 I/YouTubeHideAds(14921): SponsorBlock network self-check (18 cases)=true
+12-01 23:01:40.214 I/YouTubeHideAds(14921): SponsorBlock controls self-check (20 cases)=true
+12-01 23:01:40.215 I/YouTubeHideAds(14921): SponsorBlock integration self-check (67 cases)=true
+12-01 23:01:40.216 I/YouTubeHideAds(14921): SponsorBlock player hook installed
+12-01 23:01:40.217 I/YouTubeHideAds(14921): Player seek source: SEEK_SOURCE_UNKNOWN
+12-01 23:01:40.217 I/YouTubeHideAds(14921): Player video ID and seek bridge resolved
+12-01 23:01:40.217 I/YouTubeHideAds(14921): Player duration and active-generation bridge resolved
+12-01 23:01:40.218 I/YouTubeHideAds(14921): Shorts ad selection hook installed
+12-01 23:01:40.218 I/YouTubeHideAds(14921): Ad hook discovery finished
+12-01 23:01:40.221 I/YouTubeHideAds(14921): Shorts feed removal hooks installed (paired, insert, response, restore, seed)
+12-01 23:01:40.221 I/YouTubeHideAds(14921): Playables typed element serializer resolved
+12-01 23:01:40.222 I/YouTubeHideAds(14921): Fullscreen swipe state hook installed; touch binds to the actual player Activity
+12-01 23:01:40.222 I/YouTubeHideAds(14921): Feed context bindings resolved height=d touch=k
+12-01 23:01:40.223 I/YouTubeHideAds(14921): AI/audio self-check (60 cases)=true
+12-01 23:01:40.225 I/YouTubeHideAds(14921): Original audio hook installed: public final void asdb.a(apgk)
+12-01 23:01:40.225 I/YouTubeHideAds(14921): Playback speed hook installed
+12-01 23:01:40.226 I/YouTubeHideAds(14921): Captions hook installed: public final void atbk.n(aror)
+12-01 23:01:40.226 I/YouTubeHideAds(14921): Return YouTube Dislike ready
+12-01 23:01:40.226 I/YouTubeHideAds(14921): Speed button hook installed
+12-01 23:01:40.226 I/YouTubeHideAds(14921): Loop video hook installed
+12-01 23:01:40.228 I/YouTubeHideAds(14921): Tap to seek hook installed
+12-01 23:01:40.229 I/YouTubeHideAds(14921): Default video quality hooks installed
+12-01 23:01:40.230 I/YouTubeHideAds(14921): DeArrow thumbnail hook installed
+12-01 23:01:40.231 I/YouTubeHideAds(14921): Settings lifecycle hook installed
+12-01 23:01:41.248 I/YouTubeHideAds(14921): Downloads command context captured
+12-01 23:01:41.249 I/YouTubeHideAds(14921): Downloads resolver callback active
+12-01 23:01:42.359 I/YouTubeHideAds(14921): Video ad suppressed
+12-01 23:01:43.492 I/YouTubeHideAds(14921): Component replaced: video_display_button_group_layout.eml-fe|29a95872b2bc9c74|
+12-01 23:02:43.232 I/YouTubeHideAds(14921): Component replaced: video_display_button_group_layout.eml-fe|8144a2959cbb44a3|
+12-01 23:02:43.501 I/YouTubeHideAds(14921): Component replaced: video_display_button_group_layout.eml-fe|8144a2959cbb44a3|video_display_button_group_layout.eml-fe|8144a2959cbb44a3|
+12-01 23:03:56.501 I/YouTubeHideAds(14921): Component replaced: statement_banner.eml-fe|db3fa00af701da6|CellType|ContainerType|ContainerType|ContainerType|ContainerType|ImageType|
+12-01 23:03:56.502 I/YouTubeHideAds(14921): Component replaced: statement_banner.eml-fe|db3fa00af701da6|CellType|ContainerType|ContainerType|ContainerType|ContainerType|
+12-01 23:03:56.504 I/YouTubeHideAds(14921): Component replaced: statement_banner.eml-fe|db3fa00af701da6|CellType|ContainerType|ContainerType|ContainerType|
+12-01 23:03:56.504 I/YouTubeHideAds(14921): Component replaced: statement_banner.eml-fe|db3fa00af701da6|CellType|ContainerType|ContainerType|ContainerType|
+12-01 23:03:56.504 I/YouTubeHideAds(14921): Component replaced: statement_banner.eml-fe|db3fa00af701da6|CellType|ContainerType|ContainerType|
+12-01 23:03:56.507 I/YouTubeHideAds(14921): Component replaced: statement_banner.eml-fe|db3fa00af701da6|CellType|ContainerType|
+12-01 23:03:56.510 I/YouTubeHideAds(14921): Component replaced: statement_banner.eml-fe|db3fa00af701da6|CellType|
+12-01 23:03:56.667 I/YouTubeHideAds(14921): Background playback self-check (28 cases)=true
+12-01 23:03:56.668 I/YouTubeHideAds(14921): Background playback candidates: [public static boolean armf.l(bhsg)]
+12-01 23:03:56.668 I/YouTubeHideAds(14921): Background playback candidates: []
+12-01 23:03:56.669 I/YouTubeHideAds(14921): Background playback candidates: [private final void rpp.s(int, boolean, boolean, boolean, bkbg)]
+12-01 23:03:56.669 I/YouTubeHideAds(14921): Background playback candidates: [static void jhq.<clinit>()]
+12-01 23:03:56.672 I/YouTubeHideAds(14921): Background playback candidates: [public final java.lang.Object oqs.a(java.lang.Object)]
+12-01 23:03:56.694 I/YouTubeHideAds(14921): Background playback candidates: [public final boolean iwv.f()]
+12-01 23:03:56.700 I/YouTubeHideAds(14921): Background playback candidates: [public final boolean qbw.e()]
+12-01 23:03:56.700 I/YouTubeHideAds(14921): Background playback candidates: [public final boolean akzx.m(int, long, boolean)]
+12-01 23:03:56.701 I/YouTubeHideAds(14921): Background playback candidates: [public final void com.google.android.apps.youtube.app.player.YouTubePlayerViewNotForReflection.l(jhq)]
+12-01 23:03:56.712 I/YouTubeHideAds(14921): Background playback hooks installed (manager, kids, settings, scoped resume flag, player context)
+12-01 23:04:02.460 I/YouTubeHideAds(14921): Background playback authorized: kids policy
+12-01 23:04:02.895 I/YouTubeHideAds(14921): Background playback authorized: eligibility
+12-01 23:04:02.912 I/YouTubeHideAds(14921): Downloads player button attached
+12-01 23:04:02.912 I/YouTubeHideAds(14921): Music download current-track binding published
+12-01 23:04:03.094 I/YouTubeHideAds(14921): Video quality list: selected 360p
+12-01 23:04:03.182 I/YouTubeHideAds(14921): Player calibration playbackType=1 durationMs=136115
+12-01 23:04:03.182 I/YouTubeHideAds(14921): SponsorBlock playback generation changed
+12-01 23:04:03.182 I/YouTubeHideAds(14921): SponsorBlock hash-prefix request started
+12-01 23:04:03.185 I/YouTubeHideAds(14921): SponsorBlock controls attached to player overlay
+12-01 23:04:03.469 I/YouTubeHideAds(14921): Component replaced: video_display_carousel_button_group_layout.eml-fe|357c89919616efc2|
+12-01 23:04:03.547 I/YouTubeHideAds(14921): Component replaced: statement_banner.eml-fe|db3fa00af701da6|CellType|ContainerType|ContainerType|ContainerType|
+12-01 23:04:03.547 I/YouTubeHideAds(14921): Component replaced: statement_banner.eml-fe|db3fa00af701da6|CellType|ContainerType|ContainerType|ContainerType|ContainerType|ImageType|
+12-01 23:04:03.548 I/YouTubeHideAds(14921): Component replaced: statement_banner.eml-fe|db3fa00af701da6|CellType|ContainerType|ContainerType|ContainerType|ContainerType|
+12-01 23:04:03.548 I/YouTubeHideAds(14921): Component replaced: statement_banner.eml-fe|db3fa00af701da6|CellType|ContainerType|ContainerType|ContainerType|
+12-01 23:04:03.548 I/YouTubeHideAds(14921): Component replaced: statement_banner.eml-fe|db3fa00af701da6|CellType|ContainerType|ContainerType|
+12-01 23:04:03.548 I/YouTubeHideAds(14921): Component replaced: statement_banner.eml-fe|db3fa00af701da6|CellType|ContainerType|
+12-01 23:04:03.549 I/YouTubeHideAds(14921): Component replaced: statement_banner.eml-fe|db3fa00af701da6|CellType|
+12-01 23:04:03.617 I/YouTubeHideAds(14921): Component replaced: video_display_button_group_layout.eml-fe|8144a2959cbb44a3|
+12-01 23:04:04.275 I/YouTubeHideAds(14921): Player calibration playbackType=1 durationMs=136115
+12-01 23:04:04.741 I/YouTubeHideAds(14921): SponsorBlock response cached
+12-01 23:04:05.201 I/YouTubeHideAds(14921): Player calibration playbackType=1 durationMs=136115
+12-01 23:04:05.536 I/YouTubeHideAds(14921): RYD request failed: java.util.concurrent.CompletionException: javax.net.ssl.SSLHandshakeException: Certificate chain does not conform to required transparency policy: NOT_ENOUGH_SCTS
+12-01 23:04:10.512 I/YouTubeHideAds(14921): Component replaced: video_display_button_group_layout.eml-fe|8144a2959cbb44a3|video_display_button_group_layout.eml-fe|8144a2959cbb44a3|
+12-01 23:04:20.226 I/YouTubeHideAds(14921): Video quality list: selected 480p
+12-01 23:05:14.461 I/YouTubeHideAds(14921): Component replaced: video_display_button_group_layout.eml-fe|29a95872b2bc9c74|
+12-01 23:05:14.466 I/YouTubeHideAds(14921): Component replaced: video_display_carousel_button_group_layout.eml-fe|357c89919616efc2|
+12-01 23:05:14.474 I/YouTubeHideAds(14921): Component replaced: statement_banner.eml-fe|db3fa00af701da6|CellType|ContainerType|ContainerType|
+12-01 23:05:14.474 I/YouTubeHideAds(14921): Component replaced: statement_banner.eml-fe|db3fa00af701da6|CellType|ContainerType|ContainerType|
+12-01 23:05:14.474 I/YouTubeHideAds(14921): Component replaced: statement_banner.eml-fe|db3fa00af701da6|CellType|ContainerType|
+12-01 23:05:14.475 I/YouTubeHideAds(14921): Component replaced: statement_banner.eml-fe|db3fa00af701da6|CellType|
+12-01 23:05:14.503 I/YouTubeHideAds(14921): Component replaced: video_display_button_group_layout.eml-fe|8144a2959cbb44a3|video_display_button_group_layout.eml-fe|8144a2959cbb44a3|
+12-01 23:05:14.819 I/YouTubeHideAds(14921): Video quality list: selected Auto
+12-01 23:05:14.847 I/YouTubeHideAds(14921): Video quality list: selected 480p
+12-01 23:05:16.007 I/YouTubeHideAds(14921): Component replaced: video_display_button_group_layout.eml-fe|29a95872b2bc9c74|
+12-01 23:05:16.011 I/YouTubeHideAds(14921): Component replaced: video_display_carousel_button_group_layout.eml-fe|357c89919616efc2|
+12-01 23:05:16.015 I/YouTubeHideAds(14921): Component replaced: statement_banner.eml-fe|db3fa00af701da6|CellType|ContainerType|ContainerType|ContainerType|
+12-01 23:05:16.016 I/YouTubeHideAds(14921): Component replaced: statement_banner.eml-fe|db3fa00af701da6|CellType|ContainerType|ContainerType|ContainerType|ContainerType|ImageType|
+12-01 23:05:16.016 I/YouTubeHideAds(14921): Component replaced: statement_banner.eml-fe|db3fa00af701da6|CellType|ContainerType|ContainerType|ContainerType|ContainerType|
+12-01 23:05:16.016 I/YouTubeHideAds(14921): Component replaced: statement_banner.eml-fe|db3fa00af701da6|CellType|ContainerType|ContainerType|ContainerType|
+12-01 23:05:16.016 I/YouTubeHideAds(14921): Component replaced: statement_banner.eml-fe|db3fa00af701da6|CellType|ContainerType|ContainerType|
+12-01 23:05:16.016 I/YouTubeHideAds(14921): Component replaced: statement_banner.eml-fe|db3fa00af701da6|CellType|ContainerType|
+12-01 23:05:16.016 I/YouTubeHideAds(14921): Component replaced: statement_banner.eml-fe|db3fa00af701da6|CellType|
+12-01 23:05:16.028 I/YouTubeHideAds(14921): Component replaced: video_display_button_group_layout.eml-fe|8144a2959cbb44a3|video_display_button_group_layout.eml-fe|8144a2959cbb44a3|
+12-01 23:06:19.703 I/YouTubeHideAds(14921): Component replaced: video_display_button_group_layout.eml-fe|29a95872b2bc9c74|
+12-01 23:06:19.709 I/YouTubeHideAds(14921): Component replaced: video_display_carousel_button_group_layout.eml-fe|357c89919616efc2|
+12-01 23:06:19.717 I/YouTubeHideAds(14921): Component replaced: statement_banner.eml-fe|db3fa00af701da6|CellType|ContainerType|ContainerType|
+12-01 23:06:19.717 I/YouTubeHideAds(14921): Component replaced: statement_banner.eml-fe|db3fa00af701da6|CellType|ContainerType|ContainerType|
+12-01 23:06:19.717 I/YouTubeHideAds(14921): Component replaced: statement_banner.eml-fe|db3fa00af701da6|CellType|ContainerType|
+12-01 23:06:19.718 I/YouTubeHideAds(14921): Component replaced: statement_banner.eml-fe|db3fa00af701da6|CellType|
+12-01 23:06:20.054 I/YouTubeHideAds(14921): Video quality list: selected Auto
+12-01 23:06:20.616 I/YouTubeHideAds(14921): Captions automatic selection DEFAULT reason 2: en / a.en
+12-01 23:06:20.736 I/YouTubeHideAds(14921): Video quality list: selected 480p
+12-01 23:06:20.848 I/YouTubeHideAds(14921): SponsorBlock playback generation changed
+12-01 23:06:20.848 I/YouTubeHideAds(14921): SponsorBlock hash-prefix request started
+12-01 23:06:21.069 I/YouTubeHideAds(14921): Component replaced: landscape_image_carousel_layout.eml-fe|d3d30c6e196c16a8|CellType|
+12-01 23:06:21.070 I/YouTubeHideAds(14921): Component replaced: landscape_image_carousel_layout.eml-fe|d3d30c6e196c16a8|CellType|
+12-01 23:06:21.607 I/YouTubeHideAds(14921): SponsorBlock response cached
+12-01 23:07:02.933 I/YouTubeHideAds(14921): Component replaced: video_display_button_group_layout.eml-fe|29a95872b2bc9c74|
+12-01 23:07:02.937 I/YouTubeHideAds(14921): Component replaced: landscape_image_carousel_layout.eml-fe|d3d30c6e196c16a8|CellType|ContainerType|
+12-01 23:07:02.938 I/YouTubeHideAds(14921): Component replaced: landscape_image_carousel_layout.eml-fe|d3d30c6e196c16a8|CellType|
+12-01 23:07:02.938 I/YouTubeHideAds(14921): Component replaced: landscape_image_carousel_layout.eml-fe|d3d30c6e196c16a8|CellType|
+12-01 23:07:03.627 I/YouTubeHideAds(14921): Captions automatic selection DEFAULT reason 2: en / .en
+12-01 23:07:03.664 I/YouTubeHideAds(14921): Video quality list: selected Auto
+12-01 23:07:03.676 I/YouTubeHideAds(14921): Video quality list: selected 240p
+12-01 23:07:03.793 I/YouTubeHideAds(14921): SponsorBlock playback generation changed
+12-01 23:07:03.793 I/YouTubeHideAds(14921): SponsorBlock hash-prefix request started
+12-01 23:07:04.757 I/YouTubeHideAds(14921): Component replaced: video_display_button_group_layout.eml-fe|8144a2959cbb44a3|
+12-01 23:07:04.771 I/YouTubeHideAds(14921): Component replaced: images_post_root_slim.eml-fe|b7d46c3de415d506|CellType|
+12-01 23:07:04.772 I/YouTubeHideAds(14921): Component replaced: images_post_root_slim.eml-fe|b7d46c3de415d506|CellType|
+12-01 23:07:04.803 I/YouTubeHideAds(14921): Component replaced: video_lockup_with_attachment.eml-fe|50ad38b3bbc1e49b|CellType|video_lockup_attachments.eml-fe|b899bc4bacb26160|ContainerType|expandable_metadata.eml-fe|16d45b0a7fdcef67|inline_expansion.eml-fe|58241e79968cf6d3|ContainerType|inline_expander.eml-fe|c94802f56
+12-01 23:07:04.804 I/YouTubeHideAds(14921): Component replaced: video_lockup_with_attachment.eml-fe|50ad38b3bbc1e49b|CellType|video_lockup_attachments.eml-fe|b899bc4bacb26160|ContainerType|expandable_metadata.eml-fe|16d45b0a7fdcef67|inline_expansion.eml-fe|58241e79968cf6d3|ContainerType|inline_expander.eml-fe|c94802f56
+12-01 23:07:05.930 I/YouTubeHideAds(14921): RYD request failed: java.util.concurrent.CompletionException: javax.net.ssl.SSLHandshakeException: Certificate chain does not conform to required transparency policy: NOT_ENOUGH_SCTS
+12-01 23:07:06.583 I/YouTubeHideAds(14921): SponsorBlock response cached
+12-01 23:07:31.082 I/YouTubeHideAds(14921): Captions automatic selection DEFAULT reason 2: en / .en
+12-01 23:07:31.137 I/YouTubeHideAds(14921): Video quality list: selected Auto
+12-01 23:07:31.157 I/YouTubeHideAds(14921): Captions automatic selection DEFAULT reason 0: en / .en
+12-01 23:07:31.157 I/YouTubeHideAds(14921): Video quality list: selected 480p
+12-01 23:07:31.166 I/YouTubeHideAds(14921): Original audio selected: en.4
+12-01 23:07:31.258 I/YouTubeHideAds(14921): SponsorBlock playback generation changed
+12-01 23:07:31.258 I/YouTubeHideAds(14921): SponsorBlock hash-prefix request started
+12-01 23:07:32.057 I/YouTubeHideAds(14921): SponsorBlock response cached
+12-01 23:07:32.286 I/YouTubeHideAds(14921): SponsorBlock seek accepted endMs=71341
+12-01 23:07:32.611 I/YouTubeHideAds(14921): Component replaced: video_display_carousel_button_group_layout.eml-fe|357c89919616efc2|
+12-01 23:07:32.628 I/YouTubeHideAds(14921): Component replaced: images_post_root_slim.eml-fe|b7d46c3de415d506|CellType|
+12-01 23:07:32.629 I/YouTubeHideAds(14921): Component replaced: images_post_root_slim.eml-fe|b7d46c3de415d506|CellType|
+12-01 23:07:32.768 I/YouTubeHideAds(14921): Component replaced: video_display_button_group_layout.eml-fe|8144a2959cbb44a3|
+12-01 23:08:00.186 I/YouTubeHideAds(14921): Captions automatic selection DEFAULT reason 2: en / .en
+12-01 23:08:00.225 I/YouTubeHideAds(14921): Video quality list: selected Auto
+12-01 23:08:00.234 I/YouTubeHideAds(14921): Video quality list: selected 240p
+12-01 23:08:00.322 I/YouTubeHideAds(14921): SponsorBlock playback generation changed
+12-01 23:08:00.322 I/YouTubeHideAds(14921): SponsorBlock cross-video cache hit
+12-01 23:08:01.047 I/YouTubeHideAds(14921): Component replaced: video_display_button_group_layout.eml-fe|8144a2959cbb44a3|
+12-01 23:08:01.088 I/YouTubeHideAds(14921): Component replaced: video_lockup_with_attachment.eml-fe|50ad38b3bbc1e49b|CellType|video_lockup_attachments.eml-fe|b899bc4bacb26160|ContainerType|expandable_metadata.eml-fe|16d45b0a7fdcef67|inline_expansion.eml-fe|58241e79968cf6d3|ContainerType|inline_expander.eml-fe|c94802f56
+12-01 23:08:01.089 I/YouTubeHideAds(14921): Component replaced: video_lockup_with_attachment.eml-fe|50ad38b3bbc1e49b|CellType|video_lockup_attachments.eml-fe|b899bc4bacb26160|ContainerType|expandable_metadata.eml-fe|16d45b0a7fdcef67|inline_expansion.eml-fe|58241e79968cf6d3|ContainerType|inline_expander.eml-fe|c94802f56
+12-01 23:08:16.826 I/YouTubeHideAds(14921): Downloads native save command constructed
+12-01 23:08:16.828 I/YouTubeHideAds(14921): Downloads current-video action dispatched
+12-01 23:08:27.575 I/YouTubeHideAds(14921): Captions automatic selection DEFAULT reason 2: en / .en
+12-01 23:08:27.623 I/YouTubeHideAds(14921): Video quality list: selected Auto
+12-01 23:08:27.817 I/YouTubeHideAds(14921): Captions automatic selection DEFAULT reason 0: en / .en
+12-01 23:08:27.818 I/YouTubeHideAds(14921): Video quality list: selected 480p
+12-01 23:08:27.827 I/YouTubeHideAds(14921): Original audio selected: en-US.4
+12-01 23:08:28.878 I/YouTubeHideAds(14921): Component replaced: full_width_square_image_layout.eml-fe|acd0e6d5fca2c99c|CellType|
+12-01 23:08:28.879 I/YouTubeHideAds(14921): Component replaced: full_width_square_image_layout.eml-fe|acd0e6d5fca2c99c|CellType|ContainerType|
+12-01 23:08:28.880 I/YouTubeHideAds(14921): Component replaced: full_width_square_image_layout.eml-fe|acd0e6d5fca2c99c|CellType|
+12-01 23:08:30.278 I/YouTubeHideAds(14921): SponsorBlock playback generation changed
+12-01 23:08:30.278 I/YouTubeHideAds(14921): SponsorBlock hash-prefix request started
+12-01 23:08:31.269 I/YouTubeHideAds(14921): SponsorBlock response cached
+12-01 23:09:48.356 I/YouTubeHideAds(14921): Captions automatic selection DEFAULT reason 2: en-US / .en-US.njLgzgtehjs
+12-01 23:09:48.402 I/YouTubeHideAds(14921): Video quality list: selected Auto
+12-01 23:09:48.412 I/YouTubeHideAds(14921): Video quality list: selected 480p
+12-01 23:09:48.494 I/YouTubeHideAds(14921): SponsorBlock playback generation changed
+12-01 23:09:48.494 I/YouTubeHideAds(14921): SponsorBlock hash-prefix request started
+12-01 23:09:49.845 I/YouTubeHideAds(14921): SponsorBlock response cached
+12-01 23:09:50.683 I/YouTubeHideAds(14921): RYD request failed: java.util.concurrent.CompletionException: javax.net.ssl.SSLHandshakeException: Certificate chain does not conform to required transparency policy: NOT_ENOUGH_SCTS
+12-01 23:09:56.633 I/YouTubeHideAds(14921): Downloads current-video action dispatched
+12-01 23:09:57.294 I/YouTubeHideAds(14921): Downloads: declined offline response replaced
+12-01 23:10:43.374 I/YouTubeHideAds(14921): Downloads: declined offline response replaced
+12-01 23:10:43.608 I/YouTubeHideAds(14921): Downloads: declined offline response replaced
+12-01 23:10:45.032 I/YouTubeHideAds(14921): Downloads plain stream requested with GET
+12-01 23:11:52.866 I/YouTubeHideAds(14921): RYD request failed: java.util.concurrent.CompletionException: javax.net.ssl.SSLHandshakeException: Certificate chain does not conform to required transparency policy: NOT_ENOUGH_SCTS
+12-01 23:12:19.368 I/YouTubeHideAds(14921): YouTube Premium header promotion button removed
+12-01 23:12:19.370 I/YouTubeHideAds(14921): YouTube Premium header promotion button removed
+12-01 23:13:20.986 I/YouTubeHideAds(19105): Music background playback self-check passed (12 cases)
+12-01 23:13:21.081 I/YouTubeHideAds(19105): Background playback candidates: [public static boolean aakx.k(amda)]
+12-01 23:13:21.131 I/YouTubeHideAds(19105): Background playback candidates: [public final void jlr.c(int, hux, boolean)]
+12-01 23:13:21.134 I/YouTubeHideAds(19105): Music background playback hooks installed (eligibility, kids policy)
+12-01 23:13:21.134 I/YouTubeHideAds(19105): Music Premium UI self-check passed (15 cases)
+12-01 23:13:21.204 I/YouTubeHideAds(19105): Music Premium role account: Livc;->l()V
+12-01 23:13:21.204 I/YouTubeHideAds(19105): Music Premium role membership: Laiak;->aj()Ljava/lang/CharSequence;
+12-01 23:13:21.204 I/YouTubeHideAds(19105): Music Premium role floating layout: Lcom/google/android/apps/youtube/music/activities/MusicActivity;->d()Landroid/view/View;
+12-01 23:13:21.205 I/YouTubeHideAds(19105): Music Premium role navigation enum converter: Lalqo;->a(I)Lalqo;
+12-01 23:13:21.220 I/YouTubeHideAds(19105): Music Premium role navigation: Lhic;->a(Ljava/lang/Object;)V
+12-01 23:13:21.244 I/YouTubeHideAds(19105): Music Premium UI hooks installed (account, membership, Upgrade tab, mealbar)
+12-01 23:13:21.244 I/YouTubeHideAds(19105): Music audio policy/scope self-check passed (12 cases)
+12-01 23:13:21.284 I/YouTubeHideAds(19105): Music exclusive audio hooks installed (capability, scoped external restriction)
+12-01 23:13:21.290 I/YouTubeHideAds(19105): Music Audio/Video counterpart self-check passed (39 cases)
+12-01 23:13:21.299 I/YouTubeHideAds(19105): Music Audio/Video queue discovery accepted: enqueue
+12-01 23:13:21.300 I/YouTubeHideAds(19105): Music Audio/Video queue discovery accepted: storage
+12-01 23:13:21.300 I/YouTubeHideAds(19105): Music Audio/Video queue discovery accepted: index and displays
+12-01 23:13:21.302 I/YouTubeHideAds(19105): Music Audio/Video queue discovery accepted: remover
+12-01 23:13:21.302 I/YouTubeHideAds(19105): Music Audio/Video queue discovery accepted: ID, executor and constructor
+12-01 23:13:21.303 I/YouTubeHideAds(19105): Music Audio/Video queue discovery accepted: deoptimization
+12-01 23:13:21.303 I/YouTubeHideAds(19105): Music Audio/Video queue roles installed
+12-01 23:13:21.304 I/YouTubeHideAds(19105): Music Audio/Video Activity dispatcher installed
+12-01 23:13:21.305 I/YouTubeHideAds(19105): Downloads protocol self-check passed (12 cases)
+12-01 23:13:21.314 I/YouTubeHideAds(19105): Downloads command hook installed
+12-01 23:13:21.326 I/YouTubeHideAds(19105): Downloads offlineability hook installed
+12-01 23:13:21.342 I/YouTubeHideAds(19105): Downloads host protobuf parser resolved
+12-01 23:13:21.343 I/YouTubeHideAds(19105): Downloads offline response hook installed
+12-01 23:13:21.344 I/YouTubeHideAds(19105): Music download current-track hook installed
+12-01 23:13:21.354 I/YouTubeHideAds(19105): Downloads policy refresh hooks installed
+12-01 23:13:21.357 I/YouTubeHideAds(19105): Downloads plain-stream request hook installed
+12-01 23:13:21.368 I/YouTubeHideAds(19105): Downloads activity command router installed
+12-01 23:13:21.368 I/YouTubeHideAds(19105): Music welcome offer self-check passed (12 cases)
+12-01 23:13:21.381 I/YouTubeHideAds(19105): Music welcome offer binding: Lsrd;->d(Lammz;)V
+12-01 23:13:21.382 I/YouTubeHideAds(19105): Music welcome offer hook installed
+12-01 23:13:21.383 I/YouTubeHideAds(19105): Music ad self-check passed (26 cases)
+12-01 23:13:21.392 I/YouTubeHideAds(19105): Playables typed element serializer resolved
+12-01 23:13:21.408 I/YouTubeHideAds(19105): Ad component hook installed
+12-01 23:13:21.416 I/YouTubeHideAds(19105): Fullscreen dialog hook installed
+12-01 23:13:21.427 I/YouTubeHideAds(19105): Music video ad activation hook installed
+12-01 23:13:21.427 I/YouTubeHideAds(19105): Music ad hook discovery finished
+12-01 23:13:21.442 I/YouTubeHideAds(19105): Settings lifecycle hook installed
+12-01 23:13:21.495 I/YouTubeHideAds(19105): Music application ad snapshot: [1, 1, 1, 1, 1, 1, 1, 1, 1]
+12-01 23:13:21.581 I/YouTubeHideAds(19105): Music exclusive audio authorized: audio-only capability
+12-01 23:13:21.691 I/YouTubeHideAds(19105): Music Audio/Video queue captured
+12-01 23:13:21.732 I/YouTubeHideAds(19105): Music Audio/Video Activity resume callback received
+12-01 23:13:21.732 I/YouTubeHideAds(19105): Music Audio/Video Music Activity matched
+12-01 23:13:21.801 I/YouTubeHideAds(19105): Downloads command context captured
+12-01 23:13:21.801 I/YouTubeHideAds(19105): Downloads resolver callback active
+12-01 23:13:21.811 I/YouTubeHideAds(19105): Music Premium UI hidden: Upgrade tab
+12-01 23:13:21.840 I/YouTubeHideAds(19105): Component replaced: music_compact_banner.eml-fe|82bbbcee99c869a6|CellType|ContainerType|ContainerType|
+12-01 23:13:21.841 I/YouTubeHideAds(19105): Component replaced: music_compact_banner.eml-fe|82bbbcee99c869a6|CellType|ContainerType|ContainerType|
+12-01 23:13:21.841 I/YouTubeHideAds(19105): Component replaced: music_compact_banner.eml-fe|82bbbcee99c869a6|CellType|ContainerType|
+12-01 23:13:21.841 I/YouTubeHideAds(19105): Component replaced: music_compact_banner.eml-fe|82bbbcee99c869a6|CellType|
+12-01 23:13:22.009 I/YouTubeHideAds(19105): Music background playback authorized: kids policy
+12-01 23:13:23.606 I/YouTubeHideAds(19105): Music background playback authorized: eligibility
+12-01 23:13:23.613 I/YouTubeHideAds(19105): Music download current-track binding published
+12-01 23:13:23.625 I/YouTubeHideAds(19105): Music exclusive audio authorized: external playback restriction
