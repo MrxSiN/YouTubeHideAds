@@ -2,23 +2,23 @@
   "schema": "youtubehideads-toolchains-v1",
   "xax": {
     "repository": "https://github.com/MrxSiN/XAX",
-    "commit": "fa6d2edf9794eb7911e2944c793940faaa80fec3",
+    "commit": "f02b613d6bc7db46f021aa81de00aeb07728455c",
     "compiler": "compiler/bootstrap/windows/xaxc-windows-x86_64.exe",
-    "compiler_sha256": "8f0d23e1b749a10969b7cdd1db4d4a57705c4aa9a15cc04906ad497963409f9f",
-    "production_ledger": "0036",
-    "reason": "Build 164 moves to the latest main and its validated ledger 0036 Windows seed. Building the unchanged build 163 store with it reproduces the recorded build 163 production DEX byte for byte (all four files), so the move changes no application bytes by itself. Latest main checked 2026-11-18.",
-    "latest_main_checked": "fa6d2edf9794eb7911e2944c793940faaa80fec3"
+    "compiler_sha256": "9f04325a8162accc5070a0f61939e90ecaa1c73c5a2b5c28d0ce83524bb180d8",
+    "production_ledger": "0048",
+    "reason": "Moved to latest main (ledger 0048) for the YouTube 21.47 fixes. Its xaxc verifies the fixed store, replays both transactions to the same bytes as the 0036 compiler, and rejects a stale replay. Built with it, the 1.4.1 store gives an APK byte-identical to the 1.4.1 release (evidence/youtube_2147_20261201/build.json). Latest main checked 2026-12-01.",
+    "latest_main_checked": "f02b613d6bc7db46f021aa81de00aeb07728455c"
   },
   "xax_mcp": {
     "repository": "https://github.com/MrxSiN/XAX-MCP",
-    "commit": "abc12e43150befffe32a1f3957e2b9d984e8fb8c",
+    "commit": "543ac3cac0688946814ef5daea4275da0375ab7c",
     "use": "Capability inspection only. The connected server grants read access without a store; native compiler CLI performs edits and builds."
   },
   "bbc": {
     "repository": "https://github.com/MrxSiN/BBC",
-    "commit": "0039cccc8fdfec12ba59cd570121cd0992b92673",
-    "use": "Latest main checked 2026-11-18 (unchanged since build 163); Brainfuck commands and every packaged native input retained unchanged. No BBC build or ABI migration.",
-    "retained_abi_reason": "Current BBC shared libraries have a different tape/budget contract. This feature reuses the existing digest-pinned and3 bfc_call_v1 library; no ABI migration."
+    "commit": "ff47c76f662e23fd94c81d7b8bf80c34b656b367",
+    "use": "Latest main checked 2026-12-01. Changes since 0039ccc are XAX pin moves (0037-0046) and fixtures; no policy source or BBC pass changes. Packaged native policy libraries retained unchanged.",
+    "retained_abi_reason": "BBC main still builds bfc_call_v1 shared libraries only through XAX's SDK with a 65,536-cell tape that ignores the instruction budget (BBC docs/05_STATUS.md, 25_NATIVE_COMPILE.md: not migrated). This app ships the 4,096-cell budgeted bfc_call_v1 ABI, so the existing digest-pinned libraries stay; no ABI migration."
   },
   "aapt2": {
     "version": "9.5.1-16666295",

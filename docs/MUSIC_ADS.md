@@ -54,6 +54,12 @@ entry, dialog, sections, rows, switch persistence and BF snapshot design as YouT
 is resolved by name for those shared views because its settings theme does not provide every text-style
 attribute. New Music labels have English resource defaults.
 
+The entry's "Settings" row inflates Music's own `preference_material` row, so it lines up with Music's rows. It is
+attached when the Settings window gains focus and again whenever Music recreates its root page
+(`SettingsHeadersFragment.onViewCreated`), so it stays after a sub-page and Back. In Music the module page uses a black
+background and Music's 24 dp row inset; YouTube keeps its own look.
+[Evidence](../evidence/youtube_2147_20261201/README.md#second-development-build-music-settings-ui-stages-02-03).
+
 The existing dialog holder supplies only its page stack and dialog bookkeeping in Music. The shared
 scaffold runs the SponsorBlock color-picker checks in YouTube only; Music does not initialize
 SponsorBlock playback or networking to display its ad settings.

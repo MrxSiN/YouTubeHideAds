@@ -8,6 +8,7 @@ original hashes, screenshots, logs and measurements when documentation changes.
 
 | Session | Builds and scope |
 | --- | --- |
+| [YouTube 21.47.483](youtube_2147_20261201/README.md) | 1.4.1 (166) on YouTube 21.47.483: failed background-playback and downloads roles, development builds: startup, background playback (regular and kids), in-app download, Music startup, Music settings entry alignment and re-attach, Music page colors; XAX 0048 pin check; ThreadsHideAds mechanism review |
 | [Release 1.4.1](release_1_4_1_20261130/README.md) | 166. Version transactions, signed APK (new key 1218cf62), installed as an update over the development build, YouTube and Music startup checks |
 | [Music 9.47.52](music_947_20261130/README.md) | 1.4.1 (166) code, measured on a versionCode 165 development APK: kids-policy discovery fix, Music live settings and the new signing key; before/after Music startup, screen-off playback, live Upgrade-tab toggle, YouTube startup regression |
 | [Release 1.4.0](release_1_4_0_20261118/README.md) | 165. Version transactions, release-signed APK installed over 1.3.0, YouTube and Music startup and video-open checks |

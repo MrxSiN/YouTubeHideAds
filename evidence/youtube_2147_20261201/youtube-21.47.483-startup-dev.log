@@ -1,0 +1,78 @@
+--------- beginning of main
+12-01 22:58:43.513 I/YouTubeHideAds(13762): Playables self-check (16 cases)=true
+12-01 22:58:43.513 I/YouTubeHideAds(13762): Playables complete self-check (24 cases)=true
+12-01 22:58:43.514 I/YouTubeHideAds(13762): Player swipe self-check (28 cases)=true
+12-01 22:58:43.514 I/YouTubeHideAds(13762): Feed content self-check (72 cases)=true
+12-01 22:58:43.514 I/YouTubeHideAds(13762): Downloads protocol self-check passed (12 cases)
+12-01 22:58:43.577 I/YouTubeHideAds(13762): Downloads command hook installed
+12-01 22:58:43.606 I/YouTubeHideAds(13762): Downloads offlineability hook installed
+12-01 22:58:43.650 I/YouTubeHideAds(13762): Downloads host protobuf parser resolved
+12-01 22:58:43.652 I/YouTubeHideAds(13762): Downloads offline response hook installed
+12-01 22:58:43.664 I/YouTubeHideAds(13762): Music download current-track hook installed
+12-01 22:58:43.676 I/YouTubeHideAds(13762): Downloads policy refresh hooks installed
+12-01 22:58:43.707 I/YouTubeHideAds(13762): Downloads plain-stream request hook installed
+12-01 22:58:43.708 I/YouTubeHideAds(13762): Downloads plain-stream request hook installed
+12-01 22:58:43.723 I/YouTubeHideAds(13762): Downloads activity command router installed
+12-01 22:58:43.735 I/YouTubeHideAds(13762): YouTube Premium header hook installed
+12-01 22:58:43.745 I/YouTubeHideAds(13762): SponsorBlock seekbar constructor candidates=1
+12-01 22:58:43.746 I/YouTubeHideAds(13762): SponsorBlock seekbar draw candidates=1
+12-01 22:58:43.749 I/YouTubeHideAds(13762): SponsorBlock seekbar rectangle candidates=1
+12-01 22:58:43.749 I/YouTubeHideAds(13762): SponsorBlock seekbar Canvas hook installed with typed rectangle
+12-01 22:58:43.761 I/YouTubeHideAds(13762): Background playback player observer installed at startup
+12-01 22:58:43.761 I/YouTubeHideAds(13762): Ad policy self-check passed (70 cases)
+12-01 22:58:43.761 I/YouTubeHideAds(13762): Video ad activation hook installed
+12-01 22:58:43.772 I/YouTubeHideAds(13762): Player ad layout hook installed
+12-01 22:58:43.792 I/YouTubeHideAds(13762): Ad component hook installed
+12-01 22:58:43.792 I/YouTubeHideAds(13762): Premium offer hook installed
+12-01 22:58:43.806 I/YouTubeHideAds(13762): Fullscreen dialog hook installed
+12-01 22:58:43.835 I/YouTubeHideAds(13762): Typed engagement panel identifier resolved
+12-01 22:58:43.836 I/YouTubeHideAds(13762): Engagement ad panel hook installed
+12-01 22:58:43.838 I/YouTubeHideAds(13762): SponsorBlock self-check passed (277 cases)
+12-01 22:58:43.839 I/YouTubeHideAds(13762): SponsorBlock network self-check (18 cases)=true
+12-01 22:58:43.839 I/YouTubeHideAds(13762): SponsorBlock controls self-check (20 cases)=true
+12-01 22:58:43.840 I/YouTubeHideAds(13762): SponsorBlock integration self-check (67 cases)=true
+12-01 22:58:43.853 I/YouTubeHideAds(13762): SponsorBlock player hook installed
+12-01 22:58:43.880 I/YouTubeHideAds(13762): Player seek source: SEEK_SOURCE_UNKNOWN
+12-01 22:58:43.880 I/YouTubeHideAds(13762): Player video ID and seek bridge resolved
+12-01 22:58:43.880 I/YouTubeHideAds(13762): Player duration and active-generation bridge resolved
+12-01 22:58:43.894 I/YouTubeHideAds(13762): Shorts ad selection hook installed
+12-01 22:58:43.894 I/YouTubeHideAds(13762): Ad hook discovery finished
+12-01 22:58:43.964 I/YouTubeHideAds(13762): Shorts feed removal hooks installed (paired, insert, response, restore, seed)
+12-01 22:58:43.980 I/YouTubeHideAds(13762): Playables typed element serializer resolved
+12-01 22:58:43.993 I/YouTubeHideAds(13762): Fullscreen swipe state hook installed; touch binds to the actual player Activity
+12-01 22:58:43.995 I/YouTubeHideAds(13762): Feed context bindings resolved height=d touch=k
+12-01 22:58:43.995 I/YouTubeHideAds(13762): AI/audio self-check (60 cases)=true
+12-01 22:58:44.022 I/YouTubeHideAds(13762): Original audio hook installed: public final void asdb.a(apgk)
+12-01 22:58:44.023 I/YouTubeHideAds(13762): Playback speed hook installed
+12-01 22:58:44.123 I/YouTubeHideAds(13762): Captions hook installed: public final void atbk.n(aror)
+12-01 22:58:44.123 I/YouTubeHideAds(13762): Return YouTube Dislike ready
+12-01 22:58:44.123 I/YouTubeHideAds(13762): Speed button hook installed
+12-01 22:58:44.124 I/YouTubeHideAds(13762): Loop video hook installed
+12-01 22:58:44.150 I/YouTubeHideAds(13762): Tap to seek hook installed
+12-01 22:58:44.163 I/YouTubeHideAds(13762): Default video quality hooks installed
+12-01 22:58:44.176 I/YouTubeHideAds(13762): DeArrow thumbnail hook installed
+12-01 22:58:44.188 I/YouTubeHideAds(13762): Settings lifecycle hook installed
+12-01 22:58:44.578 I/YouTubeHideAds(13762): Downloads command context captured
+12-01 22:58:44.579 I/YouTubeHideAds(13762): Downloads resolver callback active
+12-01 22:58:44.600 I/YouTubeHideAds(13762): Background playback self-check (28 cases)=true
+12-01 22:58:44.728 I/YouTubeHideAds(13762): Background playback candidates: [public static boolean armf.l(bhsg)]
+12-01 22:58:44.757 I/YouTubeHideAds(13762): Background playback candidates: []
+12-01 22:58:44.774 I/YouTubeHideAds(13762): Background playback candidates: [private final void rpp.s(int, boolean, boolean, boolean, bkbg)]
+12-01 22:58:44.774 I/YouTubeHideAds(13762): Background playback candidates: [static void jhq.<clinit>()]
+12-01 22:58:44.815 I/YouTubeHideAds(13762): Background playback candidates: [public final java.lang.Object oqs.a(java.lang.Object)]
+12-01 22:58:44.838 I/YouTubeHideAds(13762): Background playback candidates: [public final boolean iwv.f()]
+12-01 22:58:44.950 I/YouTubeHideAds(13762): Background playback candidates: [public final boolean qbw.e()]
+12-01 22:58:44.953 I/YouTubeHideAds(13762): Background playback candidates: [public final boolean akzx.m(int, long, boolean)]
+12-01 22:58:44.953 I/YouTubeHideAds(13762): Background playback candidates: [public final void com.google.android.apps.youtube.app.player.YouTubePlayerViewNotForReflection.l(jhq)]
+12-01 22:58:45.090 I/YouTubeHideAds(13762): Background playback hooks installed (manager, kids, settings, scoped resume flag, player context)
+12-01 22:58:45.398 I/YouTubeHideAds(13762): Component replaced: video_display_button_group_layout.eml-fe|29a95872b2bc9c74|
+12-01 22:58:46.266 I/YouTubeHideAds(13762): Video ad suppressed
+12-01 22:58:46.287 I/YouTubeHideAds(13762): Music download current-track binding published
+12-01 22:58:46.436 I/YouTubeHideAds(13762): Player calibration playbackType=1 durationMs=55193
+12-01 22:58:46.436 I/YouTubeHideAds(13762): SponsorBlock playback generation changed
+12-01 22:58:46.436 I/YouTubeHideAds(13762): SponsorBlock hash-prefix request started
+12-01 22:58:47.451 I/YouTubeHideAds(13762): Player calibration playbackType=1 durationMs=55193
+12-01 22:58:47.893 I/YouTubeHideAds(13762): SponsorBlock response cached
+12-01 22:58:48.475 I/YouTubeHideAds(13762): Player calibration playbackType=1 durationMs=55193
+12-01 22:58:51.795 I/YouTubeHideAds(13762): Component replaced: video_display_button_group_layout.eml-fe|29a95872b2bc9c74|
+12-01 22:58:56.843 I/YouTubeHideAds(13762): Default video quality: no quality list for this video, nothing selected

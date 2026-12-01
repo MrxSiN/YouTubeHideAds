@@ -1,0 +1,69 @@
+{
+  "status": "EXECUTED",
+  "package": "io.github.mrxsin.youtubehideads",
+  "version_name": "1.4.1",
+  "version_code": 166,
+  "source_sha256": "f4fed5fcf8937f70c12caff319c333abef26aa09978b5d2c05e8341b3044aff4",
+  "source_root": "c6de78a037e104080f3fe07d7e6f3422c30ed7a2cb4454b4d1f2869633ada270",
+  "transactions": "../../source/xax/transactions/youtube-21.47-20261201/manifest.json",
+  "native_compiler": {
+    "xax_commit": "f02b613d6bc7db46f021aa81de00aeb07728455c",
+    "ledger": "0048",
+    "sha256": "9f04325a8162accc5070a0f61939e90ecaa1c73c5a2b5c28d0ce83524bb180d8"
+  },
+  "build_inputs": "11 native libraries and classes4.dex extracted from the installed 1.4.1 release APK (SHA-256 3f513905...0398), the 1.4.1 branding archive rebuilt with AAPT2 9.3.1 (BLAKE3 8e534079...96d3, equal to its pin), and the signing transport (declared digest, deleted after the build)",
+  "pin_move_check": {
+    "store": "release 1.4.1 (38d2af85...3423)",
+    "result": "APK byte-identical to the 1.4.1 release",
+    "apk_sha256": "3f513905ca239254ed96e82fb9298f4ee5fee1178a8d515e5628ed954e9a0398"
+  },
+  "apk": {
+    "file": "YouTubeHideAds-dev.apk",
+    "sha256": "5ce0b36fed0fae5af54aad107ec2e91f769f213029ae0a93c1fead55ef12f8ce",
+    "bytes": 4624879,
+    "signer_certificate_sha256": "1218cf622afdf8ecec0d46b7a13b6377013d865ec7dc86303098a27a065e4c0f",
+    "dex_sha256": {
+      "classes.dex": "b9368e6aa4d078d0c46aed5c1dc58d3c4184575473ffd840927dc1fcefde18f3",
+      "classes2.dex": "3a7e7553fc18801de0d336f0fa684b499aa4c48bfbce683b535bcb838cca3d5a",
+      "classes3.dex": "06774cc6c4cb31e8d6d79017e104778f4bfd97315db7a127edc968a6e720a69b",
+      "classes4.dex": "6537bd6a18aea4344313569c8d10797a3bfadc943d19921629b430f6b4b2803e"
+    },
+    "differs_from_1_4_1_apk": [
+      "classes.dex",
+      "classes2.dex"
+    ]
+  },
+  "apk_dev2": {
+    "file": "YouTubeHideAds-dev.apk (stages 00-03)",
+    "sha256": "13109a149b414c0482ebb93947f72d013ac9f6f29ec0749b7b80000d3fccb172",
+    "bytes": 4641263,
+    "source_sha256": "46811e1afde0bd21993f2233e327b06dff1d361bbf69db19558ecd2861715760",
+    "source_root": "b7f84a442591c838d93aee4049bb3720c34bdb73095313e54716d6933353323a",
+    "signer_certificate_sha256": "1218cf622afdf8ecec0d46b7a13b6377013d865ec7dc86303098a27a065e4c0f",
+    "dex_sha256": {
+      "classes.dex": "8c03c3e7a8565a0b29b3ac18542cab43e62f8ba75424aa939269adace07630a0",
+      "classes2.dex": "ad6567d5f4d9b186c451bdb91c559cd98e5a7ed6aebe65a59999f0db4dad6150",
+      "classes3.dex": "06774cc6c4cb31e8d6d79017e104778f4bfd97315db7a127edc968a6e720a69b",
+      "classes4.dex": "6537bd6a18aea4344313569c8d10797a3bfadc943d19921629b430f6b4b2803e"
+    },
+    "signing": "saved transport outside the repository, created once by the owner"
+  },
+  "apk_dev3": {
+    "file": "YouTubeHideAds-dev.apk (stages 00-04)",
+    "sha256": "96f728a57793adb21db100cc0f3d50a1d07eecb6430161c3ec4d5c13ac1ba505",
+    "bytes": 4641263,
+    "source_sha256": "7ff724be31e50699cf9f568095bc1815c79ed02eda28293a16fd4759cac7b06f",
+    "source_root": "f3def409b1fd97a2c74a9e7d74aa572f2fd3d204b71e4491302871d8b58956ed",
+    "signer_certificate_sha256": "1218cf622afdf8ecec0d46b7a13b6377013d865ec7dc86303098a27a065e4c0f",
+    "dex_sha256": {
+      "classes.dex": "66cbdae6c3c3d9c8ed674291c51720f23a0ed94ee954c2096bc863ec41fc4de2",
+      "classes2.dex": "0cb273b65f80b0bc40945cc95e3ac1b33157a173272dc9ac99528ef46919fcc7",
+      "classes3.dex": "06774cc6c4cb31e8d6d79017e104778f4bfd97315db7a127edc968a6e720a69b",
+      "classes4.dex": "6537bd6a18aea4344313569c8d10797a3bfadc943d19921629b430f6b4b2803e"
+    },
+    "classes2_dex_bytes": {
+      "dev2": 660804,
+      "dev3": 660492
+    }
+  }
+}

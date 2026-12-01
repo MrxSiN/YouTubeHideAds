@@ -1,0 +1,59 @@
+--------- beginning of main
+I/YouTubeHideAds( 9619): Music background playback self-check passed (12 cases)
+I/YouTubeHideAds( 9619): Background playback candidates: [public static boolean aakx.k(amda)]
+I/YouTubeHideAds( 9619): Background playback candidates: [public final void jlr.c(int, hux, boolean)]
+I/YouTubeHideAds( 9619): Music background playback hooks installed (eligibility, kids policy)
+I/YouTubeHideAds( 9619): Music Premium UI self-check passed (15 cases)
+I/YouTubeHideAds( 9619): Music Premium role account: Livc;->l()V
+I/YouTubeHideAds( 9619): Music Premium role membership: Laiak;->aj()Ljava/lang/CharSequence;
+I/YouTubeHideAds( 9619): Music Premium role floating layout: Lcom/google/android/apps/youtube/music/activities/MusicActivity;->d()Landroid/view/View;
+I/YouTubeHideAds( 9619): Music Premium role navigation enum converter: Lalqo;->a(I)Lalqo;
+I/YouTubeHideAds( 9619): Music Premium role navigation: Lhic;->a(Ljava/lang/Object;)V
+I/YouTubeHideAds( 9619): Music Premium UI hooks installed (account, membership, Upgrade tab, mealbar)
+I/YouTubeHideAds( 9619): Music audio policy/scope self-check passed (12 cases)
+I/YouTubeHideAds( 9619): Music exclusive audio hooks installed (capability, scoped external restriction)
+I/YouTubeHideAds( 9619): Music Audio/Video counterpart self-check passed (39 cases)
+I/YouTubeHideAds( 9619): Music Audio/Video queue discovery accepted: enqueue
+I/YouTubeHideAds( 9619): Music Audio/Video queue discovery accepted: storage
+I/YouTubeHideAds( 9619): Music Audio/Video queue discovery accepted: index and displays
+I/YouTubeHideAds( 9619): Music Audio/Video queue discovery accepted: remover
+I/YouTubeHideAds( 9619): Music Audio/Video queue discovery accepted: ID, executor and constructor
+I/YouTubeHideAds( 9619): Music Audio/Video queue discovery accepted: deoptimization
+I/YouTubeHideAds( 9619): Music Audio/Video queue roles installed
+I/YouTubeHideAds( 9619): Music Audio/Video Activity dispatcher installed
+I/YouTubeHideAds( 9619): Downloads protocol self-check passed (12 cases)
+I/YouTubeHideAds( 9619): Downloads command hook installed
+I/YouTubeHideAds( 9619): Downloads offlineability hook installed
+I/YouTubeHideAds( 9619): Downloads host protobuf parser resolved
+I/YouTubeHideAds( 9619): Downloads offline response hook installed
+I/YouTubeHideAds( 9619): Music download current-track hook installed
+I/YouTubeHideAds( 9619): Downloads policy refresh hooks installed
+I/YouTubeHideAds( 9619): Downloads plain-stream request hook installed
+I/YouTubeHideAds( 9619): Downloads activity command router installed
+I/YouTubeHideAds( 9619): Music welcome offer self-check passed (12 cases)
+I/YouTubeHideAds( 9619): Music welcome offer binding: Lsrd;->d(Lammz;)V
+I/YouTubeHideAds( 9619): Music welcome offer hook installed
+I/YouTubeHideAds( 9619): Music ad self-check passed (26 cases)
+I/YouTubeHideAds( 9619): Playables typed element serializer resolved
+I/YouTubeHideAds( 9619): Ad component hook installed
+I/YouTubeHideAds( 9619): Fullscreen dialog hook installed
+I/YouTubeHideAds( 9619): Music video ad activation hook installed
+I/YouTubeHideAds( 9619): Music ad hook discovery finished
+I/YouTubeHideAds( 9619): Settings lifecycle hook installed
+I/YouTubeHideAds( 9619): Music application ad snapshot: [1, 1, 1, 1, 1, 1, 1, 1, 1]
+I/YouTubeHideAds( 9619): Music exclusive audio authorized: audio-only capability
+I/YouTubeHideAds( 9619): Music Audio/Video queue captured
+I/YouTubeHideAds( 9619): Music Audio/Video Activity resume callback received
+I/YouTubeHideAds( 9619): Music Audio/Video Music Activity matched
+I/YouTubeHideAds( 9619): Music Premium UI hidden: Upgrade tab
+I/YouTubeHideAds( 9619): Music background playback authorized: kids policy
+I/YouTubeHideAds( 9619): Downloads command context captured
+I/YouTubeHideAds( 9619): Downloads resolver callback active
+I/YouTubeHideAds( 9619): Fullscreen promotion blocked
+I/YouTubeHideAds( 9619): Component replaced: music_compact_banner.eml-fe|82bbbcee99c869a6|CellType|ContainerType|ContainerType|
+I/YouTubeHideAds( 9619): Component replaced: music_compact_banner.eml-fe|82bbbcee99c869a6|CellType|ContainerType|ContainerType|
+I/YouTubeHideAds( 9619): Component replaced: music_compact_banner.eml-fe|82bbbcee99c869a6|CellType|ContainerType|
+I/YouTubeHideAds( 9619): Component replaced: music_compact_banner.eml-fe|82bbbcee99c869a6|CellType|
+I/YouTubeHideAds( 9619): Music background playback authorized: eligibility
+I/YouTubeHideAds( 9619): Music download current-track binding published
+I/YouTubeHideAds( 9619): Music exclusive audio authorized: external playback restriction
