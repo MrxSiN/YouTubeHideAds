@@ -8,7 +8,7 @@ original hashes, screenshots, logs and measurements when documentation changes.
 
 | Session | Builds and scope |
 | --- | --- |
-| [Downloads 1DM and abstract callers](downloads_1dm_20261202/README.md) | Development build on 1.4.2 (167): caller-deoptimization fix, 1DM and share-sheet external downloads, Always ask switch; YouTube and Music startup, share sheet from a Download tap |
+| [Downloads 1DM and abstract callers](downloads_1dm_20261202/README.md) | Development build on 1.4.2 (167): caller-deoptimization fix, 1DM and share-sheet external downloads, Always ask switch, in-app downloads above 1080p; YouTube and Music startup, share sheet, 1DM and Free Download Manager, a 2160p60 HDR download |
 | [Release 1.4.2](release_1_4_2_20261202/README.md) | 167. Version transactions, signed APK, installed as an update, YouTube 21.47.483 and Music startup checks |
 | [YouTube 21.47.483](youtube_2147_20261201/README.md) | 1.4.1 (166) on YouTube 21.47.483: failed background-playback and downloads roles, development builds: startup, background playback (regular and kids), in-app download, Music startup, Music settings entry alignment and re-attach, Music page colors; XAX 0048 pin check; ThreadsHideAds mechanism review |
 | [Release 1.4.1](release_1_4_1_20261130/README.md) | 166. Version transactions, signed APK (new key 1218cf62), installed as an update over the development build, YouTube and Music startup checks |

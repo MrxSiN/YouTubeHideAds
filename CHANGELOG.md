@@ -8,7 +8,8 @@
 - External downloads: 1DM+, 1DM and 1DM Lite join Seal, YTDLnis and NewPipe. When no listed app takes the
   link, Android's share sheet opens instead of an install hint. New switch **Always ask which app** opens the
   share sheet on every tap.
-- In-app downloads stay limited to 1080p by YouTube's offline system; use External downloads for higher resolutions.
+- In-app downloads are no longer capped at 1080p: the quality dialog offers 1440p, 2160p and 4320p when the video
+  has them (including 60 fps and HDR), and only the qualities the video has.
 - Toolchains: BBC pin moves to `61c5c4d`; XAX `f02b613` and XAX-MCP `543ac3c` are still latest.
 - [Transactions](source/xax/transactions/downloads-1dm-20261202/README.md) · [evidence](evidence/downloads_1dm_20261202/README.md).
 

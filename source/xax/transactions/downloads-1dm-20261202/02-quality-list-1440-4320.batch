@@ -1,0 +1,55 @@
+R 505037b60d0e1510bc545db1cf7cc3ed6dfba4c2f1781d83e098f6bd9bd6a31a
+F530
+define @q4320
+object 6 0x54666f726569676e2d66756e6374696f6e2d7631076a766d2d6c6463106a6176612f6c616e672f537472696e670534333230700001dc505a06f2802d6ec42fa8c159f8c828345ce2cb62acdb6cf0864f34809f2777
+end
+define @q2160
+object 6 0x54666f726569676e2d66756e6374696f6e2d7631076a766d2d6c6463106a6176612f6c616e672f537472696e670532313630700001dc505a06f2802d6ec42fa8c159f8c828345ce2cb62acdb6cf0864f34809f2777
+end
+define @q1440
+object 6 0x54666f726569676e2d66756e6374696f6e2d7631076a766d2d6c6463106a6176612f6c616e672f537472696e670531343430700001dc505a06f2802d6ec42fa8c159f8c828345ce2cb62acdb6cf0864f34809f2777
+end
+define @formats
+()->(T0)
+B0()
+N0 constant 10 -> T1
+N1 call.foreign entity=@q4320 -> T2
+N2 call.direct entity=F702 N0 N1 -> T0
+N3 constant 9 -> T1
+N4 call.foreign entity=@q2160 -> T2
+N5 call.direct entity=F702 N3 N4 -> T0
+N6 call.direct entity=F422 N2 N5 -> T0
+N7 constant 8 -> T1
+N8 call.foreign entity=@q1440 -> T2
+N9 call.direct entity=F702 N7 N8 -> T0
+N10 call.direct entity=F422 N6 N9 -> T0
+N11 constant 7 -> T1
+N12 call.foreign entity=9ab18f919b74360bbe5d43802b8e8093dfa036eacea6073f15f78e944897750e -> T2
+N13 call.direct entity=F702 N11 N12 -> T0
+N14 constant 2 -> T1
+N15 call.foreign entity=15a2785e7deb68bb09514b6a9b17395f7b424c45364dd0bf853ccfbf741d91f3 -> T2
+N16 call.direct entity=F702 N14 N15 -> T0
+N17 call.direct entity=F422 N13 N16 -> T0
+N18 constant 6 -> T1
+N19 call.foreign entity=f5d236dbbcefe588650a76f53e02a99300c55766223f6ca8a618f69f37f6c82e -> T2
+N20 call.direct entity=F702 N18 N19 -> T0
+N21 call.direct entity=F422 N17 N20 -> T0
+N22 constant 1 -> T1
+N23 call.foreign entity=e1d5ad3f60fbc0c982c35d6b65cffc4773b79e0440d4b71aa7f70921646afa9e -> T2
+N24 call.direct entity=F702 N22 N23 -> T0
+N25 call.direct entity=F422 N21 N24 -> T0
+N26 constant 4 -> T1
+N27 call.foreign entity=be0f6f5429a331879e2301697ca56f7e29d8ccb7aa34ac24c8495ed7fdacb42d -> T2
+N28 call.direct entity=F702 N26 N27 -> T0
+N29 call.direct entity=F422 N25 N28 -> T0
+N30 constant 3 -> T1
+N31 call.foreign entity=5df42ec4340fe8a3adead01650c9fb3e20d66822fa4b9cf33cffd7a9fc77c07a -> T2
+N32 call.direct entity=F702 N30 N31 -> T0
+N33 call.direct entity=F422 N29 N32 -> T0
+N34 call.direct entity=F422 N10 N33 -> T0
+ret N34
+T0 form2 d439fdd7e3e3777a18f2320ef32b3d3430792469c10a0c6a91d797671ea6d19e
+T1 bits32
+T2 form2 dc505a06f2802d6ec42fa8c159f8c828345ce2cb62acdb6cf0864f34809f2777
+end
+replace F530 @formats

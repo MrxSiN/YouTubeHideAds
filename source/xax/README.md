@@ -1,6 +1,7 @@
 Current canonical source is release 1.4.2 plus [downloads fixes for issue #22](transactions/downloads-1dm-20261202/README.md)
-(store SHA-256 `56bc27b7cfed0057f07dd1a758ca7592e826bb1f8c3bbaa0fd6e15aa607bd334`): abstract and native callers are no
-longer deoptimized, and external downloads add 1DM, a share-sheet fallback and an **Always ask which app** switch.
+(store SHA-256 `5c1f017ee159ca4431defd907b1c33335f01dd339504a8851a92a28f9734d24d`): abstract and native callers are no
+longer deoptimized, external downloads add 1DM, a share-sheet fallback and an **Always ask which app** switch, and
+in-app downloads offer 1440p, 2160p and 4320p when the video has them.
 [Evidence](../../evidence/downloads_1dm_20261202/README.md).
 
 Previously the canonical source was release **1.4.2/code 167** (store SHA-256

@@ -23,9 +23,13 @@ tap. Install and configure a downloader separately. No account tokens, signed st
 are passed to the downloader. On Android 11 and newer a listed app is only tried when the host can see
 it; otherwise the share sheet is used.
 
-In-app downloads use the host's own offline quality choices, which stop at 1080p (YouTube's offline
-format types are 144p, 360p, 480p, 720p, 1080p and audio). For a higher or original resolution, use
-External downloads with a downloader that supports it.
+In-app downloads offer every quality the video has, up to 4320p, including 50/60 fps and HDR streams:
+the dialog lists only the heights the video's streams provide (a 4K60 video shows 2160p and 1440p above
+1080p). YouTube's offline code already knows the 1440p, 2160p and 4320p offline types; the module adds
+them to the format list and raises the 1080p limit YouTube passes to its offline quality controller,
+only while In-app downloads is the active mode (restart the app after changing it). The host picks the
+stream codec (AV1, VP9 or H.264) and audio itself. Large downloads need the space: 2160p60 is roughly
+1 GB for five minutes. External downloads remain the way to get files outside the app.
 
 Choose **Choose export folder** once in each app, grant access to a folder, then choose
 **Export downloads**. Keep the app open until it finishes. **Cancel export** requests cooperative

@@ -22,7 +22,9 @@
     "offlineability_fields": {"offlineable": 1, "dialog": 2, "formats": 3},
     "format_fields": {"name": 1, "type": 3, "availability": 4},
     "free_availability": 1,
-    "quality_types": {"360p": 1, "720p": 2, "audio": 3, "144p": 4, "480p": 6, "1080p": 7},
+    "quality_types": {"360p": 1, "720p": 2, "audio": 3, "144p": 4, "480p": 6, "1080p": 7, "1440p": 8, "2160p": 9, "4320p": 10},
+    "format_list": "module list replaces the renderer's list on every offlineability response",
+    "height_limit": {"native": 1080, "raised_to": 4320, "only_when": "in_app mode, original limit 1-4319, AND3 authorized", "role": "<init>(SharedPreferences, ?, int, ?, ?) invoking Map.keySet(), unique"},
     "preserve": ["unknown commands", "removal", "refresh", "command containers", "unmatched senders", "ambiguous identifiers"],
     "playlist_prefix_normalization": "remove one leading VL from validated playlist IDs"
   },

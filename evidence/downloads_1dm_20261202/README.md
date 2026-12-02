@@ -17,3 +17,19 @@ Pixel 8 Pro, Android 17, Vector 2.2, YouTube 21.47.483, YouTube Music 9.47.52.
 
 The share-sheet screenshot is not kept because it shows personal contacts. Both switches were set back
 off afterwards.
+
+## Second development build: external managers and in-app downloads above 1080p
+
+Store `5c1f017e…d24d` (stages 02-04), APK SHA-256 `3310676e66adf86e86e531921218c7cff3ac17e6a2e65d65394d2266c5733012`,
+same phone. 1DM (`idm.internet.download.manager`) and Free Download Manager (`org.freedownloadmanager.fdm`) installed.
+
+| Check | Result |
+| --- | --- |
+| External downloads on, Always ask off, Download tap | EXECUTED: the intent goes straight to 1DM (`pkg=idm.internet.download.manager`); 1DM has two share targets of its own (downloader and browser), so Android asks which; "1DM" then opens 1DM with the link. 1DM's own first-run prompts were left alone. |
+| Always ask on, Download tap | EXECUTED: the share sheet lists both 1DM and Free Download Manager. |
+| Investigation | YouTube 21.47.483 defines offline types `HD_1440`=8, `HD_2160`=9, `HD_4320`=10 and maps them to 1440/2160/4320; its quality controller keeps only types at or below a constructor limit, 1080 here. The public stream response for the test video has plain 2160p60 VP9, VP9.2 HDR and AV1 streams. Adding types to the list alone did not change the dialog (EXECUTED, experiment build `a30ee2b4…`, and with the list always replaced, `f68c9588…`). |
+| Limit hook | EXECUTED: `Downloads quality limit hook installed`, then `raised to 4320p (was 1080p)` ([log](youtube-quality-limit.log)). |
+| Download dialog, `LXb3EKWsInQ` (4K60 HDR) | EXECUTED: 2160p 927 MB, 1440p 529 MB, 1080p 196 MB … audio 5 MB; no 4320p, which the video does not have. |
+| 2160p download | EXECUTED: YouTube's offline database shows itag 701 (AV1 2160p60 HDR) 966,132,483 of 966,132,483 bytes plus audio itag 251, complete. Online playback afterwards selected 2160p60 HDR. |
+| Playing the download with the network off | NOT RUN: turning Wi-Fi off also cut wireless ADB, so the check stopped. |
+| Dialog on a video that tops out at 1080p, Music, 8K video | NOT RUN. |
