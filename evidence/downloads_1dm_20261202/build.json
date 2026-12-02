@@ -1,0 +1,25 @@
+{
+  "status": "EXECUTED",
+  "kind": "development build (not a release)",
+  "version_name": "1.4.2",
+  "version_code": 167,
+  "package": "io.github.mrxsin.youtubehideads",
+  "source_sha256": "56bc27b7cfed0057f07dd1a758ca7592e826bb1f8c3bbaa0fd6e15aa607bd334",
+  "source_root": "505037b60d0e1510bc545db1cf7cc3ed6dfba4c2f1781d83e098f6bd9bd6a31a",
+  "transactions": ["../../source/xax/transactions/downloads-1dm-20261202/manifest.json"],
+  "toolchains": "../../toolchains.json",
+  "native_compiler_sha256": "9f04325a8162accc5070a0f61939e90ecaa1c73c5a2b5c28d0ce83524bb180d8",
+  "build_inputs": "Unchanged from 1.4.2: 11 native libraries, classes4.dex, the 1.4.2 branding archive and the signing transport (declared digest, kept outside the repository)",
+  "apk": {
+    "sha256": "b3f355d0c13d7aa11383a16d7358ef2d2723c85a3e6c574aff81cd7da5dca4bc",
+    "bytes": 4641263,
+    "signer_certificate_sha256": "1218cf622afdf8ecec0d46b7a13b6377013d865ec7dc86303098a27a065e4c0f",
+    "dex_sha256_prefix": {
+      "classes.dex": "1847f64e4b2202f2",
+      "classes2.dex": "c8d3be48ec140f0b",
+      "classes3.dex": "06774cc6c4cb31e8",
+      "classes4.dex": "6537bd6a18aea434"
+    },
+    "application_dex_bytes": {"1.4.2": 660500, "this build": 661224}
+  }
+}

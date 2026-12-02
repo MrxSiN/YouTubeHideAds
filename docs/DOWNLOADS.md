@@ -16,9 +16,16 @@ converted to native ADD commands. Removal, refresh, unrelated purchases and comm
 retain their original behavior. This is not full Morphe album/menu/playlist-page parity.
 
 External downloads send a canonical watch or playlist link as plain text to the first available
-supported app: Seal, YTDLnis, then NewPipe. Install and configure a downloader separately. A missing
-downloader produces guidance and consumes the download action. No account tokens, signed stream
-URLs or cookies are passed to the downloader.
+supported app: Seal, YTDLnis, NewPipe, 1DM+, 1DM, then 1DM Lite. When none of them takes the link,
+Android's share sheet opens with it, so any other downloader can receive it. Turn on **Always ask which
+app** (`external_downloads_chooser`, off by default) to skip the list and get the share sheet on every
+tap. Install and configure a downloader separately. No account tokens, signed stream URLs or cookies
+are passed to the downloader. On Android 11 and newer a listed app is only tried when the host can see
+it; otherwise the share sheet is used.
+
+In-app downloads use the host's own offline quality choices, which stop at 1080p (YouTube's offline
+format types are 144p, 360p, 480p, 720p, 1080p and audio). For a higher or original resolution, use
+External downloads with a downloader that supports it.
 
 Choose **Choose export folder** once in each app, grant access to a folder, then choose
 **Export downloads**. Keep the app open until it finishes. **Cancel export** requests cooperative

@@ -1,5 +1,17 @@
 # Changelog
 
+## Unreleased
+
+- Downloads no longer stop at startup on LSPosed when a hooked method's caller is abstract
+  (`Cannot deoptimize abstract methods: UrlRequest$Builder.build()`, [#22](https://github.com/MrxSiN/YouTubeHideAds/issues/22)).
+  The shared caller-deoptimization helper now skips abstract and native callers.
+- External downloads: 1DM+, 1DM and 1DM Lite join Seal, YTDLnis and NewPipe. When no listed app takes the
+  link, Android's share sheet opens instead of an install hint. New switch **Always ask which app** opens the
+  share sheet on every tap.
+- In-app downloads stay limited to 1080p by YouTube's offline system; use External downloads for higher resolutions.
+- Toolchains: BBC pin moves to `61c5c4d`; XAX `f02b613` and XAX-MCP `543ac3c` are still latest.
+- [Transactions](source/xax/transactions/downloads-1dm-20261202/README.md) · [evidence](evidence/downloads_1dm_20261202/README.md).
+
 ## 1.4.2 — 2026-12-02 (versionCode 167)
 
 - YouTube 21.47.483: background playback (kids-policy controller now `void(int, boolean, boolean, boolean, ref)`) and

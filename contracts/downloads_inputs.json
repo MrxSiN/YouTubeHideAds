@@ -65,12 +65,13 @@
     "registered_stream_key": "SHA-256 of validated id, itag, expiry and signature; no URLs or signatures in logs"
   },
   "external": {
-    "packages_in_order": ["com.junkfood.seal", "com.deniscerri.ytdl", "org.schabi.newpipe"],
+    "packages_in_order": ["com.junkfood.seal", "com.deniscerri.ytdl", "org.schabi.newpipe", "idm.internet.download.manager.plus", "idm.internet.download.manager", "idm.internet.download.manager.adm.lite"],
+    "always_ask_preference": {"key": "external_downloads_chooser", "default": false},
     "intent": "android.intent.action.SEND",
     "mime": "text/plain",
     "payload": "canonical public watch or playlist URL for the current host",
     "double_click_window_ms": 1500,
-    "missing_app": "show installation guidance and consume the download tap"
+    "missing_app": "open the Android share sheet (Intent.createChooser) with the same intent and consume the download tap"
   },
   "export": {
     "explicit_user_action_required": true,

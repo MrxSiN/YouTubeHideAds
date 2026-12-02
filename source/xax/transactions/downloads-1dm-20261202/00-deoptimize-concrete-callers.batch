@@ -1,0 +1,61 @@
+R a06dbbe07fce83faaab717df88402ff9057ea02f99ecd5a06c6dd4f906245e2f
+F828
+define @exec_mods
+object 6 0x9401666f726569676e2d66756e6374696f6e2d7631116a766d2d696e766f6b657669727475616c1c6a6176612f6c616e672f7265666c6563742f45786563757461626c650f6765744d6f64696669657273282949016d27e382e404c52b8a4346b7c54735c7419b2d14445adffb4309086a8f3706af0170bc721413a0e348b918104f74735b38a2f0fa24d6faaf4597eff803ef931a6c
+end
+define @deopt_callers
+(T0,T1,T2)->(T3)
+B0(P0:T0,P1:T1,P2:T2)
+N0 call.foreign entity=83e90e24cf15951fd12a1f512aa0ac40ac3dd14676d571eb5d53f1c95cf632bb P1 -> T4
+N1 constant 128 -> T4
+N2 int.compare N0 N1 -> T3 [4]
+N3 constant 0 -> T4
+N4 constant 1 -> T3
+cbr N2 B1(N3,N4) B6()
+B1(P3:T4,P4:T3)
+N5 int.compare P3 N0 -> T3 [3]
+cbr N5 B2() B5()
+B2()
+N6 call.foreign entity=6271f3253237b81ed8721e36928bea66710f5c88ef9d5586faa175a60ae6775a P1 P3 -> T5
+N7 call.foreign entity=c761a4451e37b7e7c1534e1b5bd30cd73f8c72ede0f17a605eae1cc75d26e15b N6 -> T6
+N8 call.direct entity=F180 N7 -> T3
+cbr N8 B3() B4()
+B3()
+N9 call.direct entity=F186 N7 P2 -> T7
+N10 call.foreign entity=9dc6ed02ece2bf40acabf0ea74e7173ba863f50ac442e0d0a440abd5247cf54c N9 -> T8
+br B7(N10)
+B4()
+N11 call.direct entity=F377 N7 P2 -> T9
+N12 call.foreign entity=7de99e82f4675d9e8fbb6aafc7e5e3357ad782adca6df1edfebc15cbd51ea6b1 N11 -> T8
+br B7(N12)
+B5()
+ret P4
+B6()
+N13 constant 0 -> T3
+ret N13
+B7(P5:T8)
+N14 call.foreign entity=@exec_mods P5 -> T4
+N15 constant 1280 -> T4
+N16 bit.and N14 N15 -> T4
+N17 int.compare N16 N3 -> T3 [1]
+cbr N17 B8() B9(N4)
+B8()
+N18 call.foreign entity=f154563ee19e74f765f72c15d6ac5acdbb6712e7f6cde87113ca6eff4e5ed9e9 P0 P5 -> T3
+br B9(N18)
+B9(P6:T3)
+N19 constant 1 -> T4
+N20 add.wrap P3 N19 -> T4
+N21 bit.and P4 P6 -> T3
+br B1(N20,N21)
+T0 form2 99e56255a000766fcf07744a4cf4f4e24aea9eacc28cc75e89b777612fbcaa80
+T1 form2 b4992ccb1717beff6ed98188524c216a9879e18c4ed7ed20563452a74b5cc1f0
+T2 form2 2a21a849c41269863c6b507f63d6be4f1ed58e423cc21ea4083734572c3962e4
+T3 bits1
+T4 bits32
+T5 form2 aa2c05c07379e5eb8672fd2c37d668bbfd46872b56fb6327c63fba8ad11fe127
+T6 form2 dc505a06f2802d6ec42fa8c159f8c828345ce2cb62acdb6cf0864f34809f2777
+T7 form2 20cce57657ab4086b3803ca35bcef004e99410ad05a2fd2dd15ac6938af7842c
+T8 form2 6d27e382e404c52b8a4346b7c54735c7419b2d14445adffb4309086a8f3706af
+T9 form2 9fb4233a0f731f710d5f01b2e42562568dc6a300a8d3aad2499d624becd79751
+end
+replace F828 @deopt_callers
