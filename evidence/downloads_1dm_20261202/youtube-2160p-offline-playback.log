@@ -1,0 +1,5 @@
+12-02 22:23:13.506 24484 24484 I YouTubeHideAds: Video quality list: selected 2160p60 HDR
+12-02 22:23:13.556 24484 24971 D CCodecConfig: ignoring local param raw.size (0xd2001800) as it is already supported
+12-02 22:23:13.563 24484 24971 D CCodecConfig:   c2::u32 raw.size.width = 3840
+12-02 22:23:13.563 24484 24971 D CCodec  :   int32_t height = 2160
+12-02 22:23:13.563 24484 24971 D CCodec  :   int32_t width = 3840

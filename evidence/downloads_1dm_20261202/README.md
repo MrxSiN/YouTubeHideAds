@@ -31,5 +31,7 @@ same phone. 1DM (`idm.internet.download.manager`) and Free Download Manager (`or
 | Limit hook | EXECUTED: `Downloads quality limit hook installed`, then `raised to 4320p (was 1080p)` ([log](youtube-quality-limit.log)). |
 | Download dialog, `LXb3EKWsInQ` (4K60 HDR) | EXECUTED: 2160p 927 MB, 1440p 529 MB, 1080p 196 MB … audio 5 MB; no 4320p, which the video does not have. |
 | 2160p download | EXECUTED: YouTube's offline database shows itag 701 (AV1 2160p60 HDR) 966,132,483 of 966,132,483 bytes plus audio itag 251, complete. Online playback afterwards selected 2160p60 HDR. |
-| Playing the download with the network off | NOT RUN: turning Wi-Fi off also cut wireless ADB, so the check stopped. |
-| Dialog on a video that tops out at 1080p, Music, 8K video | NOT RUN. |
+| Playing the download with the network off | First try NOT RUN: turning Wi-Fi off also cut wireless ADB. Then EXECUTED with YouTube's app uid blocked by root `iptables`/`ip6tables` REJECT rules (the feed no longer loads): from Downloads, the video plays through `c2.google.av1.decoder` at width 3840, the module logs `selected 2160p60 HDR`, and frames advance ([log](youtube-2160p-offline-playback.log)). Both rules were removed afterwards. |
+| Dialog on a 1080p-only video (`19AtPWz66ug`, public streams 144-1080) | EXECUTED: 1080p 48 MB, 720p, 480p, 360p, 144p, audio; nothing above 1080p. |
+| Dialog on an 8K video (`N1-Jmq7BLFE`, public streams include 4320p AV1) | EXECUTED: 2160p 989 MB, 1440p 561 MB and below; no 4320p. YouTube's own player quality menu on this phone also stops at 2160p60 HDR, so the 8K AV1 stream is filtered by the host's device capability check, not by the module. 4320p download on a phone that plays 8K: NOT RUN. |
+| Music with this build | NOT RUN. |
