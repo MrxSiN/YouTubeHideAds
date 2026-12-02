@@ -8,7 +8,7 @@
     "production_ledger": "0048",
     "reason": "Moved to latest main (ledger 0048) for the YouTube 21.47 fixes. Its xaxc verifies the fixed store, replays both transactions to the same bytes as the 0036 compiler, and rejects a stale replay. Built with it, the 1.4.1 store gives an APK byte-identical to the 1.4.1 release (evidence/youtube_2147_20261201/build.json). Latest main checked 2026-12-01.",
     "latest_main_checked": "f02b613d6bc7db46f021aa81de00aeb07728455c",
-    "latest_main_checked_on": "2026-12-02"
+    "latest_main_checked_on": "2026-12-03"
   },
   "xax_mcp": {
     "repository": "https://github.com/MrxSiN/XAX-MCP",
@@ -18,7 +18,7 @@
   "bbc": {
     "repository": "https://github.com/MrxSiN/BBC",
     "commit": "61c5c4da2d7418917a4247a1479bb88fb5befc45",
-    "use": "Latest main checked 2026-12-02. Changes since ff47c76 are the XAX 0047 pin and a design document for a checked 32-bit cell profile (docs/26_INT32_PROFILE.md, not implemented); no policy source, BBC pass or native ABI changes. Packaged native policy libraries retained unchanged.",
+    "use": "Latest main checked 2026-12-03. Changes since ff47c76 are the XAX 0047 pin and a design document for a checked 32-bit cell profile (docs/26_INT32_PROFILE.md, not implemented); no policy source, BBC pass or native ABI changes. Packaged native policy libraries retained unchanged.",
     "retained_abi_reason": "BBC main still builds bfc_call_v1 shared libraries only through XAX's SDK with a 65,536-cell tape that ignores the instruction budget (BBC docs/05_STATUS.md, 25_NATIVE_COMPILE.md: not migrated). This app ships the 4,096-cell budgeted bfc_call_v1 ABI, so the existing digest-pinned libraries stay; no ABI migration."
   },
   "aapt2": {

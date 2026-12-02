@@ -17,7 +17,9 @@ retain their original behavior. This is not full Morphe album/menu/playlist-page
 
 External downloads send a canonical watch or playlist link as plain text to the first available
 supported app: Seal, YTDLnis, NewPipe, 1DM+, 1DM, then 1DM Lite. When none of them takes the link,
-Android's share sheet opens with it, so any other downloader can receive it. Turn on **Always ask which
+Android's share sheet opens with it, so any other downloader can receive it. One package-manager query
+per tap lists the apps that accept the link, and the highest-ranked listed app is chosen from that answer.
+Turn on **Always ask which
 app** (`external_downloads_chooser`, off by default) to skip the list and get the share sheet on every
 tap. Install and configure a downloader separately. No account tokens, signed stream URLs or cookies
 are passed to the downloader. On Android 11 and newer a listed app is only tried when the host can see
@@ -26,7 +28,7 @@ it; otherwise the share sheet is used.
 In-app downloads offer every quality the video has, up to 4320p, including 50/60 fps and HDR streams:
 the dialog lists only the heights the video's streams provide and the phone can play (a 4K60 video shows
 2160p and 1440p above 1080p; on a Pixel 8 Pro an 8K video also stops at 2160p, as YouTube's own player does). YouTube's offline code already knows the 1440p, 2160p and 4320p offline types; the module adds
-them to the format list and raises the 1080p limit YouTube passes to its offline quality controller,
+them to the format list (a fixed list decoded once per offlineability response, not rebuilt) and raises the 1080p limit YouTube passes to its offline quality controller,
 only while In-app downloads is the active mode (restart the app after changing it). The host picks the
 stream codec (AV1, VP9 or H.264) and audio itself. Large downloads need the space: 2160p60 is roughly
 1 GB for five minutes. External downloads remain the way to get files outside the app.

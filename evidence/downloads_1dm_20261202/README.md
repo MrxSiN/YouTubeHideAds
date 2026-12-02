@@ -35,3 +35,24 @@ same phone. 1DM (`idm.internet.download.manager`) and Free Download Manager (`or
 | Dialog on a 1080p-only video (`19AtPWz66ug`, public streams 144-1080) | EXECUTED: 1080p 48 MB, 720p, 480p, 360p, 144p, audio; nothing above 1080p. |
 | Dialog on an 8K video (`N1-Jmq7BLFE`, public streams include 4320p AV1) | EXECUTED: 2160p 989 MB, 1440p 561 MB and below; no 4320p. YouTube's own player quality menu on this phone also stops at 2160p60 HDR, so the 8K AV1 stream is filtered by the host's device capability check, not by the module. 4320p download on a phone that plays 8K: NOT RUN. |
 | Music with this build | NOT RUN. |
+
+## Third development build: lower download cost (stage 05)
+
+Store `9c9a30c9…a116` (root `56718db6…5002`, stages 00-05, 885 functions), APK SHA-256
+`75881644a43f7e3e13f15a79f4b0cecd3abfe9177a3fc39b1499271fba99cd5f` (4,641,263 bytes), same phone and apps as above,
+1DM and Free Download Manager installed, Vector.
+
+| Check | Result |
+| --- | --- |
+| Replay 00-05 from the 1.4.2 store with XAX `f02b613`: byte-identical store; `xaxc verify` passes; reapplying 05 rejects (`WORKSPACE-EXPECTED-ROOT`) | EXECUTED |
+| Application DEX (`classes2.dex`, SHA-256 prefix `17e1f75c835116ba`) | MEASURED: 662,260 bytes; stage 04 build 662,616 (−356); 1.4.2 660,500 (+1,760). The other three DEX files are unchanged. |
+| Quality-limit installer (DexKit constructor search) | MEASURED: about 16 ms on the first launch after install (cold DexKit cache), about 1 ms when warm. |
+| YouTube startup self-checks | EXECUTED: all pass. |
+| Download dialog on the 8K video (`N1-Jmq7BLFE`) | EXECUTED: unchanged, 2160p 989 MB, 1440p … audio. |
+| External downloads on, Always ask off, Download tap | EXECUTED: goes straight to 1DM (1DM's own two-target resolver appears, as before). |
+| Always ask on, Download tap | EXECUTED: the share sheet lists 1DM and Free Download Manager. |
+| Music startup | EXECUTED: clean. |
+| Gating the quality-limit installer on the downloads mode at install time | EXECUTED and reverted: `ActivityThread.currentApplication()` is not set yet when installers run, so the gate always skipped the hook. Not in the store; the mode check stays in the hooker. |
+| Review of the other touched functions | No change: the caller-deoptimization helper's `Executable.getModifiers()` runs once per caller at hook install next to `deoptimize` itself; the limit installer is one DexKit query; the limit hooker runs when YouTube constructs its offline quality controller, not per item; the settings rows are built when the page opens. None is on a per-feed-item or per-frame path. |
+
+Preferences restored afterwards: in-app downloads on, external downloads off, Always ask off.

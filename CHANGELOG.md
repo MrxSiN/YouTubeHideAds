@@ -10,6 +10,9 @@
   share sheet on every tap.
 - In-app downloads are no longer capped at 1080p: the quality dialog offers 1440p, 2160p and 4320p when the video
   has them (including 60 fps and HDR), and only the qualities the video has.
+- Lower download cost: external downloads make one package-manager query per tap instead of up to six, and
+  the in-app quality list is one stored constant instead of being rebuilt (about 40 calls) on every
+  offlineability response. Application DEX 356 bytes smaller than the first 1440p-4320p build.
 - Toolchains: BBC pin moves to `61c5c4d`; XAX `f02b613` and XAX-MCP `543ac3c` are still latest.
 - [Transactions](source/xax/transactions/downloads-1dm-20261202/README.md) · [evidence](evidence/downloads_1dm_20261202/README.md).
 

@@ -44,9 +44,17 @@
       "output_root": "7ddc37ccb2e6fd69ebbf194020ef49284881ff5619d5ecd4b85f8bb991260797",
       "output_sha256": "5c1f017ee159ca4431defd907b1c33335f01dd339504a8851a92a28f9734d24d",
       "verification": "EXECUTED"
+    },
+    {
+      "transaction": "05-optimize-quality-list-and-dispatch.batch",
+      "sha256": "f370a049ccda5499b79bc12d807545d4dd71598621a34954fb171c12a1fb8536",
+      "input_root": "7ddc37ccb2e6fd69ebbf194020ef49284881ff5619d5ecd4b85f8bb991260797",
+      "output_root": "56718db6c3410d6b82f7b4f3f054bba8284a32b09c0a08d1c3bb2aa380c85002",
+      "output_sha256": "9c9a30c952b2c8a070b4c0136317c076caf4cca209d121d320a8277b03cca116",
+      "verification": "EXECUTED"
     }
   ],
-  "final_root": "7ddc37ccb2e6fd69ebbf194020ef49284881ff5619d5ecd4b85f8bb991260797",
-  "final_source_sha256": "5c1f017ee159ca4431defd907b1c33335f01dd339504a8851a92a28f9734d24d",
+  "final_root": "56718db6c3410d6b82f7b4f3f054bba8284a32b09c0a08d1c3bb2aa380c85002",
+  "final_source_sha256": "9c9a30c952b2c8a070b4c0136317c076caf4cca209d121d320a8277b03cca116",
   "XAX_REQUIRE_NATIVE": "1"
 }
