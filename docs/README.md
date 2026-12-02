@@ -57,6 +57,7 @@ Dated evidence describes its named build, not the current checkout.
 | Music / Player controls | Enable Audio/Video switch (`music_audio_video_switch`) | Off | No |
 | Both hosts / Downloads | In-app downloads (`in_app_downloads`) | Off | No |
 | Both hosts / Downloads | External downloads (`external_downloads`, takes priority) | Off | No |
+| Both hosts / Downloads | Always ask which app (`external_downloads_chooser`, share sheet on every tap) | Off | No |
 | Both hosts / Downloads | Export folder (`downloads_export_tree`) | Unset | No |
 | Player controls | Remember live stream position | Off | No |
 | Player controls | Default playback speed, videos (`speed_video`, string) and Shorts (`speed_shorts`, string); 0.25 to 2, missing = YouTube default | YouTube default | No |

@@ -1,5 +1,23 @@
 # Changelog
 
+## 1.4.3 — 2026-12-03 (versionCode 168)
+
+- Downloads no longer stop at startup on LSPosed when a hooked method's caller is abstract
+  (`Cannot deoptimize abstract methods: UrlRequest$Builder.build()`, [#22](https://github.com/MrxSiN/YouTubeHideAds/issues/22)).
+  The shared caller-deoptimization helper now skips abstract and native callers.
+- External downloads: 1DM+, 1DM and 1DM Lite join Seal, YTDLnis and NewPipe. When no listed app takes the
+  link, Android's share sheet opens instead of an install hint. New switch **Always ask which app** opens the
+  share sheet on every tap.
+- In-app downloads are no longer capped at 1080p: the quality dialog offers 1440p, 2160p and 4320p when the video
+  has them (including 60 fps and HDR), and only the qualities the video has.
+- Lower download cost: external downloads make one package-manager query per tap instead of up to six, and
+  the in-app quality list is one stored constant instead of being rebuilt (about 40 calls) on every
+  offlineability response. Application DEX 356 bytes smaller than the first 1440p-4320p build.
+- Toolchains: BBC pin moves to `61c5c4d`; XAX `f02b613` and XAX-MCP `543ac3c` are still latest.
+- [Transactions](source/xax/transactions/downloads-1dm-20261202/README.md) ·
+  [version transactions](source/xax/transactions/release-1.4.3/README.md) ·
+  [evidence](evidence/downloads_1dm_20261202/README.md) · [release checks](evidence/release_1_4_3_20261203/README.md).
+
 ## 1.4.2 — 2026-12-02 (versionCode 167)
 
 - YouTube 21.47.483: background playback (kids-policy controller now `void(int, boolean, boolean, boolean, ref)`) and

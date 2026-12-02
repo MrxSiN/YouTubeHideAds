@@ -1,0 +1,25 @@
+R ab42a80ac6822435dd94bb7fc31f99e69c544227b0bbe04e6a22dbd188a586c6
+F789
+define @offl
+(T0)->(T0)
+B0(P0:T0)
+N0 constant 3 -> T1
+N1 function.address entity=F207 -> T2
+N2 call.direct entity=F602 P0 N0 N1 -> T0
+N3 call.direct entity=F409 -> T0
+N4 call.direct entity=F222 N2 N0 N3 -> T0
+N5 constant 2 -> T1
+N6 constant 0 -> T1
+N7 call.foreign entity=f9b16752b601a28616472f397c3abd155b7f8e3bd56e323e0d8eefa5b44bf1c9 N6 -> T0
+N8 call.direct entity=F222 N4 N5 N7 -> T0
+N9 constant 1 -> T1
+N10 constant 1 -> T4
+N11 call.direct entity=F279 N9 N10 -> T0
+N12 call.direct entity=F222 N8 N9 N11 -> T0
+ret N12
+T0 form2 d439fdd7e3e3777a18f2320ef32b3d3430792469c10a0c6a91d797671ea6d19e
+T1 bits32
+T2 form2 63e9f083e2c0a465a78a6f7b69f864951e8b5dd8536bc6c5d19db8e2d2762ed8
+T4 bits64
+end
+replace F789 @offl

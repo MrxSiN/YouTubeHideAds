@@ -1,4 +1,14 @@
-Current canonical source is release **1.4.2/code 167** (store SHA-256
+Current canonical source is release **1.4.3/code 168** (store SHA-256
+`bfc22a514dbf72339e5aecf404d5a470985498cbcb3af636475f55619ea2c9d6`): the downloads fixes below with 1.4.3 version
+strings. [Version transactions](transactions/release-1.4.3/README.md).
+
+Previously the canonical source was release 1.4.2 plus [downloads fixes for issue #22](transactions/downloads-1dm-20261202/README.md)
+(store SHA-256 `9c9a30c952b2c8a070b4c0136317c076caf4cca209d121d320a8277b03cca116`): abstract and native callers are no
+longer deoptimized, external downloads add 1DM, a share-sheet fallback and an **Always ask which app** switch, and
+in-app downloads offer 1440p, 2160p and 4320p when the video has them.
+[Evidence](../../evidence/downloads_1dm_20261202/README.md).
+
+Previously the canonical source was release **1.4.2/code 167** (store SHA-256
 `9ea0f476f9e951b724d0a914e3f525477a43b35d08b53f8bb74e678df98c9dcc`): the YouTube 21.47 fixes below with 1.4.2
 version strings. [Version transactions](transactions/release-1.4.2/README.md).
 
