@@ -1,3 +1,51 @@
+# YouTube Hide Ads v1.4.3
+
+## What's new since 1.4.2
+
+- **Downloads work again on LSPosed** when YouTube's code has an abstract method where the module expected a real one
+  (`Cannot deoptimize abstract methods`, [#22](https://github.com/MrxSiN/YouTubeHideAds/issues/22)).
+- **External downloads: 1DM+, 1DM and 1DM Lite** join Seal, YTDLnis and NewPipe. If none of them is installed,
+  Android's share sheet opens so any downloader can take the link. New switch **Always ask which app** shows the share
+  sheet on every tap.
+- **In-app downloads above 1080p:** the quality dialog offers 1440p, 2160p and 4320p when the video has them,
+  including 60 fps and HDR.
+- Downloads do less work per tap and per video.
+
+### Known issues
+
+- SponsorBlock, Return YouTube Dislike and DeArrow are YouTube only.
+- Downloads: private, paid, DRM or restricted videos are not supported; an export stops if the app is closed.
+- In-app downloads list only the qualities the phone can play: on a Pixel 8 Pro an 8K video stops at 2160p, as
+  YouTube's own player does. Higher qualities need the storage (2160p60 is roughly 1 GB for five minutes).
+- AdGuard and similar apps with a system HTTPS certificate stop SponsorBlock, dislikes, Audio/Video search and the
+  update check from connecting. [Details](README.md#sponsorblock-or-update-check-never-connects).
+- New strings are English only.
+
+### Verified
+
+Pixel 8 Pro, Android 17, Vector, YouTube 21.47.483 and YouTube Music 9.47.52, on development builds of the same code:
+the share sheet and 1DM received links, and a 2160p60 HDR video downloaded completely and played with the network
+blocked. The original LSPosed 2.2.2 failure was not reproduced on this phone; the fix holds by construction. This
+APK then installed as an update and passed YouTube and Music startup checks.
+[Release checks](evidence/release_1_4_3_20261203/README.md) · [feature checks](evidence/downloads_1dm_20261202/README.md).
+
+Other app versions, devices and 32-bit/x86 ABIs are not certified. The APK is arm64-v8a only.
+
+### Version metadata
+
+- Version name: `1.4.3`
+- Android version code: `168`
+- Package: `io.github.mrxsin.youtubehideads`
+- Git tag: `v1.4.3`
+- APK filename: `YouTubeHideAds-v1.4.3.apk`
+- APK SHA-256: `8ba0d3ccfa8c568037199c36516ed14fa1207247695d9202fc179bf6b3373819`
+- Signing certificate SHA-256: `1218cf622afdf8ecec0d46b7a13b6377013d865ec7dc86303098a27a065e4c0f`
+
+### Installing
+
+Install the APK over 1.4.1 or 1.4.2; settings are kept in each app's data. Coming from 1.4.0 or older, uninstall first
+(the signing key changed in 1.4.1), install, then enable the module again for YouTube and YouTube Music.
+
 # YouTube Hide Ads v1.4.2
 
 ## What's new since 1.4.1

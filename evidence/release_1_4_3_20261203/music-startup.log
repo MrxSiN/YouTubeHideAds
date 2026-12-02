@@ -1,0 +1,62 @@
+--------- beginning of main
+12-03 01:40:18.726 23341 23341 I YouTubeHideAds: Music background playback self-check passed (12 cases)
+12-03 01:40:18.821 23341 23341 I YouTubeHideAds: Background playback candidates: [public static boolean aakx.k(amda)]
+12-03 01:40:18.874 23341 23341 I YouTubeHideAds: Background playback candidates: [public final void jlr.c(int, hux, boolean)]
+12-03 01:40:18.877 23341 23341 I YouTubeHideAds: Music background playback hooks installed (eligibility, kids policy)
+12-03 01:40:18.877 23341 23341 I YouTubeHideAds: Music Premium UI self-check passed (15 cases)
+12-03 01:40:18.939 23341 23341 I YouTubeHideAds: Music Premium role account: Livc;->l()V
+12-03 01:40:18.939 23341 23341 I YouTubeHideAds: Music Premium role membership: Laiak;->aj()Ljava/lang/CharSequence;
+12-03 01:40:18.939 23341 23341 I YouTubeHideAds: Music Premium role floating layout: Lcom/google/android/apps/youtube/music/activities/MusicActivity;->d()Landroid/view/View;
+12-03 01:40:18.939 23341 23341 I YouTubeHideAds: Music Premium role navigation enum converter: Lalqo;->a(I)Lalqo;
+12-03 01:40:18.951 23341 23341 I YouTubeHideAds: Music Premium role navigation: Lhic;->a(Ljava/lang/Object;)V
+12-03 01:40:18.976 23341 23341 I YouTubeHideAds: Music Premium UI hooks installed (account, membership, Upgrade tab, mealbar)
+12-03 01:40:18.977 23341 23341 I YouTubeHideAds: Music audio policy/scope self-check passed (12 cases)
+12-03 01:40:19.015 23341 23341 I YouTubeHideAds: Music exclusive audio hooks installed (capability, scoped external restriction)
+12-03 01:40:19.021 23341 23341 I YouTubeHideAds: Music Audio/Video counterpart self-check passed (39 cases)
+12-03 01:40:19.030 23341 23341 I YouTubeHideAds: Music Audio/Video queue discovery accepted: enqueue
+12-03 01:40:19.031 23341 23341 I YouTubeHideAds: Music Audio/Video queue discovery accepted: storage
+12-03 01:40:19.031 23341 23341 I YouTubeHideAds: Music Audio/Video queue discovery accepted: index and displays
+12-03 01:40:19.032 23341 23341 I YouTubeHideAds: Music Audio/Video queue discovery accepted: remover
+12-03 01:40:19.033 23341 23341 I YouTubeHideAds: Music Audio/Video queue discovery accepted: ID, executor and constructor
+12-03 01:40:19.033 23341 23341 I YouTubeHideAds: Music Audio/Video queue discovery accepted: deoptimization
+12-03 01:40:19.034 23341 23341 I YouTubeHideAds: Music Audio/Video queue roles installed
+12-03 01:40:19.034 23341 23341 I YouTubeHideAds: Music Audio/Video Activity dispatcher installed
+12-03 01:40:19.035 23341 23341 I YouTubeHideAds: Downloads protocol self-check passed (12 cases)
+12-03 01:40:19.043 23341 23341 I YouTubeHideAds: Downloads command hook installed
+12-03 01:40:19.053 23341 23341 I YouTubeHideAds: Downloads offlineability hook installed
+12-03 01:40:19.066 23341 23341 I YouTubeHideAds: Downloads host protobuf parser resolved
+12-03 01:40:19.067 23341 23341 I YouTubeHideAds: Downloads offline response hook installed
+12-03 01:40:19.068 23341 23341 I YouTubeHideAds: Music download current-track hook installed
+12-03 01:40:19.077 23341 23341 I YouTubeHideAds: Downloads policy refresh hooks installed
+12-03 01:40:19.079 23341 23341 I YouTubeHideAds: Downloads plain-stream request hook installed
+12-03 01:40:19.088 23341 23341 I YouTubeHideAds: Downloads activity command router installed
+12-03 01:40:19.094 23341 23341 I YouTubeHideAds: Downloads quality limit hook installed
+12-03 01:40:19.094 23341 23341 I YouTubeHideAds: Music welcome offer self-check passed (12 cases)
+12-03 01:40:19.102 23341 23341 I YouTubeHideAds: Music welcome offer binding: Lsrd;->d(Lammz;)V
+12-03 01:40:19.103 23341 23341 I YouTubeHideAds: Music welcome offer hook installed
+12-03 01:40:19.104 23341 23341 I YouTubeHideAds: Music ad self-check passed (26 cases)
+12-03 01:40:19.113 23341 23341 I YouTubeHideAds: Playables typed element serializer resolved
+12-03 01:40:19.127 23341 23341 I YouTubeHideAds: Ad component hook installed
+12-03 01:40:19.134 23341 23341 I YouTubeHideAds: Fullscreen dialog hook installed
+12-03 01:40:19.144 23341 23341 I YouTubeHideAds: Music video ad activation hook installed
+12-03 01:40:19.144 23341 23341 I YouTubeHideAds: Music ad hook discovery finished
+12-03 01:40:19.154 23341 23341 I YouTubeHideAds: Settings lifecycle hook installed
+12-03 01:40:19.154 23341 23341 I YouTubeHideAds: Music settings root page hook installed
+12-03 01:40:19.206 23341 23341 I YouTubeHideAds: Music application ad snapshot: [1, 1, 1, 1, 1, 1, 1, 1, 1]
+12-03 01:40:19.258 23341 23341 I YouTubeHideAds: Downloads quality limit raised to 4320p (was 1080p)
+12-03 01:40:19.268 23341 23454 I YouTubeHideAds: Music exclusive audio authorized: audio-only capability
+12-03 01:40:19.358 23341 23341 I YouTubeHideAds: Music Audio/Video queue captured
+12-03 01:40:19.394 23341 23341 I YouTubeHideAds: Music Audio/Video Activity resume callback received
+12-03 01:40:19.394 23341 23341 I YouTubeHideAds: Music Audio/Video Music Activity matched
+12-03 01:40:19.440 23341 23341 I YouTubeHideAds: Downloads command context captured
+12-03 01:40:19.440 23341 23341 I YouTubeHideAds: Downloads resolver callback active
+12-03 01:40:19.445 23341 23341 I YouTubeHideAds: Fullscreen promotion blocked
+12-03 01:40:19.449 23341 23341 I YouTubeHideAds: Music Premium UI hidden: Upgrade tab
+12-03 01:40:19.477 23341 23341 I YouTubeHideAds: Component replaced: music_compact_banner.eml-fe|40c1e177ded70e15|CellType|ContainerType|ContainerType|
+12-03 01:40:19.477 23341 23341 I YouTubeHideAds: Component replaced: music_compact_banner.eml-fe|40c1e177ded70e15|CellType|ContainerType|ContainerType|
+12-03 01:40:19.477 23341 23341 I YouTubeHideAds: Component replaced: music_compact_banner.eml-fe|40c1e177ded70e15|CellType|ContainerType|
+12-03 01:40:19.478 23341 23341 I YouTubeHideAds: Component replaced: music_compact_banner.eml-fe|40c1e177ded70e15|CellType|
+12-03 01:40:19.631 23341 23341 I YouTubeHideAds: Music background playback authorized: kids policy
+12-03 01:40:21.305 23341 23341 I YouTubeHideAds: Music background playback authorized: eligibility
+12-03 01:40:21.315 23341 23341 I YouTubeHideAds: Music download current-track binding published
+12-03 01:40:21.321 23341 23341 I YouTubeHideAds: Music exclusive audio authorized: external playback restriction

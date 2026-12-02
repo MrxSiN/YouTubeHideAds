@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## 1.4.3 — 2026-12-03 (versionCode 168)
 
 - Downloads no longer stop at startup on LSPosed when a hooked method's caller is abstract
   (`Cannot deoptimize abstract methods: UrlRequest$Builder.build()`, [#22](https://github.com/MrxSiN/YouTubeHideAds/issues/22)).
@@ -14,7 +14,9 @@
   the in-app quality list is one stored constant instead of being rebuilt (about 40 calls) on every
   offlineability response. Application DEX 356 bytes smaller than the first 1440p-4320p build.
 - Toolchains: BBC pin moves to `61c5c4d`; XAX `f02b613` and XAX-MCP `543ac3c` are still latest.
-- [Transactions](source/xax/transactions/downloads-1dm-20261202/README.md) · [evidence](evidence/downloads_1dm_20261202/README.md).
+- [Transactions](source/xax/transactions/downloads-1dm-20261202/README.md) ·
+  [version transactions](source/xax/transactions/release-1.4.3/README.md) ·
+  [evidence](evidence/downloads_1dm_20261202/README.md) · [release checks](evidence/release_1_4_3_20261203/README.md).
 
 ## 1.4.2 — 2026-12-02 (versionCode 167)
 

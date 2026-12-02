@@ -1,0 +1,28 @@
+{
+  "schema": "youtubehideads-native-transactions-v1",
+  "baseline_commit": "6e88ba5",
+  "baseline_source_sha256": "9c9a30c952b2c8a070b4c0136317c076caf4cca209d121d320a8277b03cca116",
+  "baseline_root": "56718db6c3410d6b82f7b4f3f054bba8284a32b09c0a08d1c3bb2aa380c85002",
+  "toolchains": "../../../../toolchains.json",
+  "stages": [
+    {
+      "transaction": "00-update-check.batch",
+      "sha256": "5c1f62a4b8bb527e92d9b526282708729423f3b277b635de6e1fd1b2a9d0e24c",
+      "input_root": "56718db6c3410d6b82f7b4f3f054bba8284a32b09c0a08d1c3bb2aa380c85002",
+      "output_root": "414cacc7d4781f5a2bc46dd6aff0af57d0fcbe430c52bd3c8d48451605f80fe0",
+      "output_sha256": "cfa8379d244eb297dd50b89d919b97a6879293590329d8708c3eed98dace5813",
+      "verification": "EXECUTED"
+    },
+    {
+      "transaction": "01-version.batch",
+      "sha256": "000224c66bc45a93470fdfe1af97c8e236dd0426eb3ef62f2df216866238bf5d",
+      "input_root": "414cacc7d4781f5a2bc46dd6aff0af57d0fcbe430c52bd3c8d48451605f80fe0",
+      "output_root": "b66a5c434ad87de24ed678565ca4a89a52809946be40eb85382765aea9c6b33b",
+      "output_sha256": "bfc22a514dbf72339e5aecf404d5a470985498cbcb3af636475f55619ea2c9d6",
+      "verification": "EXECUTED"
+    }
+  ],
+  "final_root": "b66a5c434ad87de24ed678565ca4a89a52809946be40eb85382765aea9c6b33b",
+  "final_source_sha256": "bfc22a514dbf72339e5aecf404d5a470985498cbcb3af636475f55619ea2c9d6",
+  "XAX_REQUIRE_NATIVE": "1"
+}
