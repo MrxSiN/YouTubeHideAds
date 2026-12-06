@@ -1,5 +1,24 @@
 # Changelog
 
+## Unreleased
+
+- **Settings:** the YouTube settings page is now a hub in YouTube's style with Material 3 Expressive grouping. A red
+  summary card shows ads removed, SponsorBlock segments and time saved. Segmented tiles open a separate page each
+  for Ads & promotions, SponsorBlock, Feed, Shorts, Player, Gestures, Downloads, Statistics and About.
+- **Statistics:** a local dashboard with the total removed, the last 7 days, removals by type and SponsorBlock time
+  saved. Counters are aggregated in memory, a repeated component counts once a minute, and totals are written at
+  most once a minute. It keeps no account data, watch history or video IDs, and makes no network calls. Reset is
+  on the page.
+- **Downloads:** the player Download button, and YouTube's own Download button in external mode, open a quality
+  picker: 4K/1440p WebM, 1080p and below MP4, or Audio only, each with its size. **Save to phone** downloads in 10 MB
+  ranged chunks with notification progress and muxes into `Download/YouTube` without re-encoding (1080p: 82 MB in
+  23 s on a Pixel 8 Pro). **In app** and **Other app** keep the old paths
+  ([#22](https://github.com/MrxSiN/YouTubeHideAds/issues/22)).
+- **Fixed:** an empty translucent box at the bottom left in fullscreen after a shopping shelf was hidden
+  ([#24](https://github.com/MrxSiN/YouTubeHideAds/issues/24)).
+- [Transaction](source/xax/transactions/settings-downloads-20261206/README.md) ·
+  [evidence](evidence/settings_downloads_20261206/README.md).
+
 ## 1.4.3 — 2026-12-03 (versionCode 168)
 
 - Downloads no longer stop at startup on LSPosed when a hooked method's caller is abstract

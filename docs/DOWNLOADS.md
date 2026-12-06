@@ -39,6 +39,31 @@ cancellation. Completed files remain; owned temporary files and incomplete outpu
 removed on handled failure or cancellation. This increment has no foreground service or recovery
 after process termination.
 
+## Quality picker and Save to phone (YouTube)
+
+<img src="images/download-picker.png" width="240" alt="Download quality picker">
+
+The module's player Download button (either mode) opens a quality picker. So does YouTube's own Download button
+when External downloads is on and a watch page is showing; elsewhere it keeps the external path.
+
+- **Choices.** The picker reads the video's adaptive formats once (one player request) and offers H.264 MP4 up to
+  1080p and VP9 WebM above it, highest first. Each video choice is paired with the largest M4A or Opus track, and
+  "Audio only · M4A" is added last. Each line shows its size. Streams that need a cipher or carry a variant field
+  are skipped.
+- **Save to phone.** The download runs on a background thread with notification progress. It uses sequential
+  HTTP range requests of at most 10 MB (googlevideo does not throttle these), with up to 4 tries per range,
+  backing off 0.7 s × try, and 15 s connect and 30 s read timeouts. Video and audio go to app cache files.
+  `MediaMuxer` then copies the samples into one MP4 or WebM without re-encoding, written through MediaStore to
+  `Download/YouTube/<title>.<ext>`. The entry stays pending until the mux finishes and is deleted on failure;
+  cache files are always removed. Tapping the "done" notification opens the file. On a Pixel 8 Pro, 1080p
+  (82 MB) took 22.6 s and 2160p WebM (362 MB) about 60 s
+  ([evidence](../evidence/settings_downloads_20261206/README.md)).
+- **In app** (shown in in-app mode) adds the video to YouTube's offline library as before. **Other app** sends
+  the link through the external chain and share sheet below.
+
+The picker sends no account tokens or cookies; the stream URLs it fetches come from YouTube's own player
+response and are never handed to another app.
+
 ## Architecture and bounds
 
 All implementation is native XAX. The existing Brainfuck AND3 gate authorizes effects after XAX

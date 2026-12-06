@@ -7,8 +7,9 @@
     "compiler_sha256": "9f04325a8162accc5070a0f61939e90ecaa1c73c5a2b5c28d0ce83524bb180d8",
     "production_ledger": "0048",
     "reason": "Moved to latest main (ledger 0048) for the YouTube 21.47 fixes. Its xaxc verifies the fixed store, replays both transactions to the same bytes as the 0036 compiler, and rejects a stale replay. Built with it, the 1.4.1 store gives an APK byte-identical to the 1.4.1 release (evidence/youtube_2147_20261201/build.json). Latest main checked 2026-12-01.",
-    "latest_main_checked": "f02b613d6bc7db46f021aa81de00aeb07728455c",
-    "latest_main_checked_on": "2026-12-03"
+    "latest_main_checked": "b9108b768c86eeb1c266f1fbc3ed818e183e3a23",
+    "latest_main_checked_on": "2026-12-06",
+    "pin_kept_because": "Latest main (release 0052) is 120 commits ahead; moving the pin needs its own reviewed PR with a full replay and APK comparison. The settings/downloads transaction was made and verified with the pinned f02b613. The empty-string verify failure (MrxSiN/XAX#340) reproduces on both."
   },
   "xax_mcp": {
     "repository": "https://github.com/MrxSiN/XAX-MCP",

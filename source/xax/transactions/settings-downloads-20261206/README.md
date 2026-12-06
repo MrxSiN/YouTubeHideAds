@@ -1,0 +1,26 @@
+# Settings hub, statistics, download quality picker and the timely-shelf fix
+
+This is one exact-root native transaction on the release 1.4.3 store (commit `2c2206f`, store SHA-256
+`bfc22a51…c9d6`). The [manifest](manifest.json) records the roots and digests. Function handles below are
+1.4.3 handles.
+
+| Area | Change |
+| --- | --- |
+| Settings | **Hub.** The single YouTube settings page (`F818`) becomes a hub: a red gradient summary card (version, self-check, total removed, SponsorBlock segments and time saved), then segmented tiles grouped as *Protection*, *Watching* and *More*. **Pages.** Each tile opens its own full-screen page built from the existing section builders: Ads & promotions, SponsorBlock, Feed, Shorts, Player, Gestures, Downloads, Statistics and About. **Rows.** Rows keep YouTube's own `preference_material` layout. The page post-processor adds Material 3 Expressive segmented corners: 24 dp on the outside of a group and 4 dp between neighbours, tracked over visible rows only. It also adds a ripple and YouTube-red section headers, bounded to three container levels. |
+| Statistics | Everything is local. The hide paths already count removals in an `AtomicLongArray`. Component replacements (`F330`, `F765`) now count a component key once per minute (`StatsBindings.recent`), so re-binding the same shelf is not counted again. A single-thread timer flushes deltas once a minute (`StatsBindings.flushed`) into SharedPreferences: totals per type, one bucket per day for the last 7 days, and a start date. **Reset** clears those keys only. There are no identifiers, history, account data or network calls. |
+| Downloads | **Picker.** The module's player button (`F478`, in either download mode) opens a quality picker. So does YouTube's own Download command (`F156`) where it used to hand the link to an external app, when a watch page is showing. It is built from the VISIONOS player response's adaptive formats: H.264 up to 1080p, VP9 WebM above, and best M4A or Opus audio by size, each with its size. **Buttons.** *Save to phone* downloads in 10 MB ranged chunks (4 tries each, 15/30 s timeouts) on a background thread, with notification progress. It then muxes video and audio with `MediaMuxer` (MP4 or WebM, no re-encode) into `Download/YouTube` through MediaStore. *In app* (shown only in in-app mode) and *Other app* call the old paths. Without a watch page, the old external path runs. |
+| Issue #24 | YouTube's decor global-layout listener (`F702`) now also sets `player_timely_shelf_view` to `GONE`. That frame only hosts `shopping_timely_shelf`, which the always-on component filter already empties. Its translucent rounded background stayed as an empty box at the bottom left in fullscreen. The check is one id lookup and one `findViewById` per layout, and logs `Player timely shelf hidden`. |
+| Carrier | It adds three static fields: `StatsBindings.flushed`, `StatsBindings.recent` and `DlBindings.pending`. |
+
+Functions go from 885 to 919. New labels use English fallbacks, and the branding archive is unchanged.
+
+The batch is generated output and is not maintained by hand. Every new string literal is non-empty, because an
+empty JVM string constant makes `xaxc verify` exit 2 without a report
+([MrxSiN/XAX#340](https://github.com/MrxSiN/XAX/issues/340)).
+
+**EXECUTED** with XAX `f02b613` (ledger 0048, compiler SHA-256 `9f04325a…80d8`):
+- the stage applies and `xaxc verify` exits 0;
+- replaying it on the 1.4.3 store reproduces `7b40be0c…ea80` byte for byte;
+- reapplying it to the output is rejected (`WORKSPACE-EXPECTED-ROOT`).
+
+Device checks: [evidence](../../../../evidence/settings_downloads_20261206/README.md).
