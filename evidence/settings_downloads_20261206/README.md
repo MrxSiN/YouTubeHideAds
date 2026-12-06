@@ -59,3 +59,28 @@ Reported: the picker did not look like YouTube, and Other app did not download. 
 
 1DM names the file after the playlist (`256x144-Default-seg`), not the video title. The share-sheet screenshot is
 not kept because it shows personal contacts.
+
+
+## Fourth development build: optimization pass
+
+This build ([build record](build-4.json), store `09cd2868…0f0b`, APK `1d18f364…f836`) optimizes the code added in
+this branch. It was tested on the same phone over the same Wi-Fi. For the A/B runs the third build was rebuilt from
+its store; the rebuild reproduced its APK SHA-256 `4f461b0e…8586`. Both builds downloaded the same video,
+`dQw4w9WgXcQ` (213 s), and each time is from the Save tap to the `saved to Download/YouTube` log line.
+
+| Check | Result |
+| --- | --- |
+| The stage applies and `xaxc verify` exits 0. Replay on the 1.4.3 store is byte-identical, and a stale replay is rejected. | EXECUTED |
+| YouTube startup: every self-check passes, every hook installs, and no failure is logged ([log](youtube-startup-dev-4.log)). | EXECUTED |
+| **Issue #24.** Video `TwI3bRy7YdI` in landscape fullscreen shows no box, and `Player timely shelf hidden` is logged once, with the cached id and view. | EXECUTED |
+| **1080p MP4 (84,396,135 bytes).** Third build: 23.0 s and 22.1 s. This build: 14.5, 15.1, 15.6 and 18.0 s. Where it was logged, the download took 7.8 and 11.6 s, and the mux plus copy took 7.3 and 6.4 s. | MEASURED |
+| **1080p file.** Same byte size as the third build. The boxes parse as `ftyp`, `free`, `mdat` and `moov`, with a 213.09 s duration, an `avc1` video track and an `mp4a` sound track. | EXECUTED |
+| **2160p WebM (362,046,874 bytes).** Third build: 66.6 s. This build: 67.1 and 71.1 s; in the second run the download took 47.0 s and the mux plus copy 24.1 s. The network limits this size, so there is no measurable gain. | MEASURED |
+| **Audio only.** A 3,449,447-byte M4A in 1.5 s. | EXECUTED |
+| **Statistics without opening the settings.** YouTube was force-stopped and the settings were not opened. After the feed was scrolled and a video watched for 70 s, the persisted totals rose from 117 to 130 (video ads) and from 98 to 112 (feed) (read with root from the module's preferences file). | EXECUTED |
+| **New uploads.** `TwI3bRy7YdI` and `19AtPWz66ug` (3–4 days old) list no qualities, on this build and on the rebuilt third build alike; older videos list 3 to 9. Download with another app is still offered. It is not caused by this pass. | EXECUTED |
+| The 1DM handoff, Download in YouTube, ADM and FDM (code unchanged in this pass) | NOT RUN |
+
+The first try of this build failed after the ranges were fetched, because `ExecutorService.shutdown` was called as a
+virtual method (`IncompatibleClassChangeError`). It was fixed before the runs above. The test files were deleted
+afterwards. No screenshots were kept.

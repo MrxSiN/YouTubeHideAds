@@ -6,13 +6,14 @@
   headers and dividers. Each section opens its own page in YouTube's native rows: Ads & promotions, SponsorBlock,
   Feed, Shorts, Player, Gestures, Downloads, Statistics and About.
 - **Statistics:** a local dashboard laid out like YouTube's Time management, with the total removed, the last 7 days, removals by type and SponsorBlock time
-  saved. Counters are aggregated in memory, a repeated component counts once a minute, and totals are written at
-  most once a minute. It keeps no account data, watch history or video IDs, and makes no network calls. Reset is
+  saved. Counters are aggregated in memory, a repeated component counts once per one-minute window, and totals are
+  written at most once a minute, only when something changed. Counting and saving start with the first watch-page
+  layout, so totals persist even if the settings are never opened. It keeps no account data, watch history or video IDs, and makes no network calls. Reset is
   on the page.
 - **Downloads:** the player Download button, and YouTube's own Download button in external mode, open a quality
-  sheet styled like YouTube's own menus: 4K/1440p WebM, 1080p and below MP4, or Audio only, each with its size. **Save to phone** downloads in 10 MB
-  ranged chunks with notification progress and muxes into `Download/YouTube` without re-encoding (1080p: 82 MB in
-  23 s on a Pixel 8 Pro). **Download with another app** now sends YouTube's HLS playlist instead of the
+  sheet styled like YouTube's own menus: 4K/1440p WebM, 1080p and below MP4, or Audio only, each with its size. **Save to phone** downloads 10 MB
+  ranges on four parallel workers with notification progress, and muxes into `Download/YouTube` without
+  re-encoding (1080p: 84 MB in 14.5–18 s on a Pixel 8 Pro, down from 22–23 s). **Download with another app** now sends YouTube's HLS playlist instead of the
   watch link, so 1DM and other download managers get the video with sound (1DM no longer fails with "The url
   returned a web page") ([#22](https://github.com/MrxSiN/YouTubeHideAds/issues/22)).
 - **Fixed:** an empty translucent box at the bottom left in fullscreen after a shopping shelf was hidden

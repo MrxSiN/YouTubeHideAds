@@ -1,5 +1,5 @@
 Current canonical source is release 1.4.3 plus the [settings hub, local statistics, download quality picker and issue #24 fix](transactions/settings-downloads-20261206/README.md) (store SHA-256
-`35f77347270840dd9a3e8d1931d265781485fdc8d222cedb050f366a75923bd7`). [Evidence](../../evidence/settings_downloads_20261206/README.md).
+`09cd2868cb050b90fdb40756518f4f8151bf6db9563857dd2c2d35d0317c0f0b`). [Evidence](../../evidence/settings_downloads_20261206/README.md).
 
 Previously the canonical source was release **1.4.3/code 168** (store SHA-256
 `bfc22a514dbf72339e5aecf404d5a470985498cbcb3af636475f55619ea2c9d6`): the downloads fixes below with 1.4.3 version

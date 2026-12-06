@@ -50,14 +50,17 @@ when External downloads is on and a watch page is showing; elsewhere it keeps th
   1080p and VP9 WebM above it, highest first. Each video choice is paired with the largest M4A or Opus track, and
   "Audio only · M4A" is added last. Each line shows its size. Streams that need a cipher or carry a variant field
   are skipped.
-- **Save to phone.** The download runs on a background thread with notification progress. It uses sequential
-  HTTP range requests of at most 10 MB (googlevideo does not throttle these), with up to 4 tries per range,
-  backing off 0.7 s × try, and 15 s connect and 30 s read timeouts. Video and audio go to app cache files.
-  `MediaMuxer` then copies the samples into one MP4 or WebM without re-encoding, written through MediaStore to
-  `Download/YouTube/<title>.<ext>`. The entry stays pending until the mux finishes and is deleted on failure;
-  cache files are always removed. Tapping the "done" notification opens the file. On a Pixel 8 Pro, 1080p
-  (82 MB) took 22.6 s and 2160p WebM (362 MB) about 60 s
-  ([evidence](../evidence/settings_downloads_20261206/README.md)).
+- **Save to phone.** The download runs on a background thread with notification progress. Video and audio are
+  split into HTTP range requests of at most 10 MB (googlevideo throttles larger single requests), and four
+  workers fetch them in parallel into app cache files. Each range has up to 4 tries, backing off 0.7 s × try, with
+  15 s connect and 30 s read timeouts. The job thread joins the ranges in order and alone updates the
+  notification; a failed range stops the pool. `MediaMuxer` then copies the samples into one MP4 or WebM in the
+  app cache without re-encoding, and one sequential copy writes it through MediaStore to
+  `Download/YouTube/<title>.<ext>` (muxing straight into the MediaStore descriptor was the slowest step). The entry
+  stays pending until the copy finishes and is deleted on failure; cache files are always removed. Tapping the
+  "done" notification opens the file. On a Pixel 8 Pro over Wi-Fi, 1080p (84 MB) took 14.5–18.0 s, against
+  22.1–23.0 s before. 2160p WebM (362 MB) took 67–71 s, against 66.6 s before, because there the network limits
+  the download ([evidence](../evidence/settings_downloads_20261206/README.md)).
 - **Download in YouTube** (shown in in-app mode) adds the video to YouTube's offline library as before.
 - **Download with another app** sends YouTube's HLS master playlist (`hlsManifestUrl`), not the watch-page link.
   The playlist lists every quality with its audio track, so download managers such as 1DM fetch and merge it into

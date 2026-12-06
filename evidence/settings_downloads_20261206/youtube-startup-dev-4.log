@@ -1,0 +1,88 @@
+YouTubeHideAds: Playables self-check (16 cases)=true
+YouTubeHideAds: Playables complete self-check (24 cases)=true
+YouTubeHideAds: Player swipe self-check (28 cases)=true
+YouTubeHideAds: Feed content self-check (72 cases)=true
+YouTubeHideAds: Downloads protocol self-check passed (12 cases)
+YouTubeHideAds: Downloads command hook installed
+YouTubeHideAds: Downloads offlineability hook installed
+YouTubeHideAds: Downloads host protobuf parser resolved
+YouTubeHideAds: Downloads offline response hook installed
+YouTubeHideAds: Music download current-track hook installed
+YouTubeHideAds: Downloads policy refresh hooks installed
+YouTubeHideAds: Downloads plain-stream request hook installed
+YouTubeHideAds: Downloads plain-stream request hook installed
+YouTubeHideAds: Downloads activity command router installed
+YouTubeHideAds: Downloads quality limit hook installed
+YouTubeHideAds: YouTube Premium header hook installed
+YouTubeHideAds: SponsorBlock seekbar constructor candidates=1
+YouTubeHideAds: SponsorBlock seekbar draw candidates=1
+YouTubeHideAds: SponsorBlock seekbar rectangle candidates=1
+YouTubeHideAds: SponsorBlock seekbar Canvas hook installed with typed rectangle
+YouTubeHideAds: Background playback player observer installed at startup
+YouTubeHideAds: Ad policy self-check passed (70 cases)
+YouTubeHideAds: Video ad activation hook installed
+YouTubeHideAds: Player ad layout hook installed
+YouTubeHideAds: Ad component hook installed
+YouTubeHideAds: Premium offer hook installed
+YouTubeHideAds: Fullscreen dialog hook installed
+YouTubeHideAds: Typed engagement panel identifier resolved
+YouTubeHideAds: Engagement ad panel hook installed
+YouTubeHideAds: SponsorBlock self-check passed (277 cases)
+YouTubeHideAds: SponsorBlock network self-check (18 cases)=true
+YouTubeHideAds: SponsorBlock controls self-check (20 cases)=true
+YouTubeHideAds: SponsorBlock integration self-check (67 cases)=true
+YouTubeHideAds: SponsorBlock player hook installed
+YouTubeHideAds: Player seek source: SEEK_SOURCE_UNKNOWN
+YouTubeHideAds: Player video ID and seek bridge resolved
+YouTubeHideAds: Player duration and active-generation bridge resolved
+YouTubeHideAds: Shorts ad selection hook installed
+YouTubeHideAds: Ad hook discovery finished
+YouTubeHideAds: Shorts feed removal hooks installed (paired, insert, response, restore, seed)
+YouTubeHideAds: Playables typed element serializer resolved
+YouTubeHideAds: Fullscreen swipe state hook installed; touch binds to the actual player Activity
+YouTubeHideAds: Feed context bindings resolved height=d touch=k
+YouTubeHideAds: AI/audio self-check (60 cases)=true
+YouTubeHideAds: Original audio hook installed: public final void asdb.a(apgk)
+YouTubeHideAds: Playback speed hook installed
+YouTubeHideAds: Captions hook installed: public final void atbk.n(aror)
+YouTubeHideAds: Return YouTube Dislike ready
+YouTubeHideAds: Speed button hook installed
+YouTubeHideAds: Loop video hook installed
+YouTubeHideAds: Tap to seek hook installed
+YouTubeHideAds: Default video quality hooks installed
+YouTubeHideAds: DeArrow thumbnail hook installed
+YouTubeHideAds: Settings lifecycle hook installed
+YouTubeHideAds: Downloads command context captured
+YouTubeHideAds: Downloads resolver callback active
+YouTubeHideAds: Background playback self-check (28 cases)=true
+YouTubeHideAds: Background playback candidates: [public static boolean armf.l(bhsg)]
+YouTubeHideAds: Background playback candidates: []
+YouTubeHideAds: Background playback candidates: [private final void rpp.s(int, boolean, boolean, boolean, bkbg)]
+YouTubeHideAds: Background playback candidates: [static void jhq.<clinit>()]
+YouTubeHideAds: Background playback candidates: [public final java.lang.Object oqs.a(java.lang.Object)]
+YouTubeHideAds: Background playback candidates: [public final boolean iwv.f()]
+YouTubeHideAds: Background playback candidates: [public final boolean qbw.e()]
+YouTubeHideAds: Background playback candidates: [public final boolean akzx.m(int, long, boolean)]
+YouTubeHideAds: Background playback candidates: [public final void com.google.android.apps.youtube.app.player.YouTubePlayerViewNotForReflection.l(jhq)]
+YouTubeHideAds: Video ad suppressed
+YouTubeHideAds: Music download current-track binding published
+YouTubeHideAds: Captions automatic selection DEFAULT reason 2: en / .en
+YouTubeHideAds: Player timely shelf hidden
+YouTubeHideAds: Video quality list: selected 720p
+YouTubeHideAds: Player calibration playbackType=1 durationMs=213089
+YouTubeHideAds: SponsorBlock playback generation changed
+YouTubeHideAds: SponsorBlock hash-prefix request started
+YouTubeHideAds: SponsorBlock controls attached to player overlay
+YouTubeHideAds: Component replaced: video_display_carousel_button_group_layout.eml-fe|57e38278e63ffd4b|
+YouTubeHideAds: Background playback hooks installed (manager, kids, settings, scoped resume flag, player context)
+YouTubeHideAds: SponsorBlock response cached
+YouTubeHideAds: Component replaced: statement_banner.eml-fe|1a4435b0bb5ca8fb|CellType|ContainerType|ContainerType|ContainerType|
+YouTubeHideAds: Component replaced: statement_banner.eml-fe|1a4435b0bb5ca8fb|CellType|ContainerType|ContainerType|ContainerType|ContainerType|ImageType|
+YouTubeHideAds: Component replaced: statement_banner.eml-fe|1a4435b0bb5ca8fb|CellType|ContainerType|ContainerType|ContainerType|ContainerType|
+YouTubeHideAds: Component replaced: statement_banner.eml-fe|1a4435b0bb5ca8fb|CellType|ContainerType|ContainerType|
+YouTubeHideAds: Component replaced: statement_banner.eml-fe|1a4435b0bb5ca8fb|CellType|ContainerType|
+YouTubeHideAds: Component replaced: statement_banner.eml-fe|1a4435b0bb5ca8fb|CellType|
+YouTubeHideAds: Player calibration playbackType=1 durationMs=213089
+YouTubeHideAds: Component replaced: video_lockup_with_attachment.eml-fe|11acea417fcd236a|CellType|video_lockup_attachments.eml-fe|1e7edde05a350ae1|ContainerType|expandable_metadata.eml-fe|9d7f40c43ae59141|inline_expansion.eml-fe|58241e79968cf6d3|ContainerType|inline_expander.eml-fe|c94802f56
+YouTubeHideAds: RYD dislikes fetched: 522567
+YouTubeHideAds: Player calibration playbackType=1 durationMs=213089
