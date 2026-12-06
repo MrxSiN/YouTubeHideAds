@@ -2,10 +2,10 @@
 
 ## Unreleased
 
-- **Settings:** the YouTube settings page is now a hub in YouTube's style with Material 3 Expressive grouping. A red
-  summary card shows ads removed, SponsorBlock segments and time saved. Segmented tiles open a separate page each
-  for Ads & promotions, SponsorBlock, Feed, Shorts, Player, Gestures, Downloads, Statistics and About.
-- **Statistics:** a local dashboard with the total removed, the last 7 days, removals by type and SponsorBlock time
+- **Settings:** the YouTube settings page now looks like YouTube's own Settings: white outline icons, bold group
+  headers and dividers. Each section opens its own page in YouTube's native rows: Ads & promotions, SponsorBlock,
+  Feed, Shorts, Player, Gestures, Downloads, Statistics and About.
+- **Statistics:** a local dashboard laid out like YouTube's Time management, with the total removed, the last 7 days, removals by type and SponsorBlock time
   saved. Counters are aggregated in memory, a repeated component counts once a minute, and totals are written at
   most once a minute. It keeps no account data, watch history or video IDs, and makes no network calls. Reset is
   on the page.

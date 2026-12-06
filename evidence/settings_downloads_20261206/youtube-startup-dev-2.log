@@ -1,0 +1,75 @@
+12:35:06.972 20472 20472 I YouTubeHideAds: Playables self-check (16 cases)=true
+12:35:06.972 20472 20472 I YouTubeHideAds: Playables complete self-check (24 cases)=true
+12:35:06.972 20472 20472 I YouTubeHideAds: Player swipe self-check (28 cases)=true
+12:35:06.973 20472 20472 I YouTubeHideAds: Feed content self-check (72 cases)=true
+12:35:06.973 20472 20472 I YouTubeHideAds: Downloads protocol self-check passed (12 cases)
+12:35:07.067 20472 20472 I YouTubeHideAds: Downloads command hook installed
+12:35:07.097 20472 20472 I YouTubeHideAds: Downloads offlineability hook installed
+12:35:07.155 20472 20472 I YouTubeHideAds: Downloads host protobuf parser resolved
+12:35:07.157 20472 20472 I YouTubeHideAds: Downloads offline response hook installed
+12:35:07.170 20472 20472 I YouTubeHideAds: Music download current-track hook installed
+12:35:07.187 20472 20472 I YouTubeHideAds: Downloads policy refresh hooks installed
+12:35:07.233 20472 20472 I YouTubeHideAds: Downloads plain-stream request hook installed
+12:35:07.234 20472 20472 I YouTubeHideAds: Downloads plain-stream request hook installed
+12:35:07.254 20472 20472 I YouTubeHideAds: Downloads activity command router installed
+12:35:07.265 20472 20472 I YouTubeHideAds: Downloads quality limit hook installed
+12:35:07.279 20472 20472 I YouTubeHideAds: YouTube Premium header hook installed
+12:35:07.291 20472 20472 I YouTubeHideAds: SponsorBlock seekbar constructor candidates=1
+12:35:07.292 20472 20472 I YouTubeHideAds: SponsorBlock seekbar draw candidates=1
+12:35:07.297 20472 20472 I YouTubeHideAds: SponsorBlock seekbar rectangle candidates=1
+12:35:07.298 20472 20472 I YouTubeHideAds: SponsorBlock seekbar Canvas hook installed with typed rectangle
+12:35:07.314 20472 20472 I YouTubeHideAds: Background playback player observer installed at startup
+12:35:07.314 20472 20472 I YouTubeHideAds: Ad policy self-check passed (70 cases)
+12:35:07.315 20472 20472 I YouTubeHideAds: Video ad activation hook installed
+12:35:07.331 20472 20472 I YouTubeHideAds: Player ad layout hook installed
+12:35:07.355 20472 20472 I YouTubeHideAds: Ad component hook installed
+12:35:07.356 20472 20472 I YouTubeHideAds: Premium offer hook installed
+12:35:07.372 20472 20472 I YouTubeHideAds: Fullscreen dialog hook installed
+12:35:07.404 20472 20472 I YouTubeHideAds: Typed engagement panel identifier resolved
+12:35:07.405 20472 20472 I YouTubeHideAds: Engagement ad panel hook installed
+12:35:07.408 20472 20472 I YouTubeHideAds: SponsorBlock self-check passed (277 cases)
+12:35:07.408 20472 20472 I YouTubeHideAds: SponsorBlock network self-check (18 cases)=true
+12:35:07.408 20472 20472 I YouTubeHideAds: SponsorBlock controls self-check (20 cases)=true
+12:35:07.410 20472 20472 I YouTubeHideAds: SponsorBlock integration self-check (67 cases)=true
+12:35:07.425 20472 20472 I YouTubeHideAds: SponsorBlock player hook installed
+12:35:07.440 20472 20472 I YouTubeHideAds: Player seek source: SEEK_SOURCE_UNKNOWN
+12:35:07.440 20472 20472 I YouTubeHideAds: Player video ID and seek bridge resolved
+12:35:07.441 20472 20472 I YouTubeHideAds: Player duration and active-generation bridge resolved
+12:35:07.455 20472 20472 I YouTubeHideAds: Shorts ad selection hook installed
+12:35:07.455 20472 20472 I YouTubeHideAds: Ad hook discovery finished
+12:35:07.532 20472 20472 I YouTubeHideAds: Shorts feed removal hooks installed (paired, insert, response, restore, seed)
+12:35:07.550 20472 20472 I YouTubeHideAds: Playables typed element serializer resolved
+12:35:07.561 20472 20472 I YouTubeHideAds: Fullscreen swipe state hook installed; touch binds to the actual player Activity
+12:35:07.563 20472 20472 I YouTubeHideAds: Feed context bindings resolved height=d touch=k
+12:35:07.564 20472 20472 I YouTubeHideAds: AI/audio self-check (60 cases)=true
+12:35:07.588 20472 20472 I YouTubeHideAds: Original audio hook installed: public final void asdb.a(apgk)
+12:35:07.589 20472 20472 I YouTubeHideAds: Playback speed hook installed
+12:35:07.703 20472 20472 I YouTubeHideAds: Captions hook installed: public final void atbk.n(aror)
+12:35:07.703 20472 20472 I YouTubeHideAds: Return YouTube Dislike ready
+12:35:07.704 20472 20472 I YouTubeHideAds: Speed button hook installed
+12:35:07.705 20472 20472 I YouTubeHideAds: Loop video hook installed
+12:35:07.738 20472 20472 I YouTubeHideAds: Tap to seek hook installed
+12:35:07.756 20472 20472 I YouTubeHideAds: Default video quality hooks installed
+12:35:07.770 20472 20472 I YouTubeHideAds: DeArrow thumbnail hook installed
+12:35:07.792 20472 20472 I YouTubeHideAds: Settings lifecycle hook installed
+12:35:08.595 20472 20472 I YouTubeHideAds: Downloads command context captured
+12:35:08.596 20472 20472 I YouTubeHideAds: Downloads resolver callback active
+12:35:09.070 20472 20488 I YouTubeHideAds: Background playback self-check (28 cases)=true
+12:35:09.220 20472 20488 I YouTubeHideAds: Background playback candidates: [public static boolean armf.l(bhsg)]
+12:35:09.255 20472 20488 I YouTubeHideAds: Background playback candidates: []
+12:35:09.271 20472 20488 I YouTubeHideAds: Background playback candidates: [private final void rpp.s(int, boolean, boolean, boolean, bkbg)]
+12:35:09.272 20472 20488 I YouTubeHideAds: Background playback candidates: [static void jhq.<clinit>()]
+12:35:09.305 20472 20488 I YouTubeHideAds: Background playback candidates: [public final java.lang.Object oqs.a(java.lang.Object)]
+12:35:09.331 20472 20488 I YouTubeHideAds: Background playback candidates: [public final boolean iwv.f()]
+12:35:09.457 20472 20488 I YouTubeHideAds: Background playback candidates: [public final boolean qbw.e()]
+12:35:09.459 20472 20488 I YouTubeHideAds: Background playback candidates: [public final boolean akzx.m(int, long, boolean)]
+12:35:09.460 20472 20488 I YouTubeHideAds: Background playback candidates: [public final void com.google.android.apps.youtube.app.player.YouTubePlayerViewNotForReflection.l(jhq)]
+12:35:09.600 20472 20488 I YouTubeHideAds: Background playback hooks installed (manager, kids, settings, scoped resume flag, player context)
+12:35:15.178 20472 20472 I YouTubeHideAds: YouTube Premium header promotion button removed
+12:35:15.181 20472 20472 I YouTubeHideAds: YouTube Premium header promotion button removed
+12:35:15.788 20472 20472 I YouTubeHideAds: YouTube Premium header promotion button removed
+12:35:15.789 20472 20472 I YouTubeHideAds: YouTube Premium header promotion button removed
+12:35:18.464 20472 20472 I YouTubeHideAds: Background playback authorized: settings capability
+12:35:18.565 20472 20472 I YouTubeHideAds: Settings section attached
+12:35:21.760 20472 20472 I YouTubeHideAds: SponsorBlock native UI self-check (64 cases)=true
+12:35:32.962 20472 20472 I YouTubeHideAds: Brainfuck policy self-check passed

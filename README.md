@@ -25,7 +25,7 @@
 - **Gestures:** swipe brightness on the left and volume on the right in fullscreen, never over live chat, panels or the More videos sheet.
 - **Feed:** hide Shorts shelves, posts, previews, Playables and AI channels, a channel and keyword blacklist, and DeArrow thumbnails.
 - **Shorts:** hide individual buttons and panels, and skip live Shorts.
-- **Settings in YouTube's style** under **You → Settings → YouTube Hide Ads**, in YouTube's language (10 languages): a hub with a page per section.
+- **Settings in YouTube's style** under **You → Settings → YouTube Hide Ads**, in YouTube's language (10 languages): the same look as YouTube's own Settings, with a page per section.
 - **Statistics:** a local dashboard of ads removed (last 7 days, by type) and SponsorBlock time saved. No account, history, video IDs or network.
 - **Downloads:** pick a quality (up to 4K) and save straight to `Download/YouTube`, or send the link to another app. See [downloads](docs/DOWNLOADS.md).
 

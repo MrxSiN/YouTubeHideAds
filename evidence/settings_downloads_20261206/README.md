@@ -9,7 +9,7 @@ These are device runs, not emulator runs.
 | The stage applies and `xaxc verify` exits 0 with XAX `f02b613`. Replay on the 1.4.3 store is byte-identical, and a stale replay is rejected. | EXECUTED |
 | YouTube startup: every self-check passes, every hook installs, and no failure is logged ([log](youtube-startup-dev.log)). | EXECUTED |
 | Music startup: every hook installs and no failure is logged ([log](music-startup-dev.log)). | EXECUTED |
-| **Settings hub.** You → Settings → YouTube Hide Ads opens the hub: summary card, then Protection, Watching and More tiles. Ads & promotions, Player, Statistics and About each open as their own page, with segmented rows, red headers and working switches ([image](../../docs/images/settings-pages.png)). | EXECUTED |
+| **Settings hub.** You → Settings → YouTube Hide Ads opens the hub: summary card, then Protection, Watching and More tiles. Ads & promotions, Player, Statistics and About each open as their own page, with segmented rows, red headers and working switches ([image](settings-first-build.png)). | EXECUTED |
 | **Statistics.** The page shows the total, the last 7 days, the per-type bars and SponsorBlock "19 segments skipped · 9 min 15 s". | EXECUTED |
 | **Picker.** With External downloads on, YouTube's own Download button opens the picker. On a 4K video it lists 2160p and 1440p WebM, 1080p to 144p MP4 and Audio only M4A, each with a size ([image](../../docs/images/download-picker.png)). | EXECUTED |
 | **720p.** Save to phone gives a 27.8 MB MP4 in `Download/YouTube`: 213 s, H.264 1280×720 plus AAC; the container parses with the expected tracks. | EXECUTED |
@@ -22,3 +22,19 @@ These are device runs, not emulator runs.
 
 The downloaded test files were deleted from the phone afterwards. Screenshots are cropped to remove the status bar
 and video content.
+
+## Second development build: settings in YouTube's own style
+
+The first build's settings used cards, a red gradient and colored icon chips, which do not match current YouTube. This
+build ([build record](build-2.json), store `71006f48…8c2f`, APK `20570b49…eb0c`) restyles them after YouTube's
+own screens. The same phone was used.
+
+| Check | Result |
+| --- | --- |
+| Reference: YouTube 21.47.483's You → Settings, Settings → General and Time management, captured on the phone | EXECUTED |
+| The stage applies and `xaxc verify` exits 0. Replay on the 1.4.3 store is byte-identical, and a stale replay is rejected. | EXECUTED |
+| YouTube startup: every self-check passes, every hook installs, and no failure is logged ([log](youtube-startup-dev-2.log)). | EXECUTED |
+| **Hub.** Bold white Protection, Watching and More headers, dividers between groups, white outline icons, single-line titles, and "29 removed" beside Statistics ([image](../../docs/images/settings-pages.png)). | EXECUTED |
+| **Pages.** Player, Ads & promotions and About open in YouTube's unmodified rows, with switches working. | EXECUTED |
+| **Statistics.** Laid out like Time management: headline, blue 7-day bars (Mon…Today), Today, Last 7 days and total rows, By type, SponsorBlock "9 min 15 s", and Reset. | EXECUTED |
+| Downloads and issue #24 code | Unchanged from the first build; not re-run on this build. |
