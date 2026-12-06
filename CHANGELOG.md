@@ -10,10 +10,11 @@
   most once a minute. It keeps no account data, watch history or video IDs, and makes no network calls. Reset is
   on the page.
 - **Downloads:** the player Download button, and YouTube's own Download button in external mode, open a quality
-  picker: 4K/1440p WebM, 1080p and below MP4, or Audio only, each with its size. **Save to phone** downloads in 10 MB
+  sheet styled like YouTube's own menus: 4K/1440p WebM, 1080p and below MP4, or Audio only, each with its size. **Save to phone** downloads in 10 MB
   ranged chunks with notification progress and muxes into `Download/YouTube` without re-encoding (1080p: 82 MB in
-  23 s on a Pixel 8 Pro). **In app** and **Other app** keep the old paths
-  ([#22](https://github.com/MrxSiN/YouTubeHideAds/issues/22)).
+  23 s on a Pixel 8 Pro). **Download with another app** now sends YouTube's HLS playlist instead of the
+  watch link, so 1DM and other download managers get the video with sound (1DM no longer fails with "The url
+  returned a web page") ([#22](https://github.com/MrxSiN/YouTubeHideAds/issues/22)).
 - **Fixed:** an empty translucent box at the bottom left in fullscreen after a shopping shelf was hidden
   ([#24](https://github.com/MrxSiN/YouTubeHideAds/issues/24)).
 - [Transaction](source/xax/transactions/settings-downloads-20261206/README.md) ·

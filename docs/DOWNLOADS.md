@@ -43,7 +43,7 @@ after process termination.
 
 <img src="images/download-picker.png" width="240" alt="Download quality picker">
 
-The module's player Download button (either mode) opens a quality picker. So does YouTube's own Download button
+The module's player Download button (either mode) opens a quality sheet, styled like YouTube's own More menu. So does YouTube's own Download button
 when External downloads is on and a watch page is showing; elsewhere it keeps the external path.
 
 - **Choices.** The picker reads the video's adaptive formats once (one player request) and offers H.264 MP4 up to
@@ -58,11 +58,17 @@ when External downloads is on and a watch page is showing; elsewhere it keeps th
   cache files are always removed. Tapping the "done" notification opens the file. On a Pixel 8 Pro, 1080p
   (82 MB) took 22.6 s and 2160p WebM (362 MB) about 60 s
   ([evidence](../evidence/settings_downloads_20261206/README.md)).
-- **In app** (shown in in-app mode) adds the video to YouTube's offline library as before. **Other app** sends
-  the link through the external chain and share sheet below.
+- **Download in YouTube** (shown in in-app mode) adds the video to YouTube's offline library as before.
+- **Download with another app** sends YouTube's HLS master playlist (`hlsManifestUrl`), not the watch-page link.
+  The playlist lists every quality with its audio track, so download managers such as 1DM fetch and merge it into
+  one file with sound; pick the quality in that app (1DM marks the merged entries *Experimental*). The first
+  installed of 1DM+, 1DM, 1DM Lite, ADM Pro, ADM and FDM opens directly. Otherwise, or with **Always ask which app**
+  on, the share sheet opens. A watch-page link fails in plain download managers ("The url returned a web page"),
+  and YouTube no longer sends single-file streams with sound here, so a direct stream link would have no audio.
+  The playlist is tied to this phone's IP address and expires after about six hours.
 
-The picker sends no account tokens or cookies; the stream URLs it fetches come from YouTube's own player
-response and are never handed to another app.
+The sheet sends no account tokens or cookies. Download with another app hands over only the HLS playlist from
+YouTube's own player response.
 
 ## Architecture and bounds
 

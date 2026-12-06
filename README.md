@@ -27,7 +27,7 @@
 - **Shorts:** hide individual buttons and panels, and skip live Shorts.
 - **Settings in YouTube's style** under **You → Settings → YouTube Hide Ads**, in YouTube's language (10 languages): the same look as YouTube's own Settings, with a page per section.
 - **Statistics:** a local dashboard of ads removed (last 7 days, by type) and SponsorBlock time saved. No account, history, video IDs or network.
-- **Downloads:** pick a quality (up to 4K) and save straight to `Download/YouTube`, or send the link to another app. See [downloads](docs/DOWNLOADS.md).
+- **Downloads:** pick a quality (up to 4K) and save straight to `Download/YouTube`, or hand it to a download manager such as 1DM with sound. See [downloads](docs/DOWNLOADS.md).
 
 The new extras are off by default. Every setting and its default is listed in [docs](docs/README.md#settings-and-defaults).
 
