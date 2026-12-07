@@ -13,9 +13,7 @@
 [![Android](https://img.shields.io/badge/Android-9.0%2B-3DDC84?logo=android&logoColor=fff&style=for-the-badge)](README.md#install)
 [![Sponsor](https://img.shields.io/badge/Sponsor-%E2%9D%A4-EA4AAA?logo=githubsponsors&logoColor=fff&style=for-the-badge)](https://github.com/sponsors/MrxSiN)
 
-<img src="docs/images/settings-ads.png" width="240" alt="Ads and SponsorBlock settings">
-<img src="docs/images/settings-player.png" width="240" alt="Player settings">
-<img src="docs/images/settings-feed.png" width="240" alt="Feed and blacklist settings">
+<img src="docs/images/settings-pages.png" width="720" alt="Settings hub, Player page and Statistics dashboard">
 
 </div>
 
@@ -27,15 +25,19 @@
 - **Gestur:** geser untuk kecerahan di kiri dan volume di kanan saat layar penuh, tidak pernah di atas live chat, panel, atau lembar Video lainnya.
 - **Beranda:** sembunyikan rak Shorts, postingan, pratinjau, Playables, dan kanal AI, daftar hitam kanal dan kata kunci, serta thumbnail DeArrow.
 - **Shorts:** sembunyikan tombol dan panel tertentu, dan lewati Shorts siaran langsung.
-- **Satu halaman setelan** di **Anda → Setelan → YouTube Hide Ads**, dalam bahasa YouTube (10 bahasa).
+- **Setelan bergaya YouTube** di **Anda → Setelan → YouTube Hide Ads**, dalam bahasa YouTube (10 bahasa): tampilannya sama dengan Setelan YouTube sendiri, dengan satu halaman per bagian.
+- **Statistik:** dasbor lokal iklan yang dihapus (7 hari terakhir, per jenis) dan waktu yang dihemat SponsorBlock. Tanpa akun, riwayat, ID video, atau jaringan.
+- **Unduhan:** pilih kualitas (hingga 4K) dan simpan langsung ke `Download/YouTube`, atau serahkan ke pengelola unduhan seperti 1DM lengkap dengan suara. Lihat [unduhan](docs/DOWNLOADS.md).
 
 Tambahan baru nonaktif secara default. Semua setelan dan nilai defaultnya tercantum di [dokumentasi](docs/README.md#settings-and-defaults).
+
+**YouTube Music** (sejak 1.4.0), dengan halaman setelannya sendiri di **Akun → Setelan → YouTube Hide Ads**: penyembunyian iklan, promosi Premium, [pemutaran di latar belakang](docs/MUSIC_BACKGROUND_PLAYBACK.md), serta [audio eksklusif dan tombol Audio/Video opsional](docs/MUSIC_AUDIO_PLAYBACK.md). Kedua aplikasi juga punya [unduhan dalam aplikasi dan eksternal, dengan ekspor](docs/DOWNLOADS.md) opsional, mati secara default. SponsorBlock hanya untuk YouTube.
 
 ## Pemasangan
 
 1. Unduh APK dari [Releases](https://github.com/MrxSiN/YouTubeHideAds/releases) atau [modules.lsposed.org](https://modules.lsposed.org/module/io.github.mrxsin.youtubehideads).
-2. Aktifkan di [Vector](https://github.com/JingMatrix/Vector) atau LSPosed (libxposed API 102) dengan YouTube dalam cakupan.
-3. Paksa berhenti YouTube lalu buka lagi.
+2. Aktifkan di [Vector](https://github.com/JingMatrix/Vector) atau LSPosed (libxposed API 102) dengan YouTube, dan YouTube Music jika mau, dalam cakupan.
+3. Paksa berhenti aplikasinya lalu buka lagi.
 
 Membutuhkan Android 9 atau lebih baru di arm64, dan root untuk framework. Modulnya sendiri tidak meminta izin apa pun.
 
@@ -43,6 +45,11 @@ Membutuhkan Android 9 atau lebih baru di arm64, dan root untuk framework. Moduln
 
 | YouTube | Modul | Status |
 |---|---|---|
+| 21.47.483, YouTube Music 9.47.52 | 1.4.4 (build 169) | ✅ Berfungsi |
+| 21.47.483, YouTube Music 9.47.52 | 1.4.3 (build 168) | ✅ Berfungsi |
+| 21.47.483, YouTube Music 9.47.52 | 1.4.2 (build 167) | ✅ Berfungsi |
+| 21.45.88, YouTube Music 9.47.52 | 1.4.1 (build 166) | ✅ Berfungsi (instal ulang: kunci tanda tangan baru) |
+| 21.45.88, YouTube Music 9.46.51 | 1.4.0 (build 165) | ✅ Berfungsi |
 | 21.45.88 | 1.3.0 (build 157) | ✅ Berfungsi |
 | 21.43.523 | 1.2.0 | ✅ Berfungsi |
 | 21.42.243 | 1.1.0 | ✅ Berfungsi |
@@ -56,7 +63,8 @@ saat tidak bisa. Riwayat: [catatan perubahan](CHANGELOG.md) · detail: [kompatib
 - Aplikasi penyaring HTTPS seperti AdGuard dapat memblokir SponsorBlock, pemeriksaan pembaruan, jumlah dislike, dan DeArrow; lihat [di bawah](README.md#sponsorblock-or-update-check-never-connects).
 - DeArrow mengganti thumbnail, bukan judul. Menu kecepatan bawaan YouTube tetap menampilkan 1x setelah kecepatan default diterapkan.
 - Kualitas default di data seluler, Shorts siaran langsung, dan pemblokiran teks otomatis belum diuji di ponsel.
-- Diperiksa hanya di tema gelap pada satu ponsel. Teks baru 1.3.0 dalam bahasa Inggris.
+- Diperiksa hanya di tema gelap pada satu ponsel. Teks yang ditambahkan sejak 1.3.0 dalam bahasa Inggris.
+- Free Download Manager menyimpan file dari **Download with another app** sebagai `untitled.mp4`; 1DM dan **Save to phone** memakai judul video.
 
 Semua yang sudah dan belum diuji: [cakupan fitur](docs/FEATURE_COVERAGE.md).
 

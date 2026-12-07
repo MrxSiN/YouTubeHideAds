@@ -1,5 +1,11 @@
 # Testing
 
+Release 1.4.4 adds no packaged self-check; its YouTube startup must still pass every existing check,
+including the twelve download protocol cases. The settings hub, statistics, quality sheet saves (720p, 1080p,
+2160p), 1DM naming and issue #24 before/after are device checks of development builds of the same code,
+recorded in [the evidence](../evidence/settings_downloads_20261206/README.md). The release APK itself was checked for install and startup only
+([record](../evidence/release_1_4_4_20261207/README.md)).
+
 Build 163 adds 51 packaged Music audio checks: twelve Boolean authorization/caller-scope cases and
 39 title, ID, publisher, candidate-selection, bounded-response, identity and wire-encoding cases.
 Physical queue and gesture acceptance is recorded separately, including native presentation control

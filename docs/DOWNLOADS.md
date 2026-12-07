@@ -1,12 +1,15 @@
 # Downloads in YouTube and Music
 
-Development build 162 adds **In-app downloads**, **External downloads**, and **Export downloads**
-to each host's YouTube Hide Ads settings page. Both modes default off and use that host's own
+Each host's settings have **In-app downloads**, **External downloads** and **Export downloads** (since 1.4.0;
+in YouTube on the Downloads page of the settings hub since 1.4.4). Both modes default off and use that host's own
 preferences. They are independent of Hide ads. If both are enabled, external downloads take priority.
-The released 1.3.0 APK predates these changes.
+In YouTube, the module's Download button and YouTube's own Download button on a watch page open the
+[quality sheet](#quality-picker-and-save-to-phone-youtube) (1.4.4); the paths below remain for Music, for other
+YouTube entry points, and when no sheet can be built.
 
-New download labels and guidance currently use English fallbacks. Physical checks and untested
-cases are recorded in [the dated evidence](../evidence/downloads_20261117/README.md).
+Download labels and guidance use English fallbacks. Physical checks and untested cases are recorded in the dated
+evidence: [build 162](../evidence/downloads_20261117/README.md), [1DM and share sheet](../evidence/downloads_1dm_20261202/README.md),
+[quality sheet](../evidence/settings_downloads_20261206/README.md).
 
 Enable In-app downloads to save the current player item using the host's offline library and
 quality selection. YouTube has a download button beside its player controls. Both settings pages
@@ -15,7 +18,7 @@ Matched top-level download and upsell commands with an unambiguous video or play
 converted to native ADD commands. Removal, refresh, unrelated purchases and command containers
 retain their original behavior. This is not full Morphe album/menu/playlist-page parity.
 
-External downloads send a canonical watch or playlist link as plain text to the first available
+Outside the quality sheet (Music, playlists, or no HLS playlist in the response), external downloads send a canonical watch or playlist link as plain text to the first available
 supported app: Seal, YTDLnis, NewPipe, 1DM+, 1DM, then 1DM Lite. When none of them takes the link,
 Android's share sheet opens with it, so any other downloader can receive it. One package-manager query
 per tap lists the apps that accept the link, and the highest-ranked listed app is chosen from that answer.

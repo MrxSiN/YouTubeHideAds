@@ -1,5 +1,15 @@
 # Feature coverage
 
+Release **1.4.4** (versionCode 169) adds YouTube's settings hub with a page per section, a local
+Statistics page with Reset, a download quality sheet (**Save to phone** with parallel ranged fetches and a
+`MediaMuxer` mux into `Download/YouTube`; **Download with another app** with the HLS playlist and the title,
+which 1DM uses as the file name) and the fix for the empty timely-shelf box in fullscreen (issue #24). The
+sheet's Download in YouTube button, ADM, the share-sheet path and the reporter's own device were not run; Free Download Manager names
+HLS downloads `untitled.mp4`. [Evidence](../evidence/settings_downloads_20261206/README.md).
+
+Release **1.4.3** adds 1DM and share-sheet external downloads, the **Always ask which app** switch and in-app
+downloads above 1080p, and skips abstract and native callers when deoptimizing (issue #22). [Evidence](../evidence/downloads_1dm_20261202/README.md).
+
 Development build **163** adds Music [exclusive audio and counterpart switching](MUSIC_AUDIO_PLAYBACK.md).
 The left-half gesture changes the native queue entry; the right-half presentation control remains
 native. It does not add Always play song mode or support remote queues. Device observations and

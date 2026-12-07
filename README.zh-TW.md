@@ -13,9 +13,7 @@
 [![Android](https://img.shields.io/badge/Android-9.0%2B-3DDC84?logo=android&logoColor=fff&style=for-the-badge)](README.md#install)
 [![Sponsor](https://img.shields.io/badge/Sponsor-%E2%9D%A4-EA4AAA?logo=githubsponsors&logoColor=fff&style=for-the-badge)](https://github.com/sponsors/MrxSiN)
 
-<img src="docs/images/settings-ads.png" width="240" alt="Ads and SponsorBlock settings">
-<img src="docs/images/settings-player.png" width="240" alt="Player settings">
-<img src="docs/images/settings-feed.png" width="240" alt="Feed and blacklist settings">
+<img src="docs/images/settings-pages.png" width="720" alt="Settings hub, Player page and Statistics dashboard">
 
 </div>
 
@@ -27,15 +25,19 @@
 - **手勢：** 全螢幕時左側滑動調亮度、右側滑動調音量，不會作用於直播聊天室、面板或「更多影片」面板。
 - **動態：** 隱藏 Shorts 區塊、貼文、預覽、Playables 和 AI 頻道，頻道和關鍵字黑名單，以及 DeArrow 縮圖。
 - **Shorts：** 可單獨隱藏按鈕和面板，並略過直播 Shorts。
-- **一個設定頁面**，位於 **你 → 設定 → YouTube Hide Ads**，使用 YouTube 的語言（10 種語言）。
+- **YouTube 風格的設定**，位於 **你 → 設定 → YouTube Hide Ads**，使用 YouTube 的語言（10 種語言）：外觀與 YouTube 自己的設定相同，每個部分一個頁面。
+- **統計：** 本機面板，顯示已移除的廣告（最近 7 天，依類型）和 SponsorBlock 節省的時間。不涉及帳號、紀錄、影片 ID 或網路。
+- **下載：** 選擇畫質（最高 4K）直接儲存到 `Download/YouTube`，或連同聲音交給 1DM 等下載管理器。見[下載](docs/DOWNLOADS.md)。
 
 新增的附加功能預設關閉。所有設定及其預設值見[文件](docs/README.md#settings-and-defaults)。
+
+**YouTube Music**（自 1.4.0 起），有自己的設定頁面，位於 **帳號 → 設定 → YouTube Hide Ads**：隱藏廣告、Premium 推廣、[背景播放](docs/MUSIC_BACKGROUND_PLAYBACK.md)，以及[獨占音訊和可選的音訊/影片切換](docs/MUSIC_AUDIO_PLAYBACK.md)。兩個應用程式也都有預設關閉的[應用程式內下載和外部下載（含匯出）](docs/DOWNLOADS.md)。SponsorBlock 僅用於 YouTube。
 
 ## 安裝
 
 1. 從 [Releases](https://github.com/MrxSiN/YouTubeHideAds/releases) 或 [modules.lsposed.org](https://modules.lsposed.org/module/io.github.mrxsin.youtubehideads) 取得 APK。
-2. 在 [Vector](https://github.com/JingMatrix/Vector) 或 LSPosed（libxposed API 102）中啟用，作用範圍選擇 YouTube。
-3. 強制停止 YouTube，然後重新開啟。
+2. 在 [Vector](https://github.com/JingMatrix/Vector) 或 LSPosed（libxposed API 102）中啟用，作用範圍選擇 YouTube，需要時再加上 YouTube Music。
+3. 強制停止該應用程式，然後重新開啟。
 
 需要 Android 9 或更新版本、arm64，框架需要 root。模組本身不要求任何權限。
 
@@ -43,6 +45,11 @@
 
 | YouTube | 模組 | 狀態 |
 |---|---|---|
+| 21.47.483, YouTube Music 9.47.52 | 1.4.4 (build 169) | ✅ 正常 |
+| 21.47.483, YouTube Music 9.47.52 | 1.4.3 (build 168) | ✅ 正常 |
+| 21.47.483, YouTube Music 9.47.52 | 1.4.2 (build 167) | ✅ 正常 |
+| 21.45.88, YouTube Music 9.47.52 | 1.4.1 (build 166) | ✅ 正常 (需重新安裝：新簽署金鑰) |
+| 21.45.88, YouTube Music 9.46.51 | 1.4.0 (build 165) | ✅ 正常 |
 | 21.45.88 | 1.3.0 (build 157) | ✅ 正常 |
 | 21.43.523 | 1.2.0 | ✅ 正常 |
 | 21.42.243 | 1.1.0 | ✅ 正常 |
@@ -54,7 +61,8 @@
 - HTTPS 過濾應用程式（如 AdGuard）可能會封鎖 SponsorBlock、更新檢查、不喜歡數和 DeArrow；見[下文](README.md#sponsorblock-or-update-check-never-connects)。
 - DeArrow 只替換縮圖，不替換標題。套用預設速度後，YouTube 自帶的速度選單仍顯示 1x。
 - 行動數據下的預設畫質、直播 Shorts 和自動字幕封鎖尚未在手機上測試。
-- 只在一支手機的深色主題下檢查過。1.3.0 的新文字為英文。
+- 只在一支手機的深色主題下檢查過。自 1.3.0 起新增的文字為英文。
+- Free Download Manager 會把 **Download with another app** 的檔案儲存為 `untitled.mp4`；1DM 和 **Save to phone** 使用影片標題。
 
 所有已測試和未測試的內容：[功能涵蓋範圍](docs/FEATURE_COVERAGE.md)。
 
