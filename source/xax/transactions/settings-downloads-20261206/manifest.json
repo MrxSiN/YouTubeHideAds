@@ -7,14 +7,14 @@
   "stages": [
     {
       "transaction": "00-settings-stats-downloads-shelf.batch",
-      "sha256": "2c1572d64b94003b13d1fc02e9437d40d05ec444a3a2a1d2cbaf4fd624fa1462",
+      "sha256": "23a91445d7a26a1657f23cc0cd0010b27088eb4665faec92fa043f71f0fe53ab",
       "input_root": "b66a5c434ad87de24ed678565ca4a89a52809946be40eb85382765aea9c6b33b",
-      "output_root": "181d0d4fd4a6f854385bc550664c5984d667dd97168bbba33f7df6cc544add11",
-      "output_sha256": "09cd2868cb050b90fdb40756518f4f8151bf6db9563857dd2c2d35d0317c0f0b",
+      "output_root": "ed3a82a7e55dab18eab39af396e3bae3f75c866a143ca3d6d45d106c8d37d2d2",
+      "output_sha256": "d498f2d2aa4259e2a800e65b50d086183f2d8df54ab541d5bd4f91cadb25c437",
       "verification": "EXECUTED"
     }
   ],
-  "final_root": "181d0d4fd4a6f854385bc550664c5984d667dd97168bbba33f7df6cc544add11",
-  "final_source_sha256": "09cd2868cb050b90fdb40756518f4f8151bf6db9563857dd2c2d35d0317c0f0b",
+  "final_root": "ed3a82a7e55dab18eab39af396e3bae3f75c866a143ca3d6d45d106c8d37d2d2",
+  "final_source_sha256": "d498f2d2aa4259e2a800e65b50d086183f2d8df54ab541d5bd4f91cadb25c437",
   "XAX_REQUIRE_NATIVE": "1"
 }

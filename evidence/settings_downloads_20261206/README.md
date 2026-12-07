@@ -84,3 +84,21 @@ its store; the rebuild reproduced its APK SHA-256 `4f461b0e…8586`. Both builds
 The first try of this build failed after the ranges were fetched, because `ExecutorService.shutdown` was called as a
 virtual method (`IncompatibleClassChangeError`). It was fixed before the runs above. The test files were deleted
 afterwards. No screenshots were kept.
+
+
+## Fifth development build: file names for other apps, 2026-12-07
+
+This build ([build record](build-5.json), store `d498f2d2…c437`, APK `dc8f20d7…a723`) adds the video title as
+`extra_filename` to **Download with another app**. Same phone, YouTube 21.47.483, 1DM and FDM 6.36.0.7132.
+
+| Check | Result |
+| --- | --- |
+| The stage applies and `xaxc verify` exits 0. Replay on the 1.4.3 store is byte-identical, and a stale replay is rejected (`WORKSPACE-EXPECTED-ROOT`). Before the edit, the generator reproduced the fourth build's batch and store byte for byte. | EXECUTED |
+| **FDM, fourth build.** 1DM was uninstalled, so FDM opened (after Android asked FDM or FDM Browser). A 1-hour video downloaded as `untitled.mp4`, 321,410,216 bytes, 3600.0 s, `avc1` 1920×1080 and `mp4a`. | EXECUTED |
+| **FDM file name.** Sent straight to `SendActivity` over adb: `android.intent.extra.TITLE`, `android.intent.extra.SUBJECT`, `title`, `filename` and a `#name` fragment are ignored (a direct file gets its name from the URL path). A title line before the link is "Invalid parameter". A real YouTube playlist link with the title as its last path segment still returns the playlist (HTTP 200), but FDM names it `untitled.mp4`. FDM gives senders no way to set a name for HLS. | EXECUTED |
+| **1DM extras.** Sent to `UrlHandlerDownloader` with a real playlist link: `extra_filename` and `com.android.extra.filename` set the name, and 1DM removes `:` and `/`; `extra_title` does not. | EXECUTED |
+| **1DM, this build.** "Me at the zoo" → Download → Download with another app: 1DM lists every quality as `Me at the zoo.mp4`, and the saved file is `Download/1DM/Videos/Me at the zoo.mp4` (444,915 bytes, 18.9 s, `avc1` 320×240 and `mp4a`). | EXECUTED |
+| ADM and the share-sheet path with this build | NOT RUN |
+
+The test downloads were left on the phone for the owner to delete. The playlist link was read with root from FDM's own log and is
+not kept. No screenshots were kept.

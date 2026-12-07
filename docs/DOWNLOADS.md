@@ -68,7 +68,10 @@ when External downloads is on and a watch page is showing; elsewhere it keeps th
   installed of 1DM+, 1DM, 1DM Lite, ADM Pro, ADM and FDM opens directly. Otherwise, or with **Always ask which app**
   on, the share sheet opens. A watch-page link fails in plain download managers ("The url returned a web page"),
   and YouTube no longer sends single-file streams with sound here, so a direct stream link would have no audio.
-  The playlist is tied to this phone's IP address and expires after about six hours.
+  The playlist is tied to this phone's IP address and expires after about six hours. The video title goes along
+  as `extra_filename`, so 1DM names the file after it (`Me at the zoo.mp4`). FDM reads no name from the share
+  intent, nor from the playlist link's path, and saves HLS downloads as `untitled.mp4`; use **Save to phone** for a
+  titled file there.
 
 The sheet sends no account tokens or cookies. Download with another app hands over only the HLS playlist from
 YouTube's own player response.

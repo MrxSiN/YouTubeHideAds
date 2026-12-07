@@ -1,0 +1,27 @@
+{
+  "status": "EXECUTED",
+  "kind": "development build (not a release)",
+  "version_name": "1.4.3",
+  "version_code": 168,
+  "package": "io.github.mrxsin.youtubehideads",
+  "source_sha256": "d498f2d2aa4259e2a800e65b50d086183f2d8df54ab541d5bd4f91cadb25c437",
+  "source_root": "ed3a82a7e55dab18eab39af396e3bae3f75c866a143ca3d6d45d106c8d37d2d2",
+  "transactions": [
+    "../../source/xax/transactions/settings-downloads-20261206/manifest.json"
+  ],
+  "toolchains": "../../toolchains.json",
+  "native_compiler_sha256": "9f04325a8162accc5070a0f61939e90ecaa1c73c5a2b5c28d0ce83524bb180d8",
+  "build_inputs": "The development signed-build script on this store, with the 1.4.3 branding archive and signing transport (declared digest, kept outside the repository); classes3.dex and classes4.dex match 1.4.3",
+  "apk": {
+    "sha256": "dc8f20d77117e8c783cccaa95a169f13971caa0e23bf2cf31fdecba03107a723",
+    "bytes": 4690415,
+    "signer_certificate_sha256": "1218cf622afdf8ecec0d46b7a13b6377013d865ec7dc86303098a27a065e4c0f",
+    "dex_sha256_prefix": {
+      "classes.dex": "53176c375707abdf",
+      "classes2.dex": "4ef953e61393961e",
+      "classes3.dex": "06774cc6c4cb31e8",
+      "classes4.dex": "6537bd6a18aea434"
+    }
+  },
+  "note": "Fifth development build: Download with another app also sends the video title as extra_filename. Earlier builds: build.json, build-2.json, build-3.json, build-4.json."
+}

@@ -15,7 +15,8 @@
   ranges on four parallel workers with notification progress, and muxes into `Download/YouTube` without
   re-encoding (1080p: 84 MB in 14.5–18 s on a Pixel 8 Pro, down from 22–23 s). **Download with another app** now sends YouTube's HLS playlist instead of the
   watch link, so 1DM and other download managers get the video with sound (1DM no longer fails with "The url
-  returned a web page") ([#22](https://github.com/MrxSiN/YouTubeHideAds/issues/22)).
+  returned a web page") ([#22](https://github.com/MrxSiN/YouTubeHideAds/issues/22)). 1DM names the file after
+  the video title. FDM still saves it as `untitled.mp4`, because it takes no file name from other apps.
 - **Fixed:** an empty translucent box at the bottom left in fullscreen after a shopping shelf was hidden
   ([#24](https://github.com/MrxSiN/YouTubeHideAds/issues/24)).
 - [Transaction](source/xax/transactions/settings-downloads-20261206/README.md) ·
