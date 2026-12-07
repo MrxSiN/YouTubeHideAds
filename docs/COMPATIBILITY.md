@@ -1,5 +1,11 @@
 # Tested compatibility
 
+Releases **1.4.2**, **1.4.3** and **1.4.4** target YouTube **21.47.483** and Music **9.47.52** on the
+Pixel 8 Pro, Android 17 and Vector. 1.4.4 passed YouTube and Music startup on that phone ([release record](../evidence/release_1_4_4_20261207/README.md)).
+It is also installed on a Pixel 11 Pro (Android 17, Vector), but startup there was not checked because the module
+was not yet enabled in Vector: **NOT RUN**. The 1.4.4 timely-shelf fix resolves the view by its resource name
+`player_timely_shelf_view` once per process; when the name is absent, nothing is hidden.
+
 YouTube **21.47.483** broke two roles in 1.4.1: the background-playback kids controller (new signature) and the
 downloads offline player-response anchor (string removed). The source after 1.4.1 adds a second fingerprint for each,
 tried only when the first is not unique. A development build of it passed startup, background playback

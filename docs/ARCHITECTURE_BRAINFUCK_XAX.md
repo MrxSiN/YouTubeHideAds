@@ -1,5 +1,12 @@
 # Architecture
 
+Release 1.4.4 adds native XAX for the settings hub and pages, local statistics, the download quality
+sheet and the timely-shelf fix, with five new static carrier fields. No BF policy changes: statistics read the
+existing removal counters, and the sheet's actions go through the existing download gates. Statistics flush on a
+one-minute single-thread timer and write nothing when no count changed. Save to phone fetches 10 MB ranges with
+four workers, joins them in order on the job thread and muxes without re-encoding. The shelf view is cached
+weakly, so a layout pass normally costs one reference check. [Transaction](../source/xax/transactions/settings-downloads-20261206/README.md).
+
 Development build 163 adds independent Music exclusive-audio and Audio/Video controls. Native XAX
 discovers unique host roles, limits the shared restriction override to the discovered caller,
 fetches public counterpart metadata off main and uses Music's native queue executor to advance.

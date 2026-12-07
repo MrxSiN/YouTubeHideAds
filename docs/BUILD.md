@@ -1,5 +1,10 @@
 # Build
 
+Release **1.4.4 (versionCode 169)** applies one [settings and downloads transaction](../source/xax/transactions/settings-downloads-20261206/README.md)
+and two [version transactions](../source/xax/transactions/release-1.4.4/README.md) to the 1.4.3 store. Its branding
+archive is rebuilt for versionName 1.4.4 with AAPT2 9.3.1-15703166, the android-37.0 `android.jar` and the notice in
+CRLF; the same commands reproduce the 1.4.3 archive.
+
 Release **1.4.1 (versionCode 166)** applies seven [version transactions](../source/xax/transactions/release-1.4.1/README.md)
 to the Music 9.47.52 source below, with the branding archive rebuilt for versionName 1.4.1.
 

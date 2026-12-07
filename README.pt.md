@@ -13,9 +13,7 @@
 [![Android](https://img.shields.io/badge/Android-9.0%2B-3DDC84?logo=android&logoColor=fff&style=for-the-badge)](README.md#install)
 [![Sponsor](https://img.shields.io/badge/Sponsor-%E2%9D%A4-EA4AAA?logo=githubsponsors&logoColor=fff&style=for-the-badge)](https://github.com/sponsors/MrxSiN)
 
-<img src="docs/images/settings-ads.png" width="240" alt="Ads and SponsorBlock settings">
-<img src="docs/images/settings-player.png" width="240" alt="Player settings">
-<img src="docs/images/settings-feed.png" width="240" alt="Feed and blacklist settings">
+<img src="docs/images/settings-pages.png" width="720" alt="Settings hub, Player page and Statistics dashboard">
 
 </div>
 
@@ -27,15 +25,19 @@
 - **Gestos:** deslize para o brilho à esquerda e para o volume à direita em tela cheia, nunca sobre o chat ao vivo, os painéis ou a folha Mais vídeos.
 - **Feed:** oculte prateleiras de Shorts, posts, prévias, Playables e canais de IA, lista negra de canais e palavras-chave, e miniaturas do DeArrow.
 - **Shorts:** oculte botões e painéis individuais e pule Shorts ao vivo.
-- **Uma única página de configurações** em **Você → Configurações → YouTube Hide Ads**, no idioma do YouTube (10 idiomas).
+- **Configurações no estilo do YouTube** em **Você → Configurações → YouTube Hide Ads**, no idioma do YouTube (10 idiomas): a mesma aparência das configurações do próprio YouTube, com uma página por seção.
+- **Estatísticas:** um painel local dos anúncios removidos (últimos 7 dias, por tipo) e do tempo economizado com o SponsorBlock. Sem conta, histórico, IDs de vídeo ou rede.
+- **Downloads:** escolha uma qualidade (até 4K) e salve direto em `Download/YouTube`, ou envie para um gerenciador de downloads como o 1DM, com som. Veja [downloads](docs/DOWNLOADS.md).
 
 Os novos extras vêm desativados por padrão. Todas as configurações e seus padrões estão na [documentação](docs/README.md#settings-and-defaults).
+
+**YouTube Music** (desde a 1.4.0), com sua própria página de configurações em **Conta → Configurações → YouTube Hide Ads**: ocultação de anúncios, promoções do Premium, [reprodução em segundo plano](docs/MUSIC_BACKGROUND_PLAYBACK.md) e [áudio exclusivo com um botão opcional Áudio/Vídeo](docs/MUSIC_AUDIO_PLAYBACK.md). Os dois apps também têm [downloads no app e externos, com exportação](docs/DOWNLOADS.md), desativados por padrão. O SponsorBlock é só para o YouTube.
 
 ## Instalação
 
 1. Baixe o APK em [Releases](https://github.com/MrxSiN/YouTubeHideAds/releases) ou em [modules.lsposed.org](https://modules.lsposed.org/module/io.github.mrxsin.youtubehideads).
-2. Ative-o no [Vector](https://github.com/JingMatrix/Vector) ou no LSPosed (API libxposed 102) com o YouTube no escopo.
-3. Force a parada do YouTube e abra-o de novo.
+2. Ative-o no [Vector](https://github.com/JingMatrix/Vector) ou no LSPosed (API libxposed 102) com o YouTube, e o YouTube Music se quiser, no escopo.
+3. Force a parada do app e abra-o de novo.
 
 Requer Android 9 ou mais recente em arm64, e root para o framework. O módulo em si não pede nenhuma permissão.
 
@@ -43,6 +45,11 @@ Requer Android 9 ou mais recente em arm64, e root para o framework. O módulo em
 
 | YouTube | Módulo | Status |
 |---|---|---|
+| 21.47.483, YouTube Music 9.47.52 | 1.4.4 (build 169) | ✅ Funcionando |
+| 21.47.483, YouTube Music 9.47.52 | 1.4.3 (build 168) | ✅ Funcionando |
+| 21.47.483, YouTube Music 9.47.52 | 1.4.2 (build 167) | ✅ Funcionando |
+| 21.45.88, YouTube Music 9.47.52 | 1.4.1 (build 166) | ✅ Funcionando (reinstale: nova chave de assinatura) |
+| 21.45.88, YouTube Music 9.46.51 | 1.4.0 (build 165) | ✅ Funcionando |
 | 21.45.88 | 1.3.0 (build 157) | ✅ Funcionando |
 | 21.43.523 | 1.2.0 | ✅ Funcionando |
 | 21.42.243 | 1.1.0 | ✅ Funcionando |
@@ -56,7 +63,8 @@ quando não consegue. Histórico: [registro de alterações](CHANGELOG.md) · de
 - Apps que filtram HTTPS, como o AdGuard, podem bloquear o SponsorBlock, a verificação de atualizações, a contagem de dislikes e o DeArrow; veja [abaixo](README.md#sponsorblock-or-update-check-never-connects).
 - O DeArrow substitui as miniaturas, não os títulos. O menu de velocidade do próprio YouTube continua mostrando 1x depois que uma velocidade padrão é aplicada.
 - A qualidade padrão em dados móveis, os Shorts ao vivo e o bloqueio de legendas automáticas não foram testados em um celular.
-- Verificado apenas no tema escuro e em um único celular. O texto novo da 1.3.0 está em inglês.
+- Verificado apenas no tema escuro e em um único celular. O texto adicionado desde a 1.3.0 está em inglês.
+- O Free Download Manager salva os arquivos de **Download with another app** como `untitled.mp4`; o 1DM e o **Save to phone** usam o título do vídeo.
 
 Tudo o que foi testado e o que não foi: [cobertura de recursos](docs/FEATURE_COVERAGE.md).
 

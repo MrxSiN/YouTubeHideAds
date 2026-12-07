@@ -68,7 +68,8 @@ when it can't. History: [changelog](CHANGELOG.md) · details: [compatibility](do
 - HTTPS-filtering apps such as AdGuard can block SponsorBlock, the update check, dislike counts and DeArrow; see [below](#sponsorblock-or-update-check-never-connects).
 - DeArrow replaces thumbnails, not titles. YouTube's own speed menu still shows 1x after a default speed is applied.
 - Default quality on mobile data, live Shorts and automatic-caption blocking have not been tested on a phone.
-- Checked in dark theme on one phone only. Text added in 1.3.0 and 1.4.0 is in English.
+- Checked in dark theme on one phone only. Text added since 1.3.0 is in English.
+- Free Download Manager saves files from **Download with another app** as `untitled.mp4`; 1DM and **Save to phone** use the video title.
 
 Everything tested and untested: [feature coverage](docs/FEATURE_COVERAGE.md).
 

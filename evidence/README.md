@@ -1,7 +1,7 @@
 # Evidence index
 
-The canonical source is release **1.4.4, versionCode 169**. The latest published release is **1.4.0, versionCode 165**
-(`io.github.mrxsin.youtubehideads`). Dated
+The canonical source is release **1.4.4, versionCode 169**, which is also the latest published release
+(`io.github.mrxsin.youtubehideads`, tag `v1.4.4`). Dated
 directories are immutable measurements of their named builds; their prose may say canonical/installed
 relative to that session. Those statements do not identify today's source store or APK. Preserve
 original hashes, screenshots, logs and measurements when documentation changes.

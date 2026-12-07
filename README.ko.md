@@ -13,9 +13,7 @@
 [![Android](https://img.shields.io/badge/Android-9.0%2B-3DDC84?logo=android&logoColor=fff&style=for-the-badge)](README.md#install)
 [![Sponsor](https://img.shields.io/badge/Sponsor-%E2%9D%A4-EA4AAA?logo=githubsponsors&logoColor=fff&style=for-the-badge)](https://github.com/sponsors/MrxSiN)
 
-<img src="docs/images/settings-ads.png" width="240" alt="Ads and SponsorBlock settings">
-<img src="docs/images/settings-player.png" width="240" alt="Player settings">
-<img src="docs/images/settings-feed.png" width="240" alt="Feed and blacklist settings">
+<img src="docs/images/settings-pages.png" width="720" alt="Settings hub, Player page and Statistics dashboard">
 
 </div>
 
@@ -27,15 +25,19 @@
 - **제스처:** 전체 화면에서 왼쪽은 밝기, 오른쪽은 볼륨을 스와이프로 조절합니다. 라이브 채팅, 패널, 더 많은 동영상 시트 위에서는 동작하지 않습니다.
 - **피드:** Shorts 선반, 게시물, 미리보기, Playables, AI 채널 숨기기, 채널 및 키워드 블랙리스트, DeArrow 썸네일.
 - **Shorts:** 개별 버튼과 패널을 숨기고, 라이브 Shorts를 건너뜁니다.
-- **하나의 설정 페이지**가 **나 → 설정 → YouTube Hide Ads**에 있으며, YouTube 언어로 표시됩니다(10개 언어).
+- **YouTube 스타일의 설정**이 **나 → 설정 → YouTube Hide Ads**에 있으며, YouTube 언어로 표시됩니다(10개 언어). YouTube 자체 설정과 같은 모양이고, 섹션마다 페이지가 있습니다.
+- **통계:** 제거된 광고(최근 7일, 유형별)와 SponsorBlock으로 절약한 시간을 보여 주는 로컬 대시보드입니다. 계정, 기록, 동영상 ID, 네트워크를 쓰지 않습니다.
+- **다운로드:** 화질(최대 4K)을 골라 `Download/YouTube`에 바로 저장하거나, 1DM 같은 다운로드 관리자에 소리와 함께 넘깁니다. [다운로드](docs/DOWNLOADS.md)를 참고하세요.
 
 새 부가 기능은 기본적으로 꺼져 있습니다. 모든 설정과 기본값은 [문서](docs/README.md#settings-and-defaults)에 나와 있습니다.
+
+**YouTube Music**(1.4.0부터)은 **계정 → 설정 → YouTube Hide Ads**에 자체 설정 페이지가 있습니다. 광고 숨기기, Premium 프로모션, [백그라운드 재생](docs/MUSIC_BACKGROUND_PLAYBACK.md), [전용 오디오와 선택형 오디오/동영상 전환](docs/MUSIC_AUDIO_PLAYBACK.md)을 지원합니다. 두 앱 모두 기본적으로 꺼져 있는 [앱 내·외부 다운로드와 내보내기](docs/DOWNLOADS.md)도 있습니다. SponsorBlock은 YouTube 전용입니다.
 
 ## 설치
 
 1. [Releases](https://github.com/MrxSiN/YouTubeHideAds/releases) 또는 [modules.lsposed.org](https://modules.lsposed.org/module/io.github.mrxsin.youtubehideads)에서 APK를 받습니다.
-2. [Vector](https://github.com/JingMatrix/Vector) 또는 LSPosed(libxposed API 102)에서 모듈을 켜고, 범위에 YouTube를 포함합니다.
-3. YouTube를 강제 종료한 뒤 다시 엽니다.
+2. [Vector](https://github.com/JingMatrix/Vector) 또는 LSPosed(libxposed API 102)에서 모듈을 켜고, 범위에 YouTube와 원하면 YouTube Music을 포함합니다.
+3. 앱을 강제 종료한 뒤 다시 엽니다.
 
 arm64 기기의 Android 9 이상과 프레임워크용 root가 필요합니다. 모듈 자체는 어떤 권한도 요청하지 않습니다.
 
@@ -43,6 +45,11 @@ arm64 기기의 Android 9 이상과 프레임워크용 root가 필요합니다. 
 
 | YouTube | 모듈 | 상태 |
 |---|---|---|
+| 21.47.483, YouTube Music 9.47.52 | 1.4.4 (build 169) | ✅ 작동 |
+| 21.47.483, YouTube Music 9.47.52 | 1.4.3 (build 168) | ✅ 작동 |
+| 21.47.483, YouTube Music 9.47.52 | 1.4.2 (build 167) | ✅ 작동 |
+| 21.45.88, YouTube Music 9.47.52 | 1.4.1 (build 166) | ✅ 작동 (재설치 필요: 새 서명 키) |
+| 21.45.88, YouTube Music 9.46.51 | 1.4.0 (build 165) | ✅ 작동 |
 | 21.45.88 | 1.3.0 (build 157) | ✅ 작동 |
 | 21.43.523 | 1.2.0 | ✅ 작동 |
 | 21.42.243 | 1.1.0 | ✅ 작동 |
@@ -56,7 +63,8 @@ Android 17과 Vector 2.2가 있는 Pixel 8 Pro에서 테스트했습니다. YouT
 - AdGuard 같은 HTTPS 필터링 앱은 SponsorBlock, 업데이트 확인, 싫어요 수, DeArrow를 막을 수 있습니다. [아래](README.md#sponsorblock-or-update-check-never-connects)를 참고하세요.
 - DeArrow는 썸네일만 바꾸고 제목은 바꾸지 않습니다. 기본 속도를 적용해도 YouTube 자체 속도 메뉴에는 계속 1x로 표시됩니다.
 - 모바일 데이터에서의 기본 화질, 라이브 Shorts, 자동 자막 차단은 휴대폰에서 테스트하지 않았습니다.
-- 휴대폰 한 대에서 다크 테마만 확인했습니다. 1.3.0의 새 문구는 영어입니다.
+- 휴대폰 한 대에서 다크 테마만 확인했습니다. 1.3.0부터 추가된 문구는 영어입니다.
+- Free Download Manager는 **Download with another app**의 파일을 `untitled.mp4`로 저장합니다. 1DM과 **Save to phone**은 동영상 제목을 씁니다.
 
 테스트한 것과 하지 않은 것 전체: [기능 검증 범위](docs/FEATURE_COVERAGE.md).
 

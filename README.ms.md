@@ -13,9 +13,7 @@
 [![Android](https://img.shields.io/badge/Android-9.0%2B-3DDC84?logo=android&logoColor=fff&style=for-the-badge)](README.md#install)
 [![Sponsor](https://img.shields.io/badge/Sponsor-%E2%9D%A4-EA4AAA?logo=githubsponsors&logoColor=fff&style=for-the-badge)](https://github.com/sponsors/MrxSiN)
 
-<img src="docs/images/settings-ads.png" width="240" alt="Ads and SponsorBlock settings">
-<img src="docs/images/settings-player.png" width="240" alt="Player settings">
-<img src="docs/images/settings-feed.png" width="240" alt="Feed and blacklist settings">
+<img src="docs/images/settings-pages.png" width="720" alt="Settings hub, Player page and Statistics dashboard">
 
 </div>
 
@@ -27,15 +25,19 @@
 - **Gerak isyarat:** leret untuk kecerahan di kiri dan kelantangan di kanan dalam skrin penuh, tidak pernah di atas sembang langsung, panel atau helaian Video lagi.
 - **Suapan:** sembunyikan rak Shorts, siaran, pratonton, Playables dan saluran AI, senarai hitam saluran dan kata kunci, serta imej kecil DeArrow.
 - **Shorts:** sembunyikan butang dan panel tertentu, dan langkau Shorts siaran langsung.
-- **Satu halaman tetapan** di bawah **Anda → Tetapan → YouTube Hide Ads**, dalam bahasa YouTube (10 bahasa).
+- **Tetapan gaya YouTube** di bawah **Anda → Tetapan → YouTube Hide Ads**, dalam bahasa YouTube (10 bahasa): rupanya sama seperti Tetapan YouTube sendiri, dengan satu halaman bagi setiap bahagian.
+- **Statistik:** papan pemuka setempat bagi iklan yang dibuang (7 hari terakhir, mengikut jenis) dan masa yang dijimatkan oleh SponsorBlock. Tiada akaun, sejarah, ID video atau rangkaian.
+- **Muat turun:** pilih kualiti (sehingga 4K) dan simpan terus ke `Download/YouTube`, atau serahkan kepada pengurus muat turun seperti 1DM bersama bunyi. Lihat [muat turun](docs/DOWNLOADS.md).
 
 Tambahan baharu dimatikan secara lalai. Semua tetapan dan nilai lalainya disenaraikan dalam [dokumentasi](docs/README.md#settings-and-defaults).
+
+**YouTube Music** (sejak 1.4.0), dengan halaman tetapannya sendiri di bawah **Akaun → Tetapan → YouTube Hide Ads**: menyembunyikan iklan, promosi Premium, [main balik latar belakang](docs/MUSIC_BACKGROUND_PLAYBACK.md), serta [audio eksklusif dan suis Audio/Video pilihan](docs/MUSIC_AUDIO_PLAYBACK.md). Kedua-dua apl juga ada [muat turun dalam apl dan luaran, dengan eksport](docs/DOWNLOADS.md) pilihan, dimatikan secara lalai. SponsorBlock untuk YouTube sahaja.
 
 ## Pemasangan
 
 1. Dapatkan APK daripada [Releases](https://github.com/MrxSiN/YouTubeHideAds/releases) atau [modules.lsposed.org](https://modules.lsposed.org/module/io.github.mrxsin.youtubehideads).
-2. Dayakan dalam [Vector](https://github.com/JingMatrix/Vector) atau LSPosed (libxposed API 102) dengan YouTube dalam skop.
-3. Paksa henti YouTube dan buka semula.
+2. Dayakan dalam [Vector](https://github.com/JingMatrix/Vector) atau LSPosed (libxposed API 102) dengan YouTube, dan YouTube Music jika mahu, dalam skop.
+3. Paksa henti apl itu dan buka semula.
 
 Memerlukan Android 9 atau lebih baharu pada arm64, dan root untuk rangka kerja. Modul itu sendiri tidak meminta sebarang kebenaran.
 
@@ -43,6 +45,11 @@ Memerlukan Android 9 atau lebih baharu pada arm64, dan root untuk rangka kerja. 
 
 | YouTube | Modul | Status |
 |---|---|---|
+| 21.47.483, YouTube Music 9.47.52 | 1.4.4 (build 169) | ✅ Berfungsi |
+| 21.47.483, YouTube Music 9.47.52 | 1.4.3 (build 168) | ✅ Berfungsi |
+| 21.47.483, YouTube Music 9.47.52 | 1.4.2 (build 167) | ✅ Berfungsi |
+| 21.45.88, YouTube Music 9.47.52 | 1.4.1 (build 166) | ✅ Berfungsi (pasang semula: kunci tandatangan baharu) |
+| 21.45.88, YouTube Music 9.46.51 | 1.4.0 (build 165) | ✅ Berfungsi |
 | 21.45.88 | 1.3.0 (build 157) | ✅ Berfungsi |
 | 21.43.523 | 1.2.0 | ✅ Berfungsi |
 | 21.42.243 | 1.1.0 | ✅ Berfungsi |
@@ -56,7 +63,8 @@ apabila tidak dapat. Sejarah: [log perubahan](CHANGELOG.md) · butiran: [keseras
 - Aplikasi penapis HTTPS seperti AdGuard boleh menyekat SponsorBlock, semakan kemas kini, kiraan dislike dan DeArrow; lihat [di bawah](README.md#sponsorblock-or-update-check-never-connects).
 - DeArrow menggantikan imej kecil, bukan tajuk. Menu kelajuan YouTube sendiri masih menunjukkan 1x selepas kelajuan lalai dikenakan.
 - Kualiti lalai pada data mudah alih, Shorts siaran langsung dan sekatan sari kata automatik belum diuji pada telefon.
-- Disemak dalam tema gelap pada satu telefon sahaja. Teks baharu 1.3.0 dalam bahasa Inggeris.
+- Disemak dalam tema gelap pada satu telefon sahaja. Teks yang ditambah sejak 1.3.0 dalam bahasa Inggeris.
+- Free Download Manager menyimpan fail daripada **Download with another app** sebagai `untitled.mp4`; 1DM dan **Save to phone** menggunakan tajuk video.
 
 Semua yang diuji dan belum diuji: [liputan ciri](docs/FEATURE_COVERAGE.md).
 

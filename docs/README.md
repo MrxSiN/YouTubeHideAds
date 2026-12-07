@@ -1,8 +1,9 @@
 # Documentation
 
-Current release: **YouTube Hide Ads 1.3.0, versionCode 157** (tag `v1.3.0`).
-[Build identity](../evidence/release_1_3_0_20261114/build.json) owns artifact digests and counts;
-[phone evidence](../evidence/release_1_3_0_20261114/README.md) owns its scoped validation claims.
+Current release: **YouTube Hide Ads 1.4.4, versionCode 169** (tag `v1.4.4`).
+[Build identity](../evidence/release_1_4_4_20261207/build.json) owns artifact digests and counts;
+[phone evidence](../evidence/release_1_4_4_20261207/README.md) owns its scoped validation claims.
+Release history: [changelog](../CHANGELOG.md) · [release notes](../RELEASE_NOTES.md).
 Development builds 111 to 152 between 1.0.0 and 1.1.0, and 154 before 1.2.0, are named by build number.
 Dated evidence describes its named build, not the current checkout.
 
@@ -71,7 +72,15 @@ Dated evidence describes its named build, not the current checkout.
 | Feed | DeArrow thumbnails (`dearrow_thumbs`, int 0 Off, 1 DeArrow, 2 Still frame) | 0 (Off) | No |
 | Shorts | Hide like, comments, share, remix, save, sound, subscribe, title, suggestions/info panels, paused-overlay buttons (ten switches) | Off | No |
 | Shorts | Skip live Shorts | Off | No |
-| About | Check for updates | On | No |
+| About | Check for updates (`update_check`) | On | No |
+| Statistics | Local counters: totals per type (`stats_t…`), seven day buckets (`stats_k0`–`stats_k6` day, `stats_d0`–`stats_d6` count) and `stats_since`. **Reset** clears only these keys | Empty until the first removal | No |
+
+YouTube's settings page (since 1.4.4) is a hub laid out like YouTube's own Settings. Its *Protection*, *Watching*
+and *More* groups open one page each: Ads & promotions, SponsorBlock, Feed, Shorts, Player, Gestures, Downloads,
+Statistics and About. The switches and keys above are unchanged; only where they appear moved. Statistics writes
+at most once a minute and only when a count changed. It stores no video IDs, history or account data and makes no
+network calls. The Downloads page and the player Download button open the [quality sheet](DOWNLOADS.md#quality-picker-and-save-to-phone-youtube)
+(**Save to phone**, **Download in YouTube**, **Download with another app**).
 
 Settings and pages follow YouTube's language: English, 简体中文, 繁體中文, Español, Português, Русский, 日本語, 한국어, Bahasa Indonesia and Bahasa Melayu. The diagnostics page is under About → Compatibility & diagnostics; its **Report a problem** row opens a prefilled GitHub issue. The update check and its strings are English only for now.
 

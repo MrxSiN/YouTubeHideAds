@@ -13,9 +13,7 @@
 [![Android](https://img.shields.io/badge/Android-9.0%2B-3DDC84?logo=android&logoColor=fff&style=for-the-badge)](README.md#install)
 [![Sponsor](https://img.shields.io/badge/Sponsor-%E2%9D%A4-EA4AAA?logo=githubsponsors&logoColor=fff&style=for-the-badge)](https://github.com/sponsors/MrxSiN)
 
-<img src="docs/images/settings-ads.png" width="240" alt="Ads and SponsorBlock settings">
-<img src="docs/images/settings-player.png" width="240" alt="Player settings">
-<img src="docs/images/settings-feed.png" width="240" alt="Feed and blacklist settings">
+<img src="docs/images/settings-pages.png" width="720" alt="Settings hub, Player page and Statistics dashboard">
 
 </div>
 
@@ -27,15 +25,19 @@
 - **Жесты:** в полноэкранном режиме свайп слева меняет яркость, справа громкость; не срабатывает над чатом трансляции, панелями и списком «Другие видео».
 - **Лента:** скрытие полок Shorts, постов, превью, Playables и ИИ-каналов, чёрный список каналов и ключевых слов, миниатюры DeArrow.
 - **Shorts:** скрытие отдельных кнопок и панелей, пропуск прямых трансляций в Shorts.
-- **Одна страница настроек** в **Вы → Настройки → YouTube Hide Ads**, на языке YouTube (10 языков).
+- **Настройки в стиле YouTube** в **Вы → Настройки → YouTube Hide Ads**, на языке YouTube (10 языков): выглядят как собственные настройки YouTube, по странице на раздел.
+- **Статистика:** локальная сводка удалённой рекламы (за 7 дней, по типам) и времени, сэкономленного SponsorBlock. Без аккаунта, истории, ID видео и сети.
+- **Загрузки:** выберите качество (до 4K) и сохраните прямо в `Download/YouTube` или передайте менеджеру загрузок, например 1DM, со звуком. См. [загрузки](docs/DOWNLOADS.md).
 
 Новые дополнения по умолчанию выключены. Все настройки и их значения по умолчанию перечислены в [документации](docs/README.md#settings-and-defaults).
+
+**YouTube Music** (с 1.4.0), со своей страницей настроек в **Аккаунт → Настройки → YouTube Hide Ads**: скрытие рекламы, промо Premium, [фоновое воспроизведение](docs/MUSIC_BACKGROUND_PLAYBACK.md), [эксклюзивное аудио и необязательный переключатель Аудио/Видео](docs/MUSIC_AUDIO_PLAYBACK.md). В обоих приложениях также есть необязательные [загрузки в приложении и внешние, с экспортом](docs/DOWNLOADS.md), по умолчанию выключенные. SponsorBlock только для YouTube.
 
 ## Установка
 
 1. Скачайте APK из [Releases](https://github.com/MrxSiN/YouTubeHideAds/releases) или с [modules.lsposed.org](https://modules.lsposed.org/module/io.github.mrxsin.youtubehideads).
-2. Включите его в [Vector](https://github.com/JingMatrix/Vector) или LSPosed (libxposed API 102), указав YouTube в области действия.
-3. Принудительно остановите YouTube и откройте его снова.
+2. Включите его в [Vector](https://github.com/JingMatrix/Vector) или LSPosed (libxposed API 102), указав в области действия YouTube и, если нужно, YouTube Music.
+3. Принудительно остановите приложение и откройте его снова.
 
 Нужен Android 9 или новее на arm64 и root для фреймворка. Сам модуль не запрашивает никаких разрешений.
 
@@ -43,6 +45,11 @@
 
 | YouTube | Модуль | Статус |
 |---|---|---|
+| 21.47.483, YouTube Music 9.47.52 | 1.4.4 (build 169) | ✅ Работает |
+| 21.47.483, YouTube Music 9.47.52 | 1.4.3 (build 168) | ✅ Работает |
+| 21.47.483, YouTube Music 9.47.52 | 1.4.2 (build 167) | ✅ Работает |
+| 21.45.88, YouTube Music 9.47.52 | 1.4.1 (build 166) | ✅ Работает (переустановка: новый ключ подписи) |
+| 21.45.88, YouTube Music 9.46.51 | 1.4.0 (build 165) | ✅ Работает |
 | 21.45.88 | 1.3.0 (build 157) | ✅ Работает |
 | 21.43.523 | 1.2.0 | ✅ Работает |
 | 21.42.243 | 1.1.0 | ✅ Работает |
@@ -56,7 +63,8 @@
 - Приложения с фильтрацией HTTPS, например AdGuard, могут блокировать SponsorBlock, проверку обновлений, счётчик дизлайков и DeArrow; см. [ниже](README.md#sponsorblock-or-update-check-never-connects).
 - DeArrow заменяет миниатюры, но не заголовки. Собственное меню скорости YouTube по-прежнему показывает 1x после применения скорости по умолчанию.
 - Качество по умолчанию при мобильном интернете, прямые трансляции в Shorts и блокировка автоматических субтитров не проверялись на телефоне.
-- Проверено только в тёмной теме и только на одном телефоне. Новые тексты 1.3.0 на английском.
+- Проверено только в тёмной теме и только на одном телефоне. Тексты, добавленные начиная с 1.3.0, на английском.
+- Free Download Manager сохраняет файлы из **Download with another app** как `untitled.mp4`; 1DM и **Save to phone** используют название видео.
 
 Всё проверенное и непроверенное: [покрытие функций](docs/FEATURE_COVERAGE.md).
 
