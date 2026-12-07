@@ -1,5 +1,28 @@
 # Changelog
 
+## 1.4.4 — 2026-12-07 (versionCode 169)
+
+- **Settings:** the YouTube settings page now looks like YouTube's own Settings: white outline icons, bold group
+  headers and dividers. Each section opens its own page in YouTube's native rows: Ads & promotions, SponsorBlock,
+  Feed, Shorts, Player, Gestures, Downloads, Statistics and About.
+- **Statistics:** a local dashboard laid out like YouTube's Time management, with the total removed, the last 7 days, removals by type and SponsorBlock time
+  saved. Counters are aggregated in memory, a repeated component counts once per one-minute window, and totals are
+  written at most once a minute, only when something changed. Counting and saving start with the first watch-page
+  layout, so totals persist even if the settings are never opened. It keeps no account data, watch history or video IDs, and makes no network calls. Reset is
+  on the page.
+- **Downloads:** the player Download button, and YouTube's own Download button in external mode, open a quality
+  sheet styled like YouTube's own menus: 4K/1440p WebM, 1080p and below MP4, or Audio only, each with its size. **Save to phone** downloads 10 MB
+  ranges on four parallel workers with notification progress, and muxes into `Download/YouTube` without
+  re-encoding (1080p: 84 MB in 14.5–18 s on a Pixel 8 Pro, down from 22–23 s). **Download with another app** now sends YouTube's HLS playlist instead of the
+  watch link, so 1DM and other download managers get the video with sound (1DM no longer fails with "The url
+  returned a web page") ([#22](https://github.com/MrxSiN/YouTubeHideAds/issues/22)). 1DM names the file after
+  the video title. FDM still saves it as `untitled.mp4`, because it takes no file name from other apps.
+- **Fixed:** an empty translucent box at the bottom left in fullscreen after a shopping shelf was hidden
+  ([#24](https://github.com/MrxSiN/YouTubeHideAds/issues/24)).
+- [Transaction](source/xax/transactions/settings-downloads-20261206/README.md) ·
+  [version transactions](source/xax/transactions/release-1.4.4/README.md) ·
+  [evidence](evidence/settings_downloads_20261206/README.md) · [release checks](evidence/release_1_4_4_20261207/README.md).
+
 ## 1.4.3 — 2026-12-03 (versionCode 168)
 
 - Downloads no longer stop at startup on LSPosed when a hooked method's caller is abstract

@@ -1,0 +1,30 @@
+{
+  "status": "EXECUTED",
+  "kind": "development build (not a release)",
+  "version_name": "1.4.3",
+  "version_code": 168,
+  "package": "io.github.mrxsin.youtubehideads",
+  "source_sha256": "35f77347270840dd9a3e8d1931d265781485fdc8d222cedb050f366a75923bd7",
+  "source_root": "2b33de7861a62c2732cd4adac3a5405ef32ed2bd3debb92eafcd4db4e6dc0a76",
+  "transactions": [
+    "../../source/xax/transactions/settings-downloads-20261206/manifest.json"
+  ],
+  "toolchains": "../../toolchains.json",
+  "native_compiler_sha256": "9f04325a8162accc5070a0f61939e90ecaa1c73c5a2b5c28d0ce83524bb180d8",
+  "build_inputs": "The development signed-build script on this store, with the 1.4.3 branding archive and signing transport (declared digest, kept outside the repository); classes3.dex and classes4.dex match 1.4.3",
+  "apk": {
+    "sha256": "4f461b0e95c02f7d069d4fdbec7662f8398209b59beb12e6aeee0005c6198586",
+    "bytes": 4690415,
+    "signer_certificate_sha256": "1218cf622afdf8ecec0d46b7a13b6377013d865ec7dc86303098a27a065e4c0f",
+    "dex_sha256_prefix": {
+      "classes.dex": "91fdd292f8830de4",
+      "classes2.dex": "84647bbe4974bf30",
+      "classes3.dex": "06774cc6c4cb31e8",
+      "classes4.dex": "6537bd6a18aea434"
+    },
+    "application_dex_bytes": {
+      "this build": 712832
+    }
+  },
+  "note": "Third development build: download sheet and HLS handoff. Earlier builds: build.json, build-2.json."
+}

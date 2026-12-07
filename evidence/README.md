@@ -1,6 +1,6 @@
 # Evidence index
 
-The canonical source is release **1.4.3, versionCode 168**. The latest published release is **1.4.0, versionCode 165**
+The canonical source is release **1.4.4, versionCode 169**. The latest published release is **1.4.0, versionCode 165**
 (`io.github.mrxsin.youtubehideads`). Dated
 directories are immutable measurements of their named builds; their prose may say canonical/installed
 relative to that session. Those statements do not identify today's source store or APK. Preserve
@@ -8,6 +8,8 @@ original hashes, screenshots, logs and measurements when documentation changes.
 
 | Session | Builds and scope |
 | --- | --- |
+| [Release 1.4.4](release_1_4_4_20261207/README.md) | 169. Version transactions, signed APK, installed as an update, YouTube 21.47.483 and Music startup checks |
+| [Settings, statistics, downloads picker, issue #24](settings_downloads_20261206/README.md) | Development build on 1.4.3 (168): settings hub and pages, local statistics, quality picker with chunked download and mux, timely-shelf fix; YouTube and Music startup, 720p/1080p/2160p saves, issue #24 before and after |
 | [Downloads 1DM and abstract callers](downloads_1dm_20261202/README.md) | Development build on 1.4.2 (167): caller-deoptimization fix, 1DM and share-sheet external downloads, Always ask switch, in-app downloads above 1080p; YouTube and Music startup, share sheet, 1DM and Free Download Manager, a 2160p60 HDR download |
 | [Release 1.4.3](release_1_4_3_20261203/README.md) | 168. Version transactions, signed APK, installed as an update, YouTube 21.47.483 and Music startup checks |
 | [Release 1.4.2](release_1_4_2_20261202/README.md) | 167. Version transactions, signed APK, installed as an update, YouTube 21.47.483 and Music startup checks |

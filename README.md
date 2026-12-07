@@ -13,9 +13,7 @@
 [![Android](https://img.shields.io/badge/Android-9.0%2B-3DDC84?logo=android&logoColor=fff&style=for-the-badge)](#install)
 [![Sponsor](https://img.shields.io/badge/Sponsor-%E2%9D%A4-EA4AAA?logo=githubsponsors&logoColor=fff&style=for-the-badge)](https://github.com/sponsors/MrxSiN)
 
-<img src="docs/images/settings-ads.png" width="240" alt="Ads and SponsorBlock settings">
-<img src="docs/images/settings-player.png" width="240" alt="Player settings">
-<img src="docs/images/settings-feed.png" width="240" alt="Feed and blacklist settings">
+<img src="docs/images/settings-pages.png" width="720" alt="Settings hub, Player page and Statistics dashboard">
 
 </div>
 
@@ -27,7 +25,9 @@
 - **Gestures:** swipe brightness on the left and volume on the right in fullscreen, never over live chat, panels or the More videos sheet.
 - **Feed:** hide Shorts shelves, posts, previews, Playables and AI channels, a channel and keyword blacklist, and DeArrow thumbnails.
 - **Shorts:** hide individual buttons and panels, and skip live Shorts.
-- **One settings page** under **You → Settings → YouTube Hide Ads**, in YouTube's language (10 languages).
+- **Settings in YouTube's style** under **You → Settings → YouTube Hide Ads**, in YouTube's language (10 languages): the same look as YouTube's own Settings, with a page per section.
+- **Statistics:** a local dashboard of ads removed (last 7 days, by type) and SponsorBlock time saved. No account, history, video IDs or network.
+- **Downloads:** pick a quality (up to 4K) and save straight to `Download/YouTube`, or hand it to a download manager such as 1DM with sound. See [downloads](docs/DOWNLOADS.md).
 
 The new extras are off by default. Every setting and its default is listed in [docs](docs/README.md#settings-and-defaults).
 
@@ -50,6 +50,7 @@ Needs Android 9 or newer on arm64, and root for the framework. The module itself
 
 | YouTube | Module | Status |
 |---|---|---|
+| 21.47.483, YouTube Music 9.47.52 | 1.4.4 (build 169) | ✅ Working |
 | 21.47.483, YouTube Music 9.47.52 | 1.4.3 (build 168) | ✅ Working |
 | 21.47.483, YouTube Music 9.47.52 | 1.4.2 (build 167) | ✅ Working |
 | 21.45.88, YouTube Music 9.47.52 | 1.4.1 (build 166) | ✅ Working (reinstall: new signing key) |
