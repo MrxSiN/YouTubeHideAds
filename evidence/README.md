@@ -1,13 +1,14 @@
 # Evidence index
 
-The canonical source is release **1.4.4, versionCode 169**, which is also the latest published release
-(`io.github.mrxsin.youtubehideads`, tag `v1.4.4`). Dated
+The latest published release is **1.4.4, versionCode 169**
+(`io.github.mrxsin.youtubehideads`, tag `v1.4.4`). The canonical source includes the landscape shopping shelf fix. Dated
 directories are immutable measurements of their named builds; their prose may say canonical/installed
 relative to that session. Those statements do not identify today's source store or APK. Preserve
 original hashes, screenshots, logs and measurements when documentation changes.
 
 | Session | Builds and scope |
 | --- | --- |
+| [Landscape shopping shelf](../source/xax/transactions/landscape-commission-20261207/README.md) | Development build on 1.4.4 (169). Before and after on a Pixel 11 Pro using the same commission-tagged video |
 | [Release 1.4.4](release_1_4_4_20261207/README.md) | 169. Version transactions, signed APK, installed as an update, YouTube 21.47.483 and Music startup checks |
 | [Settings, statistics, downloads picker, issue #24](settings_downloads_20261206/README.md) | Development build on 1.4.3 (168): settings hub and pages, local statistics, quality picker with chunked download and mux, timely-shelf fix; YouTube and Music startup, 720p/1080p/2160p saves, issue #24 before and after |
 | [Downloads 1DM and abstract callers](downloads_1dm_20261202/README.md) | Development build on 1.4.2 (167): caller-deoptimization fix, 1DM and share-sheet external downloads, Always ask switch, in-app downloads above 1080p; YouTube and Music startup, share sheet, 1DM and Free Download Manager, a 2160p60 HDR download |
