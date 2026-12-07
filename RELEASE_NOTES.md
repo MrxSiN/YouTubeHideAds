@@ -1,3 +1,57 @@
+# YouTube Hide Ads v1.4.4
+
+## What's new since 1.4.3
+
+- **New settings.** The YouTube settings page now looks like YouTube's own Settings: outline icons, bold group headers
+  and dividers. Each section opens its own page: Ads & promotions, SponsorBlock, Feed, Shorts, Player, Gestures,
+  Downloads, Statistics and About.
+- **Statistics.** A local page with the total removed, the last 7 days, removals by type and SponsorBlock time saved.
+  It stays on the phone: no account data, watch history, video IDs or network calls. Reset is on the page.
+- **Download quality sheet.** The player Download button, and YouTube's own Download button in external mode, open a
+  sheet with 4K/1440p WebM, 1080p and below MP4, or Audio only, each with its size.
+  - **Save to phone** downloads with notification progress and saves `Download/YouTube/<title>.mp4` without
+    re-encoding (1080p, 84 MB: 14.5–18 s on a Pixel 8 Pro).
+  - **Download with another app** sends YouTube's HLS playlist instead of the watch link, so 1DM and other download
+    managers get the video with sound ([#22](https://github.com/MrxSiN/YouTubeHideAds/issues/22)). 1DM names the
+    file after the video title.
+- **Fixed:** an empty translucent box at the bottom left in fullscreen after a shopping shelf was hidden
+  ([#24](https://github.com/MrxSiN/YouTubeHideAds/issues/24)).
+
+### Known issues
+
+- SponsorBlock, Return YouTube Dislike and DeArrow are YouTube only.
+- Free Download Manager saves downloads from **Download with another app** as `untitled.mp4`: it takes no file name
+  from other apps. Use **Save to phone** or 1DM for a titled file.
+- Some videos uploaded in the last few days list no qualities in the sheet; Download with another app still works.
+- Downloads: private, paid, DRM or restricted videos are not supported; an export stops if the app is closed.
+- AdGuard and similar apps with a system HTTPS certificate stop SponsorBlock, dislikes, Audio/Video search and the
+  update check from connecting. [Details](README.md#sponsorblock-or-update-check-never-connects).
+- New strings are English only.
+
+### Verified
+
+Pixel 8 Pro, Android 17, Vector, YouTube 21.47.483 and YouTube Music 9.47.52, on development builds of the same code:
+the settings pages and statistics, 720p, 1080p, 2160p and audio-only saves, 1DM (named after the title) and FDM
+hand-offs, and the fullscreen box fix. This APK then installed as an update and passed YouTube and Music startup checks.
+[Release checks](evidence/release_1_4_4_20261207/README.md) · [feature checks](evidence/settings_downloads_20261206/README.md).
+
+Other app versions, devices and 32-bit/x86 ABIs are not certified. The APK is arm64-v8a only.
+
+### Version metadata
+
+- Version name: `1.4.4`
+- Android version code: `169`
+- Package: `io.github.mrxsin.youtubehideads`
+- Git tag: `v1.4.4`
+- APK filename: `YouTubeHideAds-v1.4.4.apk`
+- APK SHA-256: `de1f60c9e78f53b358fb04df2e695a2190879a8afabe0c8e4b08d9720326314b`
+- Signing certificate SHA-256: `1218cf622afdf8ecec0d46b7a13b6377013d865ec7dc86303098a27a065e4c0f`
+
+### Installing
+
+Install the APK over 1.4.1, 1.4.2 or 1.4.3; settings are kept in each app's data. Coming from 1.4.0 or older, uninstall
+first (the signing key changed in 1.4.1), install, then enable the module again for YouTube and YouTube Music.
+
 # YouTube Hide Ads v1.4.3
 
 ## What's new since 1.4.2

@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## 1.4.4 — 2026-12-07 (versionCode 169)
 
 - **Settings:** the YouTube settings page now looks like YouTube's own Settings: white outline icons, bold group
   headers and dividers. Each section opens its own page in YouTube's native rows: Ads & promotions, SponsorBlock,
@@ -20,7 +20,8 @@
 - **Fixed:** an empty translucent box at the bottom left in fullscreen after a shopping shelf was hidden
   ([#24](https://github.com/MrxSiN/YouTubeHideAds/issues/24)).
 - [Transaction](source/xax/transactions/settings-downloads-20261206/README.md) ·
-  [evidence](evidence/settings_downloads_20261206/README.md).
+  [version transactions](source/xax/transactions/release-1.4.4/README.md) ·
+  [evidence](evidence/settings_downloads_20261206/README.md) · [release checks](evidence/release_1_4_4_20261207/README.md).
 
 ## 1.4.3 — 2026-12-03 (versionCode 168)
 

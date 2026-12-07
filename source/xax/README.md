@@ -1,4 +1,8 @@
-Current canonical source is release 1.4.3 plus the [settings hub, local statistics, download quality picker and issue #24 fix](transactions/settings-downloads-20261206/README.md) (store SHA-256
+Current canonical source is release **1.4.4/code 169** (store SHA-256
+`3d565983a9c3e956b6b035086cec77b6fd4cc6b1cd8a65d43c4dcef32ca9001d`): the settings, statistics and downloads changes
+below with 1.4.4 version strings. [Version transactions](transactions/release-1.4.4/README.md).
+
+Previously the canonical source was release 1.4.3 plus the [settings hub, local statistics, download quality picker and issue #24 fix](transactions/settings-downloads-20261206/README.md) (store SHA-256
 `d498f2d2aa4259e2a800e65b50d086183f2d8df54ab541d5bd4f91cadb25c437`). [Evidence](../../evidence/settings_downloads_20261206/README.md).
 
 Previously the canonical source was release **1.4.3/code 168** (store SHA-256

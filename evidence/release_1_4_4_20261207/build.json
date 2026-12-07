@@ -1,0 +1,38 @@
+{
+  "status": "EXECUTED",
+  "version_name": "1.4.4",
+  "version_code": 169,
+  "package": "io.github.mrxsin.youtubehideads",
+  "source_sha256": "3d565983a9c3e956b6b035086cec77b6fd4cc6b1cd8a65d43c4dcef32ca9001d",
+  "source_root": "022df0a91bd774b1245046f3459d548b9df951290316ee2a07c952bb08557f6e",
+  "transactions": [
+    "../../source/xax/transactions/settings-downloads-20261206/manifest.json",
+    "../../source/xax/transactions/release-1.4.4/manifest.json"
+  ],
+  "toolchains": "../../toolchains.json",
+  "native_compiler_sha256": "9f04325a8162accc5070a0f61939e90ecaa1c73c5a2b5c28d0ce83524bb180d8",
+  "build_inputs": "11 native libraries and classes4.dex unchanged from 1.4.3 (equal to the module record's pins), the 1.4.4 branding archive (BLAKE3 9824f7a8...4a65), and the signing transport (declared digest, kept outside the repository)",
+  "apk": {
+    "file": "YouTubeHideAds-v1.4.4.apk",
+    "sha256": "de1f60c9e78f53b358fb04df2e695a2190879a8afabe0c8e4b08d9720326314b",
+    "bytes": 4690415,
+    "signer_certificate_sha256": "1218cf622afdf8ecec0d46b7a13b6377013d865ec7dc86303098a27a065e4c0f",
+    "signature_schemes": "APK Signature Scheme v2 (apksigner verify)",
+    "dex_sha256": {
+      "classes.dex": "3bd223a8004cdbdd64837fc7d2dbb5d94fae2b01f934d07ff4f26de9ac7481a5",
+      "classes2.dex": "c409c6af9a83dfb8ad2c8e0122cc325747c22b5091748af155a5efe864ad476e",
+      "classes3.dex": "06774cc6c4cb31e8d6d79017e104778f4bfd97315db7a127edc968a6e720a69b",
+      "classes4.dex": "6537bd6a18aea4344313569c8d10797a3bfadc943d19921629b430f6b4b2803e"
+    },
+    "application_dex_bytes": {
+      "1.4.3": 662272,
+      "1.4.4": 714264
+    }
+  },
+  "branding": {
+    "blake3": "9824f7a81e2f199aaae55800f65d04fcc9d72a3c04ddce728fb8d514c8aa4a65",
+    "aapt2": "9.3.1-15703166",
+    "framework_input": "android-37.0 android.jar, SHA-256 bf1b4387cc7ca94fc6ef684f040d9d16fbf16248e181819f020736ea2053f177",
+    "reproduction": "The same commands on the 1.4.3 manifest reproduce the 1.4.3 archive (fa30c435...d15e)"
+  }
+}
