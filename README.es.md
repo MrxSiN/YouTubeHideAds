@@ -13,7 +13,7 @@
 [![Android](https://img.shields.io/badge/Android-9.0%2B-3DDC84?logo=android&logoColor=fff&style=for-the-badge)](README.md#install)
 [![Sponsor](https://img.shields.io/badge/Sponsor-%E2%9D%A4-EA4AAA?logo=githubsponsors&logoColor=fff&style=for-the-badge)](https://github.com/sponsors/MrxSiN)
 
-<img src="docs/images/settings-pages.png" width="720" alt="Settings hub, Player page and Statistics dashboard">
+<img src="docs/images/settings-pages.png" width="720" alt="Menú de configuración, página del reproductor y estadísticas">
 
 </div>
 
@@ -63,8 +63,8 @@ cuando no puede. Historial: [registro de cambios](CHANGELOG.md) · detalles: [co
 - Las apps que filtran HTTPS, como AdGuard, pueden bloquear SponsorBlock, la búsqueda de actualizaciones, el recuento de dislikes y DeArrow; consulta [más abajo](README.md#sponsorblock-or-update-check-never-connects).
 - DeArrow sustituye las miniaturas, no los títulos. El menú de velocidad de YouTube sigue mostrando 1x después de aplicar una velocidad por defecto.
 - La calidad por defecto con datos móviles, los Shorts en directo y el bloqueo de subtítulos automáticos no se han probado en un teléfono.
-- Comprobado solo en tema oscuro y en un único teléfono. El texto añadido desde la 1.3.0 está en inglés.
-- Free Download Manager guarda los archivos de **Download with another app** como `untitled.mp4`; 1DM y **Save to phone** usan el título del vídeo.
+- Comprobado solo en tema oscuro y en un único teléfono.
+- Free Download Manager guarda los archivos de **Descargar con otra aplicación** como `untitled.mp4`; 1DM y **Guardar en el teléfono** usan el título del vídeo.
 
 Todo lo probado y lo no probado: [cobertura de funciones](docs/FEATURE_COVERAGE.md).
 

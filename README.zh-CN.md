@@ -13,7 +13,7 @@
 [![Android](https://img.shields.io/badge/Android-9.0%2B-3DDC84?logo=android&logoColor=fff&style=for-the-badge)](README.md#install)
 [![Sponsor](https://img.shields.io/badge/Sponsor-%E2%9D%A4-EA4AAA?logo=githubsponsors&logoColor=fff&style=for-the-badge)](https://github.com/sponsors/MrxSiN)
 
-<img src="docs/images/settings-pages.png" width="720" alt="Settings hub, Player page and Statistics dashboard">
+<img src="docs/images/settings-pages.png" width="720" alt="设置主页、播放器设置和统计面板">
 
 </div>
 
@@ -61,8 +61,8 @@
 - HTTPS 过滤应用（如 AdGuard）可能会拦截 SponsorBlock、更新检查、踩数和 DeArrow；见[下文](README.md#sponsorblock-or-update-check-never-connects)。
 - DeArrow 只替换缩略图，不替换标题。应用默认速度后，YouTube 自带的速度菜单仍显示 1x。
 - 移动数据下的默认画质、直播 Shorts 和自动字幕屏蔽尚未在手机上测试。
-- 只在一台手机的深色主题下检查过。自 1.3.0 起新增的文字为英文。
-- Free Download Manager 会把 **Download with another app** 的文件保存为 `untitled.mp4`；1DM 和 **Save to phone** 使用视频标题。
+- 只在一台手机的深色主题下检查过。
+- Free Download Manager 会把 **使用其他应用下载** 的文件保存为 `untitled.mp4`；1DM 和 **保存到手机** 使用视频标题。
 
 所有已测试和未测试的内容：[功能覆盖](docs/FEATURE_COVERAGE.md)。
 

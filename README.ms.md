@@ -13,17 +13,17 @@
 [![Android](https://img.shields.io/badge/Android-9.0%2B-3DDC84?logo=android&logoColor=fff&style=for-the-badge)](README.md#install)
 [![Sponsor](https://img.shields.io/badge/Sponsor-%E2%9D%A4-EA4AAA?logo=githubsponsors&logoColor=fff&style=for-the-badge)](https://github.com/sponsors/MrxSiN)
 
-<img src="docs/images/settings-pages.png" width="720" alt="Settings hub, Player page and Statistics dashboard">
+<img src="docs/images/settings-pages.png" width="720" alt="Menu tetapan, halaman pemain dan papan pemuka statistik">
 
 </div>
 
 ## Ciri
 
 - **Iklan dibuang sebelum dipaparkan:** iklan video dan Shorts, iklan suapan dan carian, promosi Premium dan skrin penuh. Tiada ruang kosong.
-- **SponsorBlock terbina dalam**, dengan segmen berwarna pada bar carian dan butang dalam pemain untuk langkau manual, mengundi dan menghantar segmen.
-- **Pemain:** kelajuan dan kualiti lalai, bahasa sari kata pilihan, main di latar belakang, audio asal, ingat kedudukan siaran langsung, ketik untuk mencari, ulang, butang kelajuan, dan kiraan Return YouTube Dislike.
+- **SponsorBlock terbina dalam**, dengan segmen berwarna pada bar kemajuan dan butang dalam pemain untuk langkau manual, mengundi dan menghantar segmen.
+- **Pemain:** kelajuan dan kualiti lalai, bahasa sari kata pilihan, main di latar belakang, audio asal, ingat kedudukan siaran langsung, ketik untuk melompat ke kedudukan lain, ulang, butang kelajuan, dan kiraan Return YouTube Dislike.
 - **Gerak isyarat:** leret untuk kecerahan di kiri dan kelantangan di kanan dalam skrin penuh, tidak pernah di atas sembang langsung, panel atau helaian Video lagi.
-- **Suapan:** sembunyikan rak Shorts, siaran, pratonton, Playables dan saluran AI, senarai hitam saluran dan kata kunci, serta imej kecil DeArrow.
+- **Suapan:** sembunyikan bahagian Shorts, siaran, pratonton, Playables dan saluran AI, senarai hitam saluran dan kata kunci, serta imej kecil DeArrow.
 - **Shorts:** sembunyikan butang dan panel tertentu, dan langkau Shorts siaran langsung.
 - **Tetapan gaya YouTube** di bawah **Anda → Tetapan → YouTube Hide Ads**, dalam bahasa YouTube (10 bahasa): rupanya sama seperti Tetapan YouTube sendiri, dengan satu halaman bagi setiap bahagian.
 - **Statistik:** papan pemuka setempat bagi iklan yang dibuang (7 hari terakhir, mengikut jenis) dan masa yang dijimatkan oleh SponsorBlock. Tiada akaun, sejarah, ID video atau rangkaian.
@@ -63,8 +63,8 @@ apabila tidak dapat. Sejarah: [log perubahan](CHANGELOG.md) · butiran: [keseras
 - Aplikasi penapis HTTPS seperti AdGuard boleh menyekat SponsorBlock, semakan kemas kini, kiraan dislike dan DeArrow; lihat [di bawah](README.md#sponsorblock-or-update-check-never-connects).
 - DeArrow menggantikan imej kecil, bukan tajuk. Menu kelajuan YouTube sendiri masih menunjukkan 1x selepas kelajuan lalai dikenakan.
 - Kualiti lalai pada data mudah alih, Shorts siaran langsung dan sekatan sari kata automatik belum diuji pada telefon.
-- Disemak dalam tema gelap pada satu telefon sahaja. Teks yang ditambah sejak 1.3.0 dalam bahasa Inggeris.
-- Free Download Manager menyimpan fail daripada **Download with another app** sebagai `untitled.mp4`; 1DM dan **Save to phone** menggunakan tajuk video.
+- Disemak dalam tema gelap pada satu telefon sahaja.
+- Free Download Manager menyimpan fail daripada **Muat turun dengan apl lain** sebagai `untitled.mp4`; 1DM dan **Simpan pada telefon** menggunakan tajuk video.
 
 Semua yang diuji dan belum diuji: [liputan ciri](docs/FEATURE_COVERAGE.md).
 

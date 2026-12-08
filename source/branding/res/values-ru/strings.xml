@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!-- Module description shown by the framework manager. -->
 <resources>
-    <string name="module_description">"Минималистичный модуль LSPosed, скрывающий рекламу YouTube и ненужный контент в ленте."</string>
+    <string name="module_description">"Модуль для LSPosed, который скрывает рекламу в YouTube и YouTube Music и добавляет настройки для YouTube."</string>
 </resources>
