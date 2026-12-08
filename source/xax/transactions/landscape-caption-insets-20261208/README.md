@@ -15,4 +15,12 @@ YouTube ad startup resolves the caption inset method through the existing DexKit
 | EXECUTED | `apksigner` verified the existing v2 signer for the 1.4.4 / 169 development APK, SHA-256 `bbb2eaa00fb6521d4d0f2026f5638fca25e02dc5982c2964ae0bcedf79c1526c`. Payload differences from the previous development build were limited to `classes.dex` and `classes2.dex`, and both DEX checksums verified. |
 | BLOCKED | Caption placement and hook installation on the signed build. The Pixel 11 Pro was unavailable over ADB after the build. |
 
+### Device follow-up
+
+| Status | Check |
+| --- | --- |
+| EXECUTED | After reconnecting the Pixel 11 Pro, `adb install -r` succeeded and the installed package matched the signed APK digest above. YouTube 21.47.483 logged `Shopping shelf caption inset hook installed`, and all logged module self-checks passed. |
+| MEASURED | On `VD77qMIEVUI` at about 0:50, the fullscreen caption container used all 1,280 px of the player height. It had ended at 1,064 px in the previous build. With controls hidden, the two-line caption window occupied y=1,036–1,184. With controls shown again, it moved above the seekbar to y=775–923. The shelf was `GONE` across the fullscreen re-entry. |
+| EXECUTED | On the first fullscreen entry from paused portrait playback, the second caption line overlapped the seekbar until the controls were toggled. The subsequent re-entry positioned both lines above the seekbar. |
+
 The same upstream heads were checked as for the [shelf fix](../landscape-commission-20261207/README.md#toolchain-pins). Pinned XAX 0048 verified and built the change. The BBC policy binaries and their budgeted ABI are retained, and the build used the native CLI without XAX-MCP.
