@@ -1,4 +1,7 @@
-Current canonical source is release **1.4.4/code 169** plus the
+Current canonical source adds the [Home feed photo carousel fix](transactions/feed-photo-posts-20261208/README.md)
+to the build below (store SHA-256 `e4a93a8b0ee37c7cdbac701a93c918b5d083096864ddba310c0982875feade40`).
+
+The previous canonical source is release **1.4.4/code 169** plus the
 [landscape shopping shelf fix](transactions/landscape-commission-20261207/README.md) and the
 [caption placement fix](transactions/landscape-caption-insets-20261208/README.md)
 (store SHA-256 `c5ad35fb57841a683593dbf32d792c9eb91318302849d87de2e19b8ff6c1a31b`).

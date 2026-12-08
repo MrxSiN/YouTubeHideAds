@@ -31,6 +31,7 @@
   "ad_master_dependency": false,
   "preview_identification": "Root horizontal shelf or its root header with the English heading Discover videos with previews; ordinary horizontal shelves preserve their content",
   "effect": "Use the existing typed EmptyComponent replacement; apply when feed components load",
+  "post_row_effect": "For RenderNext feed rows, identify a lockup template and length-prefixed FEpost_home browse ID in the row's own bounded payload. With Hide posts enabled and Brainfuck authorization, omit matching rows from a copy of the incoming collection before insertion.",
   "preserve": [
     "ordinary video cards",
     "comments",
