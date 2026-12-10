@@ -13,7 +13,7 @@
 [![Android](https://img.shields.io/badge/Android-9.0%2B-3DDC84?logo=android&logoColor=fff&style=for-the-badge)](README.md#install)
 [![Sponsor](https://img.shields.io/badge/Sponsor-%E2%9D%A4-EA4AAA?logo=githubsponsors&logoColor=fff&style=for-the-badge)](https://github.com/sponsors/MrxSiN)
 
-<img src="docs/images/settings-pages.png" width="720" alt="Settings hub, Player page and Statistics dashboard">
+<img src="docs/images/settings-pages.png" width="720" alt="설정 메뉴, 플레이어 페이지 및 통계 화면">
 
 </div>
 
@@ -45,6 +45,8 @@ arm64 기기의 Android 9 이상과 프레임워크용 root가 필요합니다. 
 
 | YouTube | 모듈 | 상태 |
 |---|---|---|
+| 21.49.127, YouTube Music 9.47.52 | 1.5.0 (build 170) | ✅ 작동 |
+| 21.47.483, YouTube Music 9.47.52 | 1.5.0 (build 170) | ✅ 작동 |
 | 21.47.483, YouTube Music 9.47.52 | 1.4.4 (build 169) | ✅ 작동 |
 | 21.47.483, YouTube Music 9.47.52 | 1.4.3 (build 168) | ✅ 작동 |
 | 21.47.483, YouTube Music 9.47.52 | 1.4.2 (build 167) | ✅ 작동 |
@@ -63,8 +65,8 @@ Android 17과 Vector 2.2가 있는 Pixel 8 Pro에서 테스트했습니다. 1.4.
 - AdGuard 같은 HTTPS 필터링 앱은 SponsorBlock, 업데이트 확인, 싫어요 수, DeArrow를 막을 수 있습니다. [아래](README.md#sponsorblock-or-update-check-never-connects)를 참고하세요.
 - DeArrow는 썸네일만 바꾸고 제목은 바꾸지 않습니다. 기본 속도를 적용해도 YouTube 자체 속도 메뉴에는 계속 1x로 표시됩니다.
 - 모바일 데이터에서의 기본 화질, 라이브 Shorts, 자동 자막 차단은 휴대폰에서 테스트하지 않았습니다.
-- 휴대폰 한 대에서 다크 테마만 확인했습니다. 1.3.0부터 추가된 문구는 영어입니다.
-- Free Download Manager는 **Download with another app**의 파일을 `untitled.mp4`로 저장합니다. 1DM과 **Save to phone**은 동영상 제목을 씁니다.
+- 휴대폰 한 대에서 다크 테마만 확인했습니다.
+- Free Download Manager는 **다른 앱으로 다운로드**의 파일을 `untitled.mp4`로 저장합니다. 1DM과 **휴대전화에 저장**은 동영상 제목을 씁니다.
 
 테스트한 것과 하지 않은 것 전체: [기능 검증 범위](docs/FEATURE_COVERAGE.md).
 

@@ -13,7 +13,7 @@
 [![Android](https://img.shields.io/badge/Android-9.0%2B-3DDC84?logo=android&logoColor=fff&style=for-the-badge)](README.md#install)
 [![Sponsor](https://img.shields.io/badge/Sponsor-%E2%9D%A4-EA4AAA?logo=githubsponsors&logoColor=fff&style=for-the-badge)](https://github.com/sponsors/MrxSiN)
 
-<img src="docs/images/settings-pages.png" width="720" alt="Settings hub, Player page and Statistics dashboard">
+<img src="docs/images/settings-pages.png" width="720" alt="設定メニュー、プレーヤーページ、統計画面">
 
 </div>
 
@@ -45,6 +45,8 @@ arm64 の Android 9 以降と、フレームワーク用の root が必要です
 
 | YouTube | モジュール | 状態 |
 |---|---|---|
+| 21.49.127, YouTube Music 9.47.52 | 1.5.0 (build 170) | ✅ 動作 |
+| 21.47.483, YouTube Music 9.47.52 | 1.5.0 (build 170) | ✅ 動作 |
 | 21.47.483, YouTube Music 9.47.52 | 1.4.4 (build 169) | ✅ 動作 |
 | 21.47.483, YouTube Music 9.47.52 | 1.4.3 (build 168) | ✅ 動作 |
 | 21.47.483, YouTube Music 9.47.52 | 1.4.2 (build 167) | ✅ 動作 |
@@ -63,8 +65,8 @@ Android 17 と Vector 2.2 の Pixel 8 Pro で確認しています。1.4.4 以�
 - AdGuard など HTTPS をフィルタリングするアプリは、SponsorBlock、更新チェック、低評価数、DeArrow をブロックすることがあります。[下記](README.md#sponsorblock-or-update-check-never-connects)を参照してください。
 - DeArrow が置き換えるのはサムネイルで、タイトルではありません。既定の速度を適用しても、YouTube 自身の速度メニューは 1x のままです。
 - モバイルデータでの既定画質、ライブのショート、自動字幕のブロックは、実機では未確認です。
-- 確認したのはダークテーマで、1 台のスマートフォンだけです。1.3.0 以降に追加された文言は英語です。
-- Free Download Manager は **Download with another app** のファイルを `untitled.mp4` として保存します。1DM と **Save to phone** は動画のタイトルを使います。
+- 確認したのはダークテーマで、1 台のスマートフォンだけです。
+- Free Download Manager は **別のアプリでダウンロード** のファイルを `untitled.mp4` として保存します。1DM と **端末に保存** は動画のタイトルを使います。
 
 確認済みの内容と未確認の内容のすべて: [機能の確認範囲](docs/FEATURE_COVERAGE.md)。
 

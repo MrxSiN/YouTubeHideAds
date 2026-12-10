@@ -13,7 +13,7 @@
 [![Android](https://img.shields.io/badge/Android-9.0%2B-3DDC84?logo=android&logoColor=fff&style=for-the-badge)](README.md#install)
 [![Sponsor](https://img.shields.io/badge/Sponsor-%E2%9D%A4-EA4AAA?logo=githubsponsors&logoColor=fff&style=for-the-badge)](https://github.com/sponsors/MrxSiN)
 
-<img src="docs/images/settings-pages.png" width="720" alt="Settings hub, Player page and Statistics dashboard">
+<img src="docs/images/settings-pages.png" width="720" alt="設定首頁、播放器設定和統計面板">
 
 </div>
 
@@ -45,6 +45,8 @@
 
 | YouTube | 模組 | 狀態 |
 |---|---|---|
+| 21.49.127, YouTube Music 9.47.52 | 1.5.0 (build 170) | ✅ 正常 |
+| 21.47.483, YouTube Music 9.47.52 | 1.5.0 (build 170) | ✅ 正常 |
 | 21.47.483, YouTube Music 9.47.52 | 1.4.4 (build 169) | ✅ 正常 |
 | 21.47.483, YouTube Music 9.47.52 | 1.4.3 (build 168) | ✅ 正常 |
 | 21.47.483, YouTube Music 9.47.52 | 1.4.2 (build 167) | ✅ 正常 |
@@ -61,8 +63,8 @@
 - HTTPS 過濾應用程式（如 AdGuard）可能會封鎖 SponsorBlock、更新檢查、不喜歡數和 DeArrow；見[下文](README.md#sponsorblock-or-update-check-never-connects)。
 - DeArrow 只替換縮圖，不替換標題。套用預設速度後，YouTube 自帶的速度選單仍顯示 1x。
 - 行動數據下的預設畫質、直播 Shorts 和自動字幕封鎖尚未在手機上測試。
-- 只在一支手機的深色主題下檢查過。自 1.3.0 起新增的文字為英文。
-- Free Download Manager 會把 **Download with another app** 的檔案儲存為 `untitled.mp4`；1DM 和 **Save to phone** 使用影片標題。
+- 只在一支手機的深色主題下檢查過。
+- Free Download Manager 會把 **使用其他應用程式下載** 的檔案儲存為 `untitled.mp4`；1DM 和 **儲存至手機** 使用影片標題。
 
 所有已測試和未測試的內容：[功能涵蓋範圍](docs/FEATURE_COVERAGE.md)。
 

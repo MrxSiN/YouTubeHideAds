@@ -1,0 +1,107 @@
+--------- beginning of main
+Playables self-check (16 cases)=true
+Playables complete self-check (24 cases)=true
+Player swipe self-check (28 cases)=true
+Feed content self-check (72 cases)=true
+Downloads protocol self-check passed (12 cases)
+Downloads command hook installed
+Downloads offlineability hook installed
+Downloads host protobuf parser resolved
+Downloads offline response hook installed
+Music download current-track hook installed
+Downloads policy refresh hooks installed
+Downloads plain-stream request hook installed
+Downloads plain-stream request hook installed
+Downloads activity command router installed
+Downloads quality limit hook installed
+YouTube Premium header hook installed
+SponsorBlock seekbar constructor candidates=1
+SponsorBlock seekbar draw candidates=1
+SponsorBlock seekbar rectangle candidates=1
+SponsorBlock seekbar Canvas hook installed with typed rectangle
+Background playback player observer installed at startup
+Shopping shelf caption inset hook installed
+Ad policy self-check passed (70 cases)
+Video ad activation hook installed
+Player ad layout hook installed
+Ad component hook installed
+Premium offer hook installed
+Fullscreen dialog hook installed
+Typed engagement panel identifier resolved
+Engagement ad panel hook installed
+SponsorBlock self-check passed (277 cases)
+SponsorBlock network self-check (18 cases)=true
+SponsorBlock controls self-check (20 cases)=true
+SponsorBlock integration self-check (67 cases)=true
+SponsorBlock player hook installed
+Player seek source: SEEK_SOURCE_UNKNOWN
+Player video ID and seek bridge resolved
+Player duration and active-generation bridge resolved
+Shorts ad selection hook installed
+Ad hook discovery finished
+Shorts feed removal hooks installed (paired, insert, response, restore, seed)
+Playables typed element serializer resolved
+Feed post row filter installed
+Fullscreen swipe state hook installed; touch binds to the actual player Activity
+Feed context bindings resolved height=d touch=k
+AI/audio self-check (60 cases)=true
+Original audio hook installed: public final void asdb.a(apgk)
+Playback speed hook installed
+Captions hook installed: public final void atbk.n(aror)
+Return YouTube Dislike ready
+Speed button hook installed
+Loop video hook installed
+Tap to seek hook installed
+Default video quality hooks installed
+DeArrow thumbnail hook installed
+Settings lifecycle hook installed
+Music background playback self-check passed (12 cases)
+Background playback candidates: [public static boolean aakx.k(amda)]
+Background playback candidates: [public final void jlr.c(int, hux, boolean)]
+Music background playback hooks installed (eligibility, kids policy)
+Music Premium UI self-check passed (15 cases)
+Music Premium role account: Livc;->l()V
+Music Premium role membership: Laiak;->aj()Ljava/lang/CharSequence;
+Music Premium role floating layout: Lcom/google/android/apps/youtube/music/activities/MusicActivity;->d()Landroid/view/View;
+Music Premium role navigation enum converter: Lalqo;->a(I)Lalqo;
+Music Premium role navigation: Lhic;->a(Ljava/lang/Object;)V
+Music Premium UI hooks installed (account, membership, Upgrade tab, mealbar)
+Music audio policy/scope self-check passed (12 cases)
+Music exclusive audio hooks installed (capability, scoped external restriction)
+Music Audio/Video counterpart self-check passed (39 cases)
+Music Audio/Video queue discovery accepted: enqueue
+Music Audio/Video queue discovery accepted: storage
+Music Audio/Video queue discovery accepted: index and displays
+Music Audio/Video queue discovery accepted: remover
+Music Audio/Video queue discovery accepted: ID, executor and constructor
+Music Audio/Video queue discovery accepted: deoptimization
+Music Audio/Video queue roles installed
+Music Audio/Video Activity dispatcher installed
+Downloads protocol self-check passed (12 cases)
+Downloads command hook installed
+Downloads offlineability hook installed
+Downloads host protobuf parser resolved
+Downloads offline response hook installed
+Music download current-track hook installed
+Downloads policy refresh hooks installed
+Downloads plain-stream request hook installed
+Downloads activity command router installed
+Downloads quality limit hook installed
+Music welcome offer self-check passed (12 cases)
+Music welcome offer binding: Lsrd;->d(Lammz;)V
+Music welcome offer hook installed
+Music ad self-check passed (26 cases)
+Playables typed element serializer resolved
+Ad component hook installed
+Fullscreen dialog hook installed
+Music video ad activation hook installed
+Music ad hook discovery finished
+Settings lifecycle hook installed
+Music settings root page hook installed
+Music application ad snapshot: [1, 1, 1, 1, 1, 1, 1, 1, 1]
+Downloads quality limit raised to 4320p (was 1080p)
+Music exclusive audio authorized: audio-only capability
+Music Audio/Video queue captured
+Music Audio/Video Activity resume callback received
+Music Audio/Video Music Activity matched
+Music Premium UI hidden: Upgrade tab

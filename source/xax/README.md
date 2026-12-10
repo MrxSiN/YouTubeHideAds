@@ -1,4 +1,8 @@
-Current canonical source adds the [hot-path optimization of the changes since 1.4.4](transactions/optimize-20261210/README.md)
+Current canonical source is release **1.5.0/code 170** (store SHA-256
+`0880f436cc0535ecdcffb50c4f6bb5d3e6afd413b6495df201a71d145506c7aa`): the optimization store below plus the
+localization of pull request #30, ported, and the version stages. [Transactions](transactions/release-1.5.0/README.md).
+
+Previously, the canonical source added the [hot-path optimization of the changes since 1.4.4](transactions/optimize-20261210/README.md)
 (store SHA-256 `6998346206e181ec2479a1e23da74ce966523f033696edd2588e19dd97d834fa`).
 
 Before it, the canonical source added [Hide posts in Shorts, the diagnostics status wording and 16:9 swipe indicators](transactions/shorts-posts-20261210/README.md)

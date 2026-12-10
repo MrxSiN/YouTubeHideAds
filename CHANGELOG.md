@@ -1,9 +1,18 @@
 # Changelog
 
-## Unreleased
+## 1.5.0 — 2026-12-10 (versionCode 170)
 
 - **New: Hide posts in Shorts** (Shorts page, off by default) removes community posts, such as `1/10` photo
   carousels, from the Shorts player before they reach the pager.
+- **Home feed:** **Hide posts** also removes swipeable photo carousel posts.
+  [Transaction](source/xax/transactions/feed-photo-posts-20261208/README.md).
+- **Fullscreen:** the empty shopping shelf box is hidden, and captions no longer leave room for it.
+  [Shelf](source/xax/transactions/landscape-commission-20261207/README.md) ·
+  [captions](source/xax/transactions/landscape-caption-insets-20261208/README.md).
+- **Translations:** settings, player and caption options, statistics, downloads, update prompts, SponsorBlock
+  messages and YouTube Music controls are translated into all nine languages.
+  [Transactions](source/xax/transactions/localization-20261208/README.md) ·
+  [ported onto this release](source/xax/transactions/release-1.5.0/README.md).
 - **Compatibility & diagnostics:** a working feature now reads **OK** instead of "Compatible", and one whose hook
   has not been seen reads **Not detected** instead of "Not available on this YouTube version". The section is
   **Feature status**. **Settings entry** and **Background playback** read the lines this build actually logs at

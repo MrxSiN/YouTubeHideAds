@@ -1,5 +1,8 @@
 # Tested compatibility
 
+Release **1.5.0** passed YouTube and YouTube Music startup on the Pixel 8 Pro (YouTube 21.47.483) and the Pixel 11 Pro
+(YouTube 21.49.127), both with Music 9.47.52. [Release checks](../evidence/release_1_5_0_20261210/README.md).
+
 YouTube **21.49.127** (2026-12-10, Pixel 11 Pro, Android 17, Vector, development build 1.4.4/169 with the feed post
 and shopping shelf fixes): every startup hook installs and every self-check passes except **Hide YouTube Premium
 offers**, which logs `Premium offer unresolved/ambiguous; left unchanged`. YouTube 21.49 removed both the class

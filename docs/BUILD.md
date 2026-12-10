@@ -1,5 +1,10 @@
 # Build
 
+Release **1.5.0 (versionCode 170)** applies ten [release transactions](../source/xax/transactions/release-1.5.0/README.md)
+(the ported localization of pull request #30 and the version stages) to the optimization store. Its branding archive is
+linked from the merged `source/branding` with AAPT2 9.3.1-15703166, the android-37.0 `android.jar` and the notice in
+CRLF; it pins BLAKE3 `1cb645bb33bfb13c2298737029303d1e5d49cf3a2e3175837b11f2d06403bfae`.
+
 Release **1.4.4 (versionCode 169)** applies one [settings and downloads transaction](../source/xax/transactions/settings-downloads-20261206/README.md)
 and two [version transactions](../source/xax/transactions/release-1.4.4/README.md) to the 1.4.3 store. Its branding
 archive is rebuilt for versionName 1.4.4 with AAPT2 9.3.1-15703166, the android-37.0 `android.jar` and the notice in

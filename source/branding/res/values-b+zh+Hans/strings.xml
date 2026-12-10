@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!-- Module description shown by the framework manager. -->
 <resources>
-    <string name="module_description">"精简的 LSPosed 模块，用于隐藏 YouTube 广告和不需要的动态内容。"</string>
+    <string name="module_description">"隐藏 YouTube 和 YouTube Music 广告，并为 YouTube 增加控制选项的 LSPosed 模块。"</string>
 </resources>
