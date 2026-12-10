@@ -13,7 +13,7 @@
 [![Android](https://img.shields.io/badge/Android-9.0%2B-3DDC84?logo=android&logoColor=fff&style=for-the-badge)](README.md#install)
 [![Sponsor](https://img.shields.io/badge/Sponsor-%E2%9D%A4-EA4AAA?logo=githubsponsors&logoColor=fff&style=for-the-badge)](https://github.com/sponsors/MrxSiN)
 
-<img src="docs/images/settings-pages.png" width="720" alt="Settings hub, Player page and Statistics dashboard">
+<img src="docs/images/settings-pages.png" width="720" alt="Menu setelan, halaman pemutar, dan dasbor statistik">
 
 </div>
 
@@ -22,9 +22,9 @@
 - **Iklan dihapus sebelum tampil:** iklan video dan Shorts, iklan di beranda dan pencarian, promosi Premium dan layar penuh. Tanpa ruang kosong.
 - **SponsorBlock bawaan**, dengan segmen berwarna di bilah geser dan tombol di pemutar untuk lompat manual, memberi suara, dan mengirim segmen.
 - **Pemutar:** kecepatan dan kualitas default, bahasa teks pilihan, putar di latar belakang, audio asli, ingat posisi siaran langsung, ketuk untuk mencari, ulang, tombol kecepatan, dan jumlah Return YouTube Dislike.
-- **Gestur:** geser untuk kecerahan di kiri dan volume di kanan saat layar penuh, tidak pernah di atas live chat, panel, atau lembar Video lainnya.
-- **Beranda:** sembunyikan rak Shorts, postingan, pratinjau, Playables, dan kanal AI, daftar hitam kanal dan kata kunci, serta thumbnail DeArrow.
-- **Shorts:** sembunyikan tombol dan panel tertentu, dan lewati Shorts siaran langsung.
+- **Gestur:** geser untuk kecerahan di kiri dan volume di kanan saat layar penuh, tidak pernah di atas live chat, panel, atau lembar Video lainnya. Indikatornya diletakkan seperti pada layar 16:9, jauh dari kamera punch-hole.
+- **Beranda:** sembunyikan bagian Shorts, postingan, pratinjau, Playables, dan kanal AI, daftar hitam kanal dan kata kunci, serta thumbnail DeArrow.
+- **Shorts:** sembunyikan tombol dan panel tertentu, sembunyikan postingan komunitas di pemutar Shorts, dan lewati Shorts siaran langsung.
 - **Setelan bergaya YouTube** di **Anda → Setelan → YouTube Hide Ads**, dalam bahasa YouTube (10 bahasa): tampilannya sama dengan Setelan YouTube sendiri, dengan satu halaman per bagian.
 - **Statistik:** dasbor lokal iklan yang dihapus (7 hari terakhir, per jenis) dan waktu yang dihemat SponsorBlock. Tanpa akun, riwayat, ID video, atau jaringan.
 - **Unduhan:** pilih kualitas (hingga 4K) dan simpan langsung ke `Download/YouTube`, atau serahkan ke pengelola unduhan seperti 1DM lengkap dengan suara. Lihat [unduhan](docs/DOWNLOADS.md).
@@ -45,6 +45,8 @@ Membutuhkan Android 9 atau lebih baru di arm64, dan root untuk framework. Moduln
 
 | YouTube | Modul | Status |
 |---|---|---|
+| 21.49.127, YouTube Music 9.47.52 | 1.5.0 (build 170) | ✅ Berfungsi |
+| 21.47.483, YouTube Music 9.47.52 | 1.5.0 (build 170) | ✅ Berfungsi |
 | 21.47.483, YouTube Music 9.47.52 | 1.4.4 (build 169) | ✅ Berfungsi |
 | 21.47.483, YouTube Music 9.47.52 | 1.4.3 (build 168) | ✅ Berfungsi |
 | 21.47.483, YouTube Music 9.47.52 | 1.4.2 (build 167) | ✅ Berfungsi |
@@ -54,7 +56,7 @@ Membutuhkan Android 9 atau lebih baru di arm64, dan root untuk framework. Moduln
 | 21.43.523 | 1.2.0 | ✅ Berfungsi |
 | 21.42.243 | 1.1.0 | ✅ Berfungsi |
 
-Diuji di Pixel 8 Pro dengan Android 17 dan Vector 2.2. YouTube mengganti nama kelas internalnya di sebagian besar
+Diuji di Pixel 8 Pro dengan Android 17 dan Vector 2.2. Build pengembangan setelah 1.4.4 juga diperiksa di Pixel 11 Pro dengan YouTube 21.49.127, yang tidak lagi memiliki tampilan penawaran Premium. YouTube mengganti nama kelas internalnya di sebagian besar
 pembaruan. Modul menemukan lagi targetnya berdasarkan strukturnya, dan mematikan fitur daripada menebak
 saat tidak bisa. Riwayat: [catatan perubahan](CHANGELOG.md) · detail: [kompatibilitas](docs/COMPATIBILITY.md).
 
@@ -63,8 +65,8 @@ saat tidak bisa. Riwayat: [catatan perubahan](CHANGELOG.md) · detail: [kompatib
 - Aplikasi penyaring HTTPS seperti AdGuard dapat memblokir SponsorBlock, pemeriksaan pembaruan, jumlah dislike, dan DeArrow; lihat [di bawah](README.md#sponsorblock-or-update-check-never-connects).
 - DeArrow mengganti thumbnail, bukan judul. Menu kecepatan bawaan YouTube tetap menampilkan 1x setelah kecepatan default diterapkan.
 - Kualitas default di data seluler, Shorts siaran langsung, dan pemblokiran teks otomatis belum diuji di ponsel.
-- Diperiksa hanya di tema gelap pada satu ponsel. Teks yang ditambahkan sejak 1.3.0 dalam bahasa Inggris.
-- Free Download Manager menyimpan file dari **Download with another app** sebagai `untitled.mp4`; 1DM dan **Save to phone** memakai judul video.
+- Diperiksa hanya di tema gelap pada satu ponsel.
+- Free Download Manager menyimpan file dari **Download dengan aplikasi lain** sebagai `untitled.mp4`; 1DM dan **Simpan ke ponsel** memakai judul video.
 
 Semua yang sudah dan belum diuji: [cakupan fitur](docs/FEATURE_COVERAGE.md).
 

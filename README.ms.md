@@ -13,18 +13,18 @@
 [![Android](https://img.shields.io/badge/Android-9.0%2B-3DDC84?logo=android&logoColor=fff&style=for-the-badge)](README.md#install)
 [![Sponsor](https://img.shields.io/badge/Sponsor-%E2%9D%A4-EA4AAA?logo=githubsponsors&logoColor=fff&style=for-the-badge)](https://github.com/sponsors/MrxSiN)
 
-<img src="docs/images/settings-pages.png" width="720" alt="Settings hub, Player page and Statistics dashboard">
+<img src="docs/images/settings-pages.png" width="720" alt="Menu tetapan, halaman pemain dan papan pemuka statistik">
 
 </div>
 
 ## Ciri
 
 - **Iklan dibuang sebelum dipaparkan:** iklan video dan Shorts, iklan suapan dan carian, promosi Premium dan skrin penuh. Tiada ruang kosong.
-- **SponsorBlock terbina dalam**, dengan segmen berwarna pada bar carian dan butang dalam pemain untuk langkau manual, mengundi dan menghantar segmen.
-- **Pemain:** kelajuan dan kualiti lalai, bahasa sari kata pilihan, main di latar belakang, audio asal, ingat kedudukan siaran langsung, ketik untuk mencari, ulang, butang kelajuan, dan kiraan Return YouTube Dislike.
-- **Gerak isyarat:** leret untuk kecerahan di kiri dan kelantangan di kanan dalam skrin penuh, tidak pernah di atas sembang langsung, panel atau helaian Video lagi.
-- **Suapan:** sembunyikan rak Shorts, siaran, pratonton, Playables dan saluran AI, senarai hitam saluran dan kata kunci, serta imej kecil DeArrow.
-- **Shorts:** sembunyikan butang dan panel tertentu, dan langkau Shorts siaran langsung.
+- **SponsorBlock terbina dalam**, dengan segmen berwarna pada bar kemajuan dan butang dalam pemain untuk langkau manual, mengundi dan menghantar segmen.
+- **Pemain:** kelajuan dan kualiti lalai, bahasa sari kata pilihan, main di latar belakang, audio asal, ingat kedudukan siaran langsung, ketik untuk melompat ke kedudukan lain, ulang, butang kelajuan, dan kiraan Return YouTube Dislike.
+- **Gerak isyarat:** leret untuk kecerahan di kiri dan kelantangan di kanan dalam skrin penuh, tidak pernah di atas sembang langsung, panel atau helaian Video lagi. Penunjuknya diletakkan seperti pada skrin 16:9, jauh daripada kamera lubang tebuk.
+- **Suapan:** sembunyikan bahagian Shorts, siaran, pratonton, Playables dan saluran AI, senarai hitam saluran dan kata kunci, serta imej kecil DeArrow.
+- **Shorts:** sembunyikan butang dan panel tertentu, sembunyikan siaran komuniti dalam pemain Shorts, dan langkau Shorts siaran langsung.
 - **Tetapan gaya YouTube** di bawah **Anda → Tetapan → YouTube Hide Ads**, dalam bahasa YouTube (10 bahasa): rupanya sama seperti Tetapan YouTube sendiri, dengan satu halaman bagi setiap bahagian.
 - **Statistik:** papan pemuka setempat bagi iklan yang dibuang (7 hari terakhir, mengikut jenis) dan masa yang dijimatkan oleh SponsorBlock. Tiada akaun, sejarah, ID video atau rangkaian.
 - **Muat turun:** pilih kualiti (sehingga 4K) dan simpan terus ke `Download/YouTube`, atau serahkan kepada pengurus muat turun seperti 1DM bersama bunyi. Lihat [muat turun](docs/DOWNLOADS.md).
@@ -45,6 +45,8 @@ Memerlukan Android 9 atau lebih baharu pada arm64, dan root untuk rangka kerja. 
 
 | YouTube | Modul | Status |
 |---|---|---|
+| 21.49.127, YouTube Music 9.47.52 | 1.5.0 (build 170) | ✅ Berfungsi |
+| 21.47.483, YouTube Music 9.47.52 | 1.5.0 (build 170) | ✅ Berfungsi |
 | 21.47.483, YouTube Music 9.47.52 | 1.4.4 (build 169) | ✅ Berfungsi |
 | 21.47.483, YouTube Music 9.47.52 | 1.4.3 (build 168) | ✅ Berfungsi |
 | 21.47.483, YouTube Music 9.47.52 | 1.4.2 (build 167) | ✅ Berfungsi |
@@ -54,7 +56,7 @@ Memerlukan Android 9 atau lebih baharu pada arm64, dan root untuk rangka kerja. 
 | 21.43.523 | 1.2.0 | ✅ Berfungsi |
 | 21.42.243 | 1.1.0 | ✅ Berfungsi |
 
-Diuji pada Pixel 8 Pro dengan Android 17 dan Vector 2.2. YouTube menukar nama kelas dalamannya dalam kebanyakan
+Diuji pada Pixel 8 Pro dengan Android 17 dan Vector 2.2. Binaan pembangunan selepas 1.4.4 juga disemak pada Pixel 11 Pro dengan YouTube 21.49.127, yang tidak lagi mempunyai paparan tawaran Premium. YouTube menukar nama kelas dalamannya dalam kebanyakan
 kemas kini. Modul menemui semula sasarannya mengikut strukturnya, dan mematikan sesuatu ciri daripada meneka
 apabila tidak dapat. Sejarah: [log perubahan](CHANGELOG.md) · butiran: [keserasian](docs/COMPATIBILITY.md).
 
@@ -63,8 +65,8 @@ apabila tidak dapat. Sejarah: [log perubahan](CHANGELOG.md) · butiran: [keseras
 - Aplikasi penapis HTTPS seperti AdGuard boleh menyekat SponsorBlock, semakan kemas kini, kiraan dislike dan DeArrow; lihat [di bawah](README.md#sponsorblock-or-update-check-never-connects).
 - DeArrow menggantikan imej kecil, bukan tajuk. Menu kelajuan YouTube sendiri masih menunjukkan 1x selepas kelajuan lalai dikenakan.
 - Kualiti lalai pada data mudah alih, Shorts siaran langsung dan sekatan sari kata automatik belum diuji pada telefon.
-- Disemak dalam tema gelap pada satu telefon sahaja. Teks yang ditambah sejak 1.3.0 dalam bahasa Inggeris.
-- Free Download Manager menyimpan fail daripada **Download with another app** sebagai `untitled.mp4`; 1DM dan **Save to phone** menggunakan tajuk video.
+- Disemak dalam tema gelap pada satu telefon sahaja.
+- Free Download Manager menyimpan fail daripada **Muat turun dengan apl lain** sebagai `untitled.mp4`; 1DM dan **Simpan pada telefon** menggunakan tajuk video.
 
 Semua yang diuji dan belum diuji: [liputan ciri](docs/FEATURE_COVERAGE.md).
 

@@ -13,7 +13,7 @@
 [![Android](https://img.shields.io/badge/Android-9.0%2B-3DDC84?logo=android&logoColor=fff&style=for-the-badge)](README.md#install)
 [![Sponsor](https://img.shields.io/badge/Sponsor-%E2%9D%A4-EA4AAA?logo=githubsponsors&logoColor=fff&style=for-the-badge)](https://github.com/sponsors/MrxSiN)
 
-<img src="docs/images/settings-pages.png" width="720" alt="Settings hub, Player page and Statistics dashboard">
+<img src="docs/images/settings-pages.png" width="720" alt="Menú de configuración, página del reproductor y estadísticas">
 
 </div>
 
@@ -22,9 +22,9 @@
 - **Anuncios eliminados antes de que se muestren:** anuncios de vídeos y Shorts, anuncios del feed y de la búsqueda, promociones de Premium y a pantalla completa. Sin huecos en blanco.
 - **SponsorBlock integrado**, con segmentos de colores en la barra de progreso y un botón en el reproductor para saltar a mano, votar y enviar segmentos.
 - **Reproductor:** velocidad y calidad por defecto, idiomas de subtítulos preferidos, reproducción en segundo plano, audio original, recordar la posición en directo, tocar para avanzar, bucle, un botón de velocidad y el recuento de Return YouTube Dislike.
-- **Gestos:** desliza para el brillo a la izquierda y para el volumen a la derecha en pantalla completa, nunca sobre el chat en directo, los paneles ni la hoja Más vídeos.
+- **Gestos:** desliza para el brillo a la izquierda y para el volumen a la derecha en pantalla completa, nunca sobre el chat en directo, los paneles ni la hoja Más vídeos. Los indicadores se colocan como en una pantalla 16:9, lejos de la cámara perforada.
 - **Feed:** oculta los estantes de Shorts, publicaciones, vistas previas, Playables y canales de IA, lista negra de canales y palabras clave, y miniaturas de DeArrow.
-- **Shorts:** oculta botones y paneles concretos, y salta los Shorts en directo.
+- **Shorts:** oculta botones y paneles concretos, oculta las publicaciones de la comunidad en el reproductor de Shorts y salta los Shorts en directo.
 - **Ajustes al estilo de YouTube** en **Tú → Configuración → YouTube Hide Ads**, en el idioma de YouTube (10 idiomas): el mismo aspecto que los ajustes de YouTube, con una página por sección.
 - **Estadísticas:** un panel local de los anuncios eliminados (últimos 7 días, por tipo) y del tiempo ahorrado con SponsorBlock. Sin cuenta, historial, IDs de vídeo ni red.
 - **Descargas:** elige una calidad (hasta 4K) y guarda directamente en `Download/YouTube`, o pásalo con sonido a un gestor de descargas como 1DM. Consulta [descargas](docs/DOWNLOADS.md).
@@ -45,6 +45,8 @@ Requiere Android 9 o posterior en arm64, y root para el framework. El módulo en
 
 | YouTube | Módulo | Estado |
 |---|---|---|
+| 21.49.127, YouTube Music 9.47.52 | 1.5.0 (build 170) | ✅ Funciona |
+| 21.47.483, YouTube Music 9.47.52 | 1.5.0 (build 170) | ✅ Funciona |
 | 21.47.483, YouTube Music 9.47.52 | 1.4.4 (build 169) | ✅ Funciona |
 | 21.47.483, YouTube Music 9.47.52 | 1.4.3 (build 168) | ✅ Funciona |
 | 21.47.483, YouTube Music 9.47.52 | 1.4.2 (build 167) | ✅ Funciona |
@@ -54,7 +56,7 @@ Requiere Android 9 o posterior en arm64, y root para el framework. El módulo en
 | 21.43.523 | 1.2.0 | ✅ Funciona |
 | 21.42.243 | 1.1.0 | ✅ Funciona |
 
-Probado en un Pixel 8 Pro con Android 17 y Vector 2.2. YouTube cambia el nombre de sus clases internas en la mayoría de las
+Probado en un Pixel 8 Pro con Android 17 y Vector 2.2. La compilación de desarrollo posterior a 1.4.4 también se comprobó en un Pixel 11 Pro con YouTube 21.49.127, que ya no tiene la vista de oferta de Premium. YouTube cambia el nombre de sus clases internas en la mayoría de las
 actualizaciones. El módulo vuelve a encontrar sus objetivos por su estructura y desactiva una función en lugar de adivinar
 cuando no puede. Historial: [registro de cambios](CHANGELOG.md) · detalles: [compatibilidad](docs/COMPATIBILITY.md).
 
@@ -63,8 +65,8 @@ cuando no puede. Historial: [registro de cambios](CHANGELOG.md) · detalles: [co
 - Las apps que filtran HTTPS, como AdGuard, pueden bloquear SponsorBlock, la búsqueda de actualizaciones, el recuento de dislikes y DeArrow; consulta [más abajo](README.md#sponsorblock-or-update-check-never-connects).
 - DeArrow sustituye las miniaturas, no los títulos. El menú de velocidad de YouTube sigue mostrando 1x después de aplicar una velocidad por defecto.
 - La calidad por defecto con datos móviles, los Shorts en directo y el bloqueo de subtítulos automáticos no se han probado en un teléfono.
-- Comprobado solo en tema oscuro y en un único teléfono. El texto añadido desde la 1.3.0 está en inglés.
-- Free Download Manager guarda los archivos de **Download with another app** como `untitled.mp4`; 1DM y **Save to phone** usan el título del vídeo.
+- Comprobado solo en tema oscuro y en un único teléfono.
+- Free Download Manager guarda los archivos de **Descargar con otra aplicación** como `untitled.mp4`; 1DM y **Guardar en el teléfono** usan el título del vídeo.
 
 Todo lo probado y lo no probado: [cobertura de funciones](docs/FEATURE_COVERAGE.md).
 

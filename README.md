@@ -22,9 +22,9 @@
 - **Ads removed before they show:** video and Shorts ads, feed and search ads, Premium and fullscreen promotions. No blank slots.
 - **SponsorBlock built in**, with colored segments on the seekbar and a player button for manual skip, voting and submissions.
 - **Player:** default speed and quality, preferred caption languages, background playback, original audio, remember live position, tap to seek, loop, a speed button, and the Return YouTube Dislike count.
-- **Gestures:** swipe brightness on the left and volume on the right in fullscreen, never over live chat, panels or the More videos sheet.
+- **Gestures:** swipe brightness on the left and volume on the right in fullscreen, never over live chat, panels or the More videos sheet. The indicators sit where they would on a 16:9 screen, clear of punch-hole cameras.
 - **Feed:** hide Shorts shelves, posts, previews, Playables and AI channels, a channel and keyword blacklist, and DeArrow thumbnails.
-- **Shorts:** hide individual buttons and panels, and skip live Shorts.
+- **Shorts:** hide individual buttons and panels, hide community posts in the Shorts player, and skip live Shorts.
 - **Settings in YouTube's style** under **You → Settings → YouTube Hide Ads**, in YouTube's language (10 languages): the same look as YouTube's own Settings, with a page per section.
 - **Statistics:** a local dashboard of ads removed (last 7 days, by type) and SponsorBlock time saved. No account, history, video IDs or network.
 - **Downloads:** pick a quality (up to 4K) and save straight to `Download/YouTube`, or hand it to a download manager such as 1DM with sound. See [downloads](docs/DOWNLOADS.md).
@@ -50,6 +50,8 @@ Needs Android 9 or newer on arm64, and root for the framework. The module itself
 
 | YouTube | Module | Status |
 |---|---|---|
+| 21.49.127, YouTube Music 9.47.52 | 1.5.0 (build 170) | ✅ Working |
+| 21.47.483, YouTube Music 9.47.52 | 1.5.0 (build 170) | ✅ Working |
 | 21.47.483, YouTube Music 9.47.52 | 1.4.4 (build 169) | ✅ Working |
 | 21.47.483, YouTube Music 9.47.52 | 1.4.3 (build 168) | ✅ Working |
 | 21.47.483, YouTube Music 9.47.52 | 1.4.2 (build 167) | ✅ Working |
@@ -59,7 +61,7 @@ Needs Android 9 or newer on arm64, and root for the framework. The module itself
 | 21.43.523 | 1.2.0 | ✅ Working |
 | 21.42.243 | 1.1.0 | ✅ Working |
 
-Tested on a Pixel 8 Pro with Android 17 and Vector 2.2. YouTube renames its internal classes in most
+Tested on a Pixel 8 Pro with Android 17 and Vector 2.2. The development build after 1.4.4 was also checked on a Pixel 11 Pro with YouTube 21.49.127, which no longer has the Premium offer view. YouTube renames its internal classes in most
 updates. The module finds its targets again by their structure, and turns a feature off rather than guess
 when it can't. History: [changelog](CHANGELOG.md) · details: [compatibility](docs/COMPATIBILITY.md).
 

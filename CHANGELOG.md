@@ -1,5 +1,31 @@
 # Changelog
 
+## 1.5.0 — 2026-12-10 (versionCode 170)
+
+- **New: Hide posts in Shorts** (Shorts page, off by default) removes community posts, such as `1/10` photo
+  carousels, from the Shorts player before they reach the pager.
+- **Home feed:** **Hide posts** also removes swipeable photo carousel posts.
+  [Transaction](source/xax/transactions/feed-photo-posts-20261208/README.md).
+- **Fullscreen:** the empty shopping shelf box is hidden, and captions no longer leave room for it.
+  [Shelf](source/xax/transactions/landscape-commission-20261207/README.md) ·
+  [captions](source/xax/transactions/landscape-caption-insets-20261208/README.md).
+- **Translations:** settings, player and caption options, statistics, downloads, update prompts, SponsorBlock
+  messages and YouTube Music controls are translated into all nine languages.
+  [Transactions](source/xax/transactions/localization-20261208/README.md) ·
+  [ported onto this release](source/xax/transactions/release-1.5.0/README.md).
+- **Compatibility & diagnostics:** a working feature now reads **OK** instead of "Compatible", and one whose hook
+  has not been seen reads **Not detected** instead of "Not available on this YouTube version". The section is
+  **Feature status**. **Settings entry** and **Background playback** read the lines this build actually logs at
+  startup, so they no longer show as Not detected while working.
+- **Gestures:** the brightness and volume indicators are placed as if the screen were 16:9, so on taller phones
+  they no longer sit at the screen edge next to the punch-hole camera.
+- **Faster:** a Home feed update no longer copies the incoming list unless a post is in it, and a feed row no
+  longer builds a string before its first check. Hide posts in Shorts looks up its serializer once per process,
+  and the swipe indicators no longer request a layout on every finger move.
+  [Optimization](source/xax/transactions/optimize-20261210/README.md) · [evidence](evidence/optimize_20261210/README.md).
+- [Transaction](source/xax/transactions/shorts-posts-20261210/README.md) ·
+  [evidence](evidence/shorts_posts_20261210/README.md).
+
 ## 1.4.4 — 2026-12-07 (versionCode 169)
 
 - **Settings:** the YouTube settings page now looks like YouTube's own Settings: white outline icons, bold group

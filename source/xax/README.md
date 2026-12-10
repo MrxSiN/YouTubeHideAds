@@ -1,4 +1,17 @@
-Current canonical source is release **1.4.4/code 169** plus the
+Current canonical source is release **1.5.0/code 170** (store SHA-256
+`0880f436cc0535ecdcffb50c4f6bb5d3e6afd413b6495df201a71d145506c7aa`): the optimization store below plus the
+localization of pull request #30, ported, and the version stages. [Transactions](transactions/release-1.5.0/README.md).
+
+Previously, the canonical source added the [hot-path optimization of the changes since 1.4.4](transactions/optimize-20261210/README.md)
+(store SHA-256 `6998346206e181ec2479a1e23da74ce966523f033696edd2588e19dd97d834fa`).
+
+Before it, the canonical source added [Hide posts in Shorts, the diagnostics status wording and 16:9 swipe indicators](transactions/shorts-posts-20261210/README.md)
+(store SHA-256 `e902958987ac1ba4a134a17a267a01964388e949900538ab10f72b8c1183b069`).
+
+Before it, the canonical source added the [Home feed photo carousel fix](transactions/feed-photo-posts-20261208/README.md)
+to the build below (store SHA-256 `e4a93a8b0ee37c7cdbac701a93c918b5d083096864ddba310c0982875feade40`).
+
+The previous canonical source is release **1.4.4/code 169** plus the
 [landscape shopping shelf fix](transactions/landscape-commission-20261207/README.md) and the
 [caption placement fix](transactions/landscape-caption-insets-20261208/README.md)
 (store SHA-256 `c5ad35fb57841a683593dbf32d792c9eb91318302849d87de2e19b8ff6c1a31b`).

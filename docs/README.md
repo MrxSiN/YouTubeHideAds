@@ -72,6 +72,7 @@ Dated evidence describes its named build, not the current checkout.
 | Feed | DeArrow thumbnails (`dearrow_thumbs`, int 0 Off, 1 DeArrow, 2 Still frame) | 0 (Off) | No |
 | Shorts | Hide like, comments, share, remix, save, sound, subscribe, title, suggestions/info panels, paused-overlay buttons (ten switches) | Off | No |
 | Shorts | Skip live Shorts | Off | No |
+| Shorts | Hide posts in Shorts (`hide_shorts_posts`) | Off | No |
 | About | Check for updates (`update_check`) | On | No |
 | Statistics | Local counters: totals per type (`stats_t…`), seven day buckets (`stats_k0`–`stats_k6` day, `stats_d0`–`stats_d6` count) and `stats_since`. **Reset** clears only these keys | Empty until the first removal | No |
 

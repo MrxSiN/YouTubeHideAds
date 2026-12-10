@@ -1,3 +1,54 @@
+# YouTube Hide Ads v1.5.0
+
+## What's new since 1.4.4
+
+- **Hide posts in Shorts.** A new switch on the Shorts page (off by default) removes community posts, such as `1/10`
+  photo carousels, from the Shorts player.
+- **Home feed.** **Hide posts** also removes swipeable photo carousel posts.
+- **Fullscreen.** The empty shopping shelf box is hidden, and captions no longer leave room for it.
+- **Gestures.** The brightness and volume indicators sit where they would on a 16:9 screen, clear of punch-hole
+  cameras on taller phones.
+- **Compatibility & diagnostics.** Working features read **OK**; a hook that was not seen reads **Not detected**.
+  Settings entry and Background playback no longer show as missing while they work.
+- **Translations.** Settings, player and caption options, statistics, downloads, update prompts, SponsorBlock
+  messages and YouTube Music controls are now translated into all nine languages.
+- **Faster.** Feed updates, the Shorts post check and swipe indicator updates do less work per call.
+
+### Known issues
+
+- Hide posts in Shorts recognizes a post by the community post ID YouTube puts in it; if YouTube changes that, posts
+  show again and nothing else is affected.
+- On YouTube 21.49 the Premium offer view no longer exists, so Compatibility & diagnostics shows Premium promotions
+  as Not detected.
+- SponsorBlock, Return YouTube Dislike and DeArrow are YouTube only.
+- Free Download Manager saves downloads from **Download with another app** as `untitled.mp4`.
+- AdGuard and similar apps with a system HTTPS certificate stop SponsorBlock, dislikes, Audio/Video search and the
+  update check from connecting. [Details](README.md#sponsorblock-or-update-check-never-connects).
+
+### Verified
+
+Pixel 8 Pro (development device) with YouTube 21.47.483 and Pixel 11 Pro (release validation device) with YouTube
+21.49.127, Android 17, Vector: startup checks, Home post filtering, Hide posts in Shorts on and off, the 16:9 swipe
+indicators, and the diagnostics page. [Release checks](evidence/release_1_5_0_20261210/README.md) ·
+[Shorts posts](evidence/shorts_posts_20261210/README.md) · [optimization](evidence/optimize_20261210/README.md).
+
+Other app versions, devices and 32-bit/x86 ABIs are not certified. The APK is arm64-v8a only.
+
+### Version metadata
+
+- Version name: `1.5.0`
+- Android version code: `170`
+- Package: `io.github.mrxsin.youtubehideads`
+- Git tag: `v1.5.0`
+- APK filename: `YouTubeHideAds-v1.5.0.apk`
+- APK SHA-256: `36c7065c2be2362b1531e307235b3ed53bfdba19ef0dc76a33248c45a724411e`
+- Signing certificate SHA-256: `1218cf622afdf8ecec0d46b7a13b6377013d865ec7dc86303098a27a065e4c0f`
+
+### Installing
+
+Install the APK over 1.4.1 or newer; settings are kept in each app's data. Coming from 1.4.0 or older, uninstall
+first (the signing key changed in 1.4.1), install, then enable the module again for YouTube and YouTube Music.
+
 # YouTube Hide Ads v1.4.4
 
 ## What's new since 1.4.3
