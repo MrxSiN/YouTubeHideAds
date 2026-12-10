@@ -1,5 +1,10 @@
-Current canonical source is release **1.4.4/code 169** (store SHA-256
-`3d565983a9c3e956b6b035086cec77b6fd4cc6b1cd8a65d43c4dcef32ca9001d`): the settings, statistics and downloads changes
+Current canonical source is release **1.4.4/code 169** plus the
+[landscape shopping shelf fix](transactions/landscape-commission-20261207/README.md) and the
+[caption placement fix](transactions/landscape-caption-insets-20261208/README.md)
+(store SHA-256 `c5ad35fb57841a683593dbf32d792c9eb91318302849d87de2e19b8ff6c1a31b`).
+
+The published release **1.4.4/code 169** (store SHA-256
+`3d565983a9c3e956b6b035086cec77b6fd4cc6b1cd8a65d43c4dcef32ca9001d`) includes the settings, statistics and downloads changes
 below with 1.4.4 version strings. [Version transactions](transactions/release-1.4.4/README.md).
 
 Previously the canonical source was release 1.4.3 plus the [settings hub, local statistics, download quality picker and issue #24 fix](transactions/settings-downloads-20261206/README.md) (store SHA-256

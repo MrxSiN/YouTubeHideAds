@@ -1,0 +1,115 @@
+R 022df0a91bd774b1245046f3459d548b9df951290316ee2a07c952bb08557f6e
+F636
+define @watch_activity
+(T0)->()
+B0(P0:T0)
+N0 call.foreign entity=a03356a1c829ac64e3daf3b662a0ef8441759fff5ec7cb72f406af06cfc837cd -> T1
+N1 call.foreign entity=ddacb5aa88ff4d5c7cf50505647d5eaf4bbd86d38cf9de64b96344fa48f1853a N0 -> T2
+N2 call.foreign entity=ea11270c17ddf7da3d164aa20117739d8c1211a897b6f6f57a1c317263e94197 -> T1
+N3 call.foreign entity=ddacb5aa88ff4d5c7cf50505647d5eaf4bbd86d38cf9de64b96344fa48f1853a N2 -> T2
+N4 constant 0 -> T3
+br B1(P0,N4)
+B1(P1:T0,P2:T3)
+N5 call.foreign entity=0b66c4f5c7680c8f87c262b8041f77059e6aa2046d186e2e23d3104979ef9628 P1 -> T4
+N6 call.foreign entity=3544ebdbbf104b2fff628c30edc3a631e8a6fee4d51cabeec2eb1ecd77ca25a4 N1 N5 -> T5
+cbr N6 B2() B3()
+B2()
+N7 call.foreign entity=0b66c4f5c7680c8f87c262b8041f77059e6aa2046d186e2e23d3104979ef9628 P1 -> T4
+N8 call.foreign entity=989b82d53de0b6177e27abee5b28fadaaff6a7a4e4298f6bb0460cd0f457e12f N7 -> T6
+N9 call.foreign entity=17f56ce0c40aa6d87fc2157f515ff7af32a8b2c59f1b9b2197c5290ff49c2f7b -> T7
+N10 constant 1 -> T3
+N11 call.foreign entity=e60fa7b08cca3873e99dbfe879d6af2dceda0b4b040c2bbc1a46bd2e3061ee16 N9 N10 -> T4
+N12 call.foreign entity=16dabc533b5186b9b0359bb8838657c8790c333d558be9939685f50b9fe7f4ae N11 -> T8
+N13 call.foreign entity=16eb2b25c590a5520cd57df40816ce7dbe000b40d0f3e357e9fe7b7442cbea9b N8 -> T4
+N14 call.foreign entity=6dbf8985a6e6133a958ab2cf1aca500ccb53008716c0db2d45e10117a586dd45 N12 N13
+N15 call.direct entity=F302 -> T5
+cbr N15 B6() B5()
+B3()
+N16 call.foreign entity=0b66c4f5c7680c8f87c262b8041f77059e6aa2046d186e2e23d3104979ef9628 P1 -> T4
+N17 call.foreign entity=3544ebdbbf104b2fff628c30edc3a631e8a6fee4d51cabeec2eb1ecd77ca25a4 N3 N16 -> T5
+N18 constant 8 -> T3
+N19 int.compare P2 N18 -> T5 [3]
+N20 bit.and N17 N19 -> T5
+cbr N20 B4() B5()
+B4()
+N21 call.foreign entity=f1e80c0cfd74c2479ff55b6ba254f134208ffe88ab2394f319665d7fcab1297e P1 -> T9
+N22 call.foreign entity=8b96bce18d9ce8cdbe2096b6054911d896933b2900180898d75cde19baa428f1 N21 -> T0
+N23 call.foreign entity=0b66c4f5c7680c8f87c262b8041f77059e6aa2046d186e2e23d3104979ef9628 N22 -> T4
+N24 call.foreign entity=92286b7703bbf8a794e4c2874a171380f2ce9c9972e63ff3026c819f25c3cda4 N23 -> T5
+N25 constant 1 -> T3
+N26 add.wrap P2 N25 -> T3
+cbr N24 B1(N22,N26) B5()
+B5()
+ret
+B6()
+N27 call.foreign entity=be08cab0e2209436664a8ef5a8c222bc5ff9da8ab520dd81a30c27bc11ed47ca N7 -> T10
+N28 call.direct entity=F861 N27
+ret
+T0 form2 398a22175eda65762cc801dcbe146f316fd6360c08c899b6bc260e49c290887a
+T1 form2 dc505a06f2802d6ec42fa8c159f8c828345ce2cb62acdb6cf0864f34809f2777
+T2 form2 5d9caf64090e36fc57200645d8102c810685f8fdf27fbe7836a0020621c011d1
+T3 bits32
+T4 form2 aa2c05c07379e5eb8672fd2c37d668bbfd46872b56fb6327c63fba8ad11fe127
+T5 bits1
+T6 form2 8f9ce933c2d17fd3400e4ba25c06b539adb269435fcbe8f85003520428d79b43
+T7 form2 aaa90629e1990fec87d368cf7a285791380d040df80e4181ee3164a1f7985b73
+T8 form2 42bc64e957992e1208ad3bdcdddb4bfd033f186e6181864838cdee2e8e2deeea
+T9 form2 706d413af27437656b1dd3aa2f8f4a764e15eaed77578652948d2cc81c80a13b
+T10 form2 57622f832ac7fcd3b8437e6bfdaa3800b97e4a8b712330a55285f8be6ecf7a44
+end
+define @watch_layout_listener
+(T0)->()
+B0(P0:T0)
+N0 call.foreign entity=efd987940f86ac06de276b2177b97a50bbe3520c067d783ca246b71161599694 P0 -> T1
+N1 call.foreign entity=9f81569e5398d3350d965bbb22ab1910b41ac26a31c341b95813a695c1527b9a N0 -> T2
+N2 call.foreign entity=f78de4ddc377103d6501998d738412d23e31a2ce0ce7dd8ef6e80fa556fae50a N1 -> T3
+N3 call.foreign entity=08def97bf5a4900c9b5257a5b778f1a742448fe44ebd731b9597714128647b94 -> T4
+N4 call.foreign entity=16eb2b25c590a5520cd57df40816ce7dbe000b40d0f3e357e9fe7b7442cbea9b N3 -> T3
+N5 call.foreign entity=92286b7703bbf8a794e4c2874a171380f2ce9c9972e63ff3026c819f25c3cda4 N4 -> T5
+cbr N5 B1() B5()
+B1()
+N6 call.foreign entity=702aa01ca4ef2d6ff673f662cde5fe65a28b052f33ee16685ea404f4f057e1a9 N3 -> T3
+N7 call.foreign entity=b0c54a6d6a051a6360e2965043bb6af5905e1bc615606b556a81b2b750be3d21 N6 N2 -> T5
+cbr N7 B7() B2()
+B2()
+N8 call.foreign entity=f43d24bc6fbacca4604d5c2cff376fb48c98147046300bc7fca83e3459f88f8e N6 -> T5
+cbr N8 B3() B5()
+B3()
+N9 call.foreign entity=983fffb4c7a7fb3388ebc785361cfa8537912f224e5690442ba2d72672ceb2aa N6 -> T2
+N10 call.foreign entity=33e526126ed066a11fb1887dd377f74d9b8b65cfef3f7e2f9f540c4d7e0355fb N9 -> T6
+N11 call.foreign entity=2c45bbb84e38753239e0881f4757badae1b44dc222c4de56e5dd0982b77403b2 N10 -> T5
+N12 call.foreign entity=4480a7492950e53f8d606ee8a6c8b022e700da21f681d23c4868c3e7f1a4a61d -> T7
+N13 call.foreign entity=517e592598b28a99201bd4b81080b4783ebc7d62c21bb765614082f57b5e8791 N12 -> T3
+N14 call.foreign entity=92286b7703bbf8a794e4c2874a171380f2ce9c9972e63ff3026c819f25c3cda4 N13 -> T5
+N15 bit.and N11 N14 -> T5
+cbr N15 B4() B5()
+B4()
+N16 call.foreign entity=921d6a217e5a082572ddf69448fb64b20cca803a2b33c22ba712076b02a6b091 N10 N12
+br B5()
+B5()
+N17 call.foreign entity=33e526126ed066a11fb1887dd377f74d9b8b65cfef3f7e2f9f540c4d7e0355fb N1 -> T6
+N18 call.foreign entity=2c45bbb84e38753239e0881f4757badae1b44dc222c4de56e5dd0982b77403b2 N17 -> T5
+cbr N18 B6() B7()
+B6()
+N19 function.address entity=F324 -> T7
+N20 call.foreign entity=6c4955bcb0be6d1c0427a2058a8228faccf854aff14f9ea5c7d620bfbb576643 N17 N19
+N21 call.foreign entity=ef459972e347d3c4f1a460a9a75e7fb161122ae90ab9a287de5d8c58e8c8e5d0 N19
+N22 call.foreign entity=989b82d53de0b6177e27abee5b28fadaaff6a7a4e4298f6bb0460cd0f457e12f N2 -> T4
+N23 call.foreign entity=2b720c3e274c0bd5c7c13279f5cc217c8d9fe98833251908d3d33f4ae7b6c4fa N22
+N24 call.foreign entity=54135c80be3ae7929d4524c2ce8c8902d374f17fa0425b5c8baf4adc94ad2062 -> T3
+N25 call.foreign entity=989b82d53de0b6177e27abee5b28fadaaff6a7a4e4298f6bb0460cd0f457e12f N24 -> T4
+N26 call.foreign entity=6745891b2f280d11e10205dad7d18848f457aa61a06b124747758d06bf05a3e0 N25
+br B7()
+B7()
+ret
+T0 form2 57622f832ac7fcd3b8437e6bfdaa3800b97e4a8b712330a55285f8be6ecf7a44
+T1 form2 e7bc67c674b8ee306ee0b82b0b39594559f16f4664cf47c56499b3210c1aece8
+T2 form2 8cf05c1ee2489e465ea16fb2b3f806510ec31613e4e75059b0fbaa03433ed39e
+T3 form2 aa2c05c07379e5eb8672fd2c37d668bbfd46872b56fb6327c63fba8ad11fe127
+T4 form2 8f9ce933c2d17fd3400e4ba25c06b539adb269435fcbe8f85003520428d79b43
+T5 bits1
+T6 form2 0f65c4cbe701d6de8e96309dc19d7462018d7656c12c4ccf7424a2709292c8af
+T7 form2 10a366a53f918badfdcd81f2ff7e89dd564ca2cca3a2b33d4054e74e5d6cdbf3
+end
+replace F636 @watch_activity
+replace F861 @watch_layout_listener
