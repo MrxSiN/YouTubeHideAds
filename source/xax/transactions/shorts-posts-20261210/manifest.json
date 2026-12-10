@@ -23,7 +23,7 @@
     },
     {
       "transaction": "02-background-event.batch",
-      "sha256": "7dddeb5995d231fafef925dc0717f4779435f6b372f8f4197a33462c3265e62d",
+      "sha256": "09e20b46e3540ec35398e8dd2b93135cd44456c25c34d50f782d5f4b0c0625b2",
       "input_root": "6892e215cb6de2e47ae74bd4d78f0c7863d33c60a620f3a82445a99891e4ffb2",
       "output_root": "37716361d74aeda6404ada7afcdb3e21f571aedec7adcee66d2170231adc400e",
       "output_sha256": "a901192b820da905555b5a1c00fc193f6bbd88e3e0ae10f5c2f828d723d89bf8",

@@ -57,7 +57,7 @@ N46 call.foreign entity=52c604c73dc38b83a02aa67f1fba9aaeab4bc55a8ee3938327259e94
 N47 call.foreign entity=ab1fc7bb55c585d8013a59f79330519cbda8e43da3fdd3422a92d492ae91d669 -> T4
 N48 call.foreign entity=646edc5f394799274adb1fadb89956efdd204488e598f248f2c3419e6e3eabc4 -> T4
 N49 call.foreign entity=0907b1e9fa233a98c8519c6f4f71b99aeb46cb8449b1db0a7a3fc9a127b4809b N47 N48 -> T5
-N50 call.direct entity=F595 N48
+N50 call.direct entity=F595 N48
 ret
 B3()
 ret
@@ -74,4 +74,4 @@ T9 bits1
 T10 form2 aa2c05c07379e5eb8672fd2c37d668bbfd46872b56fb6327c63fba8ad11fe127
 T11 form2 20cce57657ab4086b3803ca35bcef004e99410ad05a2fd2dd15ac6938af7842c
 end
-replace F313 @observer_install
+replace F313 @observer_install
