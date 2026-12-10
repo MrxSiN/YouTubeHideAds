@@ -1,5 +1,11 @@
 # Feature coverage
 
+The development build after 1.4.4 adds **Hide posts in Shorts** (Shorts page, off by default), places the swipe
+indicators as on a 16:9 screen, reports **OK** / **Not detected** on Compatibility & diagnostics, and optimizes the
+post filters and swipe indicator updates. Tested on the Pixel 8 Pro (YouTube 21.47.483) and the Pixel 11 Pro
+(YouTube 21.49.127); YouTube Music was not run. [Shorts posts evidence](../evidence/shorts_posts_20261210/README.md) ·
+[optimization evidence](../evidence/optimize_20261210/README.md).
+
 Release **1.4.4** (versionCode 169) adds YouTube's settings hub with a page per section, a local
 Statistics page with Reset, a download quality sheet (**Save to phone** with parallel ranged fetches and a
 `MediaMuxer` mux into `Download/YouTube`; **Download with another app** with the HLS playlist and the title,
@@ -77,6 +83,7 @@ Evidence below retains the build on which each behavior was exercised;
 | Force original audio | Typed multi-language original selection; native Hindi when off / English original when on; video advances |
 | Fullscreen controls | Brightness/media volume, restoration, disabled toggles and native tap/hold tested; the build 132 side pill HUD was rendered through a development probe, a real finger swipe was not captured. Build 156: an `adb` drag on fullscreen live chat scrolls the chat and starts no swipe, a drag on the video still sets volume ([#6](https://github.com/MrxSiN/YouTubeHideAds/issues/6)). Build 157 rebuild: while the end-of-video More videos sheet is shown, left and right drags log no swipe; before opening it and after closing it, swipes work again |
 | Shorts components | Ten switches on the shared component hook; like, comments, share and remix observed hidden on the phone; others fixture/path based |
+| Hide posts in Shorts | Posts arrive as ReelWatchEndpoint entries whose params hold a `Ugkx` community post ID; on: 40 Shorts with no post on each phone, off: posts return. Relies on that ID staying in the endpoint params. |
 | Skip live Shorts | Build 156 keys on the player's live playbackType (9) once per playback and advances the pager with a synthetic drag through AND3; an inverted probe skipped every Short and the next one played. The earlier component-name trigger never fired on 21.45. No real live Short encountered |
 | Remember live stream position | Build 156: saved every 5 s, restored after force-stop and reopen (a 24 s rewind restored within 3 s) on a 24/7 stream; a stream that ends and non-24/7 streams untested |
 | Settings page, build 157 | One page with sections and inline rows; the Player, Feed and About rows rendered and saved on the phone. New strings are English only ([checks](../evidence/release_1_3_0_20261114/README.md)) |

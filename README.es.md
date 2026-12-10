@@ -22,9 +22,9 @@
 - **Anuncios eliminados antes de que se muestren:** anuncios de vídeos y Shorts, anuncios del feed y de la búsqueda, promociones de Premium y a pantalla completa. Sin huecos en blanco.
 - **SponsorBlock integrado**, con segmentos de colores en la barra de progreso y un botón en el reproductor para saltar a mano, votar y enviar segmentos.
 - **Reproductor:** velocidad y calidad por defecto, idiomas de subtítulos preferidos, reproducción en segundo plano, audio original, recordar la posición en directo, tocar para avanzar, bucle, un botón de velocidad y el recuento de Return YouTube Dislike.
-- **Gestos:** desliza para el brillo a la izquierda y para el volumen a la derecha en pantalla completa, nunca sobre el chat en directo, los paneles ni la hoja Más vídeos.
+- **Gestos:** desliza para el brillo a la izquierda y para el volumen a la derecha en pantalla completa, nunca sobre el chat en directo, los paneles ni la hoja Más vídeos. Los indicadores se colocan como en una pantalla 16:9, lejos de la cámara perforada.
 - **Feed:** oculta los estantes de Shorts, publicaciones, vistas previas, Playables y canales de IA, lista negra de canales y palabras clave, y miniaturas de DeArrow.
-- **Shorts:** oculta botones y paneles concretos, y salta los Shorts en directo.
+- **Shorts:** oculta botones y paneles concretos, oculta las publicaciones de la comunidad en el reproductor de Shorts y salta los Shorts en directo.
 - **Ajustes al estilo de YouTube** en **Tú → Configuración → YouTube Hide Ads**, en el idioma de YouTube (10 idiomas): el mismo aspecto que los ajustes de YouTube, con una página por sección.
 - **Estadísticas:** un panel local de los anuncios eliminados (últimos 7 días, por tipo) y del tiempo ahorrado con SponsorBlock. Sin cuenta, historial, IDs de vídeo ni red.
 - **Descargas:** elige una calidad (hasta 4K) y guarda directamente en `Download/YouTube`, o pásalo con sonido a un gestor de descargas como 1DM. Consulta [descargas](docs/DOWNLOADS.md).
@@ -54,7 +54,7 @@ Requiere Android 9 o posterior en arm64, y root para el framework. El módulo en
 | 21.43.523 | 1.2.0 | ✅ Funciona |
 | 21.42.243 | 1.1.0 | ✅ Funciona |
 
-Probado en un Pixel 8 Pro con Android 17 y Vector 2.2. YouTube cambia el nombre de sus clases internas en la mayoría de las
+Probado en un Pixel 8 Pro con Android 17 y Vector 2.2. La compilación de desarrollo posterior a 1.4.4 también se comprobó en un Pixel 11 Pro con YouTube 21.49.127, que ya no tiene la vista de oferta de Premium. YouTube cambia el nombre de sus clases internas en la mayoría de las
 actualizaciones. El módulo vuelve a encontrar sus objetivos por su estructura y desactiva una función en lugar de adivinar
 cuando no puede. Historial: [registro de cambios](CHANGELOG.md) · detalles: [compatibilidad](docs/COMPATIBILITY.md).
 

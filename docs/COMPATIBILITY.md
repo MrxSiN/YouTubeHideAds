@@ -1,5 +1,20 @@
 # Tested compatibility
 
+YouTube **21.49.127** (2026-12-10, Pixel 11 Pro, Android 17, Vector, development build 1.4.4/169 with the feed post
+and shopping shelf fixes): every startup hook installs and every self-check passes except **Hide YouTube Premium
+offers**, which logs `Premium offer unresolved/ambiguous; left unchanged`. YouTube 21.49 removed both the class
+`CompactYpcOfferModuleView` and its layout `compact_ypc_offer_module`, so the view that switch collapsed no longer
+exists; the hook stays for 21.47 and older. Home feed, a watch page and Shorts logged video-ad suppression, feed
+component replacement, sponsored Shorts removal, the fullscreen promotion block, post filtering, background playback,
+SponsorBlock, captions, quality and original audio. EXECUTED by cold start and scripted navigation; ad-free screens
+checked by screenshot. Every other named class (`YouTubePlayerViewNotForReflection`, `SettingsActivity`,
+`UpbMessage.jniEncode`, `FullscreenEngagementPanelCoordinatorLayout`) is present in both 21.47.483 and 21.49.127.
+Downloads, Music and gestures were not exercised on 21.49.127: **NOT RUN**.
+
+The Compatibility & diagnostics page shows **OK** for a feature whose hook was seen at startup and **Not detected**
+otherwise; it no longer says a feature is unavailable on this YouTube version. On 21.49.127 only **Premium
+promotions** reads Not detected, because YouTube removed that view. [Transaction](../source/xax/transactions/shorts-posts-20261210/README.md).
+
 Releases **1.4.2**, **1.4.3** and **1.4.4** target YouTube **21.47.483** and Music **9.47.52** on the
 Pixel 8 Pro, Android 17 and Vector. 1.4.4 passed YouTube and Music startup on that phone ([release record](../evidence/release_1_4_4_20261207/README.md)).
 It is also installed on a Pixel 11 Pro (Android 17, Vector), but startup there was not checked because the module

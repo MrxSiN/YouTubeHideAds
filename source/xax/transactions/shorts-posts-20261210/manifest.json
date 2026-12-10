@@ -1,0 +1,45 @@
+{
+  "schema": "youtubehideads-native-transactions-v1",
+  "baseline_commit": "220719b",
+  "baseline_source_sha256": "e4a93a8b0ee37c7cdbac701a93c918b5d083096864ddba310c0982875feade40",
+  "baseline_root": "69c0f42dff65c8b57147e5113ea5c9327ff82d25d82e83a417c208954deb4632",
+  "toolchains": "../../../../toolchains.json",
+  "stages": [
+    {
+      "transaction": "00-shorts-posts-diagnostics.batch",
+      "sha256": "c71126d7dc21a12d70092e142e8eaf846125e28fcaa6ddc9efcc1a9c2ebcfafa",
+      "input_root": "69c0f42dff65c8b57147e5113ea5c9327ff82d25d82e83a417c208954deb4632",
+      "output_root": "4610a682508abce3377e057c0720fea4bd52f3f68d8beb21fbfc38966c46715c",
+      "output_sha256": "e1605426c2f6bd97e0c6417fccfa9d49cdef07b2f6640b42373c6aad4643623b",
+      "verification": "EXECUTED"
+    },
+    {
+      "transaction": "01-branding.batch",
+      "sha256": "9981d57b94e3d7eaa8797a3fc776b8da00f76bf8caa0c5041bdf7c6aaff8ab7d",
+      "input_root": "4610a682508abce3377e057c0720fea4bd52f3f68d8beb21fbfc38966c46715c",
+      "output_root": "6892e215cb6de2e47ae74bd4d78f0c7863d33c60a620f3a82445a99891e4ffb2",
+      "output_sha256": "6081dbbdfc3f28f30d965d1d31afc618e66ed0b6ef68c289b8dec9424d4ad7f7",
+      "verification": "EXECUTED"
+    },
+    {
+      "transaction": "02-background-event.batch",
+      "sha256": "7dddeb5995d231fafef925dc0717f4779435f6b372f8f4197a33462c3265e62d",
+      "input_root": "6892e215cb6de2e47ae74bd4d78f0c7863d33c60a620f3a82445a99891e4ffb2",
+      "output_root": "37716361d74aeda6404ada7afcdb3e21f571aedec7adcee66d2170231adc400e",
+      "output_sha256": "a901192b820da905555b5a1c00fc193f6bbd88e3e0ae10f5c2f828d723d89bf8",
+      "verification": "EXECUTED"
+    },
+    {
+      "transaction": "03-shorts-row-swipe-hud.batch",
+      "sha256": "ddae155c564a37e416534d4446a54edce4de80b69ad366a5baccaff317db2d6e",
+      "input_root": "37716361d74aeda6404ada7afcdb3e21f571aedec7adcee66d2170231adc400e",
+      "output_root": "056a73801d95133e9a05741756d269d149e86811353b3c583046949ad061cd83",
+      "output_sha256": "e902958987ac1ba4a134a17a267a01964388e949900538ab10f72b8c1183b069",
+      "verification": "EXECUTED"
+    }
+  ],
+  "final_root": "056a73801d95133e9a05741756d269d149e86811353b3c583046949ad061cd83",
+  "final_source_sha256": "e902958987ac1ba4a134a17a267a01964388e949900538ab10f72b8c1183b069",
+  "branding_blake3": "de9a924cd04880e497c11f387fccac557c78c8282a1ccc72894248a44c04a5d1",
+  "XAX_REQUIRE_NATIVE": "1"
+}

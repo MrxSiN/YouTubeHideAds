@@ -37,7 +37,7 @@
     <string name="s_channel_exclusions_c9776e">"Canais excluídos"</string>
     <string name="s_channel_exclusions_saved_dd55cc">"Canais excluídos salvos"</string>
     <string name="s_channel_ids_one_per_line_29c7a5">"IDs de canal, um por linha"</string>
-    <string name="s_check_compatibility_with_this_youtube_ve_a46644">"Verifique a compatibilidade com esta versão do YouTube"</string>
+    <string name="s_check_compatibility_with_this_youtube_ve_a46644">"Verifique quais recursos funcionam neste celular"</string>
     <string name="s_check_for_updated_community_data_7eea14">"Procurar dados atualizados da comunidade"</string>
     <string name="s_check_the_input_and_connection_existing_5df193">"). Verifique os dados e a conexão; uma importação inválida mantém as configurações atuais."</string>
     <string name="s_check_the_range_and_current_video_then_p_abad4c">"Verifique o intervalo e o vídeo atual e visualize o intervalo exato antes de enviar."</string>
@@ -51,7 +51,7 @@
     <string name="s_community_username_public_659e57">"Nome de usuário da comunidade (público)"</string>
     <string name="s_compatibility_diagnostics_4d736b">"Compatibilidade e diagnóstico"</string>
     <string name="s_compatibility_report_copied_c3ab88">"Relatório de compatibilidade copiado"</string>
-    <string name="s_compatible_65013e">"Compatível"</string>
+    <string name="s_compatible_65013e">"Funciona"</string>
     <string name="s_connection_error_notifications_ad685f">"Avisos de erro de conexão"</string>
     <string name="s_content_4f9be0">"Conteúdo"</string>
     <string name="s_copy_compatibility_report_c74699">"Copiar relatório de compatibilidade"</string>
@@ -69,7 +69,7 @@
     <string name="s_export_is_in_the_text_box_exports_includ_7447c8">"A exportação está na caixa de texto. Não compartilhe exportações que incluam um ID privado."</string>
     <string name="s_export_settings_private_id_excluded_1b5779">"Exportar configurações (sem ID privado)"</string>
     <string name="s_failed_524a7d">" com falha"</string>
-    <string name="s_feature_compatibility_041762">"Compatibilidade de recursos"</string>
+    <string name="s_feature_compatibility_041762">"Status dos recursos"</string>
     <string name="s_feed_33398d">" · Feed "</string>
     <string name="s_feed_and_search_ads_8fae09">"Anúncios do feed e da pesquisa"</string>
     <string name="s_feed_ff1928">"Feed"</string>
@@ -115,7 +115,7 @@
     <string name="s_module_b8ff02">"Módulo"</string>
     <string name="s_move_past_live_streams_in_the_shorts_fee_a467ea">"Pula as transmissões ao vivo no feed de Shorts."</string>
     <string name="s_non_music_segments_43e8e3">"Segmentos sem música"</string>
-    <string name="s_not_available_on_this_youtube_version_d9649f">"Indisponível nesta versão do YouTube"</string>
+    <string name="s_not_available_on_this_youtube_version_d9649f">"Não detectado"</string>
     <string name="s_notices_reporting_and_private_identity_d2596d">"Avisos, relatórios e identidade privada"</string>
     <string name="s_opacity_c0e3fa">"Opacidade: "</string>
     <string name="s_opacity_f0fa69">"Opacidade"</string>
@@ -260,4 +260,6 @@
     <string name="s_white_preset_9791ab">"Predefinição branca"</string>
     <string name="s_yellow_preset_86c053">"Predefinição amarela"</string>
     <string name="s_youtubehideads_settings_40c1e2">"Configurações do YouTube Hide Ads"</string>
+    <string name="s_hide_posts_in_shorts_b7cf84">"Ocultar postagens nos Shorts"</string>
+    <string name="s_remove_community_posts_from_the_shorts_p_445bda">"Remove postagens da comunidade do player dos Shorts."</string>
 </resources>

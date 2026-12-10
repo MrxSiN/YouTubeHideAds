@@ -38,7 +38,7 @@
     <string name="s_channel_exclusions_c9776e">"Channel exclusions"</string>
     <string name="s_channel_exclusions_saved_dd55cc">"Channel exclusions saved"</string>
     <string name="s_channel_ids_one_per_line_29c7a5">"Channel IDs, one per line"</string>
-    <string name="s_check_compatibility_with_this_youtube_ve_a46644">"Check compatibility with this YouTube version"</string>
+    <string name="s_check_compatibility_with_this_youtube_ve_a46644">"Check which features work on this phone"</string>
     <string name="s_check_for_updated_community_data_7eea14">"Check for updated community data"</string>
     <string name="s_check_the_input_and_connection_existing_5df193">"). Check the input and connection; existing settings are kept on an invalid import."</string>
     <string name="s_check_the_range_and_current_video_then_p_abad4c">"Check the range and current video, then preview the exact range before submitting."</string>
@@ -52,7 +52,7 @@
     <string name="s_community_username_public_659e57">"Community username (public)"</string>
     <string name="s_compatibility_diagnostics_4d736b">"Compatibility &amp; diagnostics"</string>
     <string name="s_compatibility_report_copied_c3ab88">"Compatibility report copied"</string>
-    <string name="s_compatible_65013e">"Compatible"</string>
+    <string name="s_compatible_65013e">"OK"</string>
     <string name="s_connection_error_notifications_ad685f">"Connection error notifications"</string>
     <string name="s_content_4f9be0">"Content"</string>
     <string name="s_copy_compatibility_report_c74699">"Copy compatibility report"</string>
@@ -70,7 +70,7 @@
     <string name="s_export_is_in_the_text_box_exports_includ_7447c8">"Export is in the text box. Exports including a private ID must not be shared."</string>
     <string name="s_export_settings_private_id_excluded_1b5779">"Export settings (private ID excluded)"</string>
     <string name="s_failed_524a7d">" failed"</string>
-    <string name="s_feature_compatibility_041762">"Feature compatibility"</string>
+    <string name="s_feature_compatibility_041762">"Feature status"</string>
     <string name="s_feed_33398d">" · Feed "</string>
     <string name="s_feed_and_search_ads_8fae09">"Feed and search ads"</string>
     <string name="s_feed_ff1928">"Feed"</string>
@@ -116,7 +116,7 @@
     <string name="s_module_b8ff02">"Module"</string>
     <string name="s_move_past_live_streams_in_the_shorts_fee_a467ea">"Move past live streams in the Shorts feed."</string>
     <string name="s_non_music_segments_43e8e3">"Non-music segments"</string>
-    <string name="s_not_available_on_this_youtube_version_d9649f">"Not available on this YouTube version"</string>
+    <string name="s_not_available_on_this_youtube_version_d9649f">"Not detected"</string>
     <string name="s_notices_reporting_and_private_identity_d2596d">"Notices, reporting and private identity"</string>
     <string name="s_opacity_c0e3fa">"Opacity: "</string>
     <string name="s_opacity_f0fa69">"Opacity"</string>
@@ -265,4 +265,6 @@
     <string name="music_video_summary">Remove ads between songs and videos</string>
     <string name="music_premium_summary">Hide Premium promotions, welcome offers, Get Music Premium entries and the Upgrade tab. Restart Music after changing.</string>
     <string name="music_general_summary">Remove recognized sponsored music cards and ad carousels</string>
+    <string name="s_hide_posts_in_shorts_b7cf84">"Hide posts in Shorts"</string>
+    <string name="s_remove_community_posts_from_the_shorts_p_445bda">"Remove community posts from the Shorts player."</string>
 </resources>

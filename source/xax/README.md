@@ -1,4 +1,10 @@
-Current canonical source adds the [Home feed photo carousel fix](transactions/feed-photo-posts-20261208/README.md)
+Current canonical source adds the [hot-path optimization of the changes since 1.4.4](transactions/optimize-20261210/README.md)
+(store SHA-256 `6998346206e181ec2479a1e23da74ce966523f033696edd2588e19dd97d834fa`).
+
+Before it, the canonical source added [Hide posts in Shorts, the diagnostics status wording and 16:9 swipe indicators](transactions/shorts-posts-20261210/README.md)
+(store SHA-256 `e902958987ac1ba4a134a17a267a01964388e949900538ab10f72b8c1183b069`).
+
+Before it, the canonical source added the [Home feed photo carousel fix](transactions/feed-photo-posts-20261208/README.md)
 to the build below (store SHA-256 `e4a93a8b0ee37c7cdbac701a93c918b5d083096864ddba310c0982875feade40`).
 
 The previous canonical source is release **1.4.4/code 169** plus the

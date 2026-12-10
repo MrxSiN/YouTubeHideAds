@@ -1,0 +1,55 @@
+Playables self-check (16 cases)=true
+Playables complete self-check (24 cases)=true
+Player swipe self-check (28 cases)=true
+Feed content self-check (72 cases)=true
+Downloads protocol self-check passed (12 cases)
+Downloads command hook installed
+Downloads offlineability hook installed
+Downloads host protobuf parser resolved
+Downloads offline response hook installed
+Music download current-track hook installed
+Downloads policy refresh hooks installed
+Downloads plain-stream request hook installed
+Downloads activity command router installed
+Downloads quality limit hook installed
+YouTube Premium header hook installed
+SponsorBlock seekbar constructor candidates=1
+SponsorBlock seekbar draw candidates=1
+SponsorBlock seekbar rectangle candidates=1
+SponsorBlock seekbar Canvas hook installed with typed rectangle
+Background playback player observer installed at startup
+Shopping shelf caption inset hook installed
+Ad policy self-check passed (70 cases)
+Video ad activation hook installed
+Player ad layout hook installed
+Ad component hook installed
+Premium offer unresolved/ambiguous; left unchanged
+Fullscreen dialog hook installed
+Typed engagement panel identifier resolved
+Engagement ad panel hook installed
+SponsorBlock self-check passed (277 cases)
+SponsorBlock network self-check (18 cases)=true
+SponsorBlock controls self-check (20 cases)=true
+SponsorBlock integration self-check (67 cases)=true
+SponsorBlock player hook installed
+Player seek source: SEEK_SOURCE_UNKNOWN
+Player video ID and seek bridge resolved
+Player duration and active-generation bridge resolved
+Shorts ad selection hook installed
+Ad hook discovery finished
+Shorts feed removal hooks installed (paired, insert, response, restore, seed)
+Playables typed element serializer resolved
+Feed post row filter installed
+Fullscreen swipe state hook installed; touch binds to the actual player Activity
+Feed context bindings resolved height=d touch=k
+AI/audio self-check (60 cases)=true
+Original audio hook installed: public final void atba.a(aqcz)
+Playback speed hook installed
+Captions hook installed: public final void atzn.p(asmf)
+Return YouTube Dislike ready
+Speed button hook installed
+Loop video hook installed
+Tap to seek hook installed
+Default video quality hooks installed
+DeArrow thumbnail hook installed
+Settings lifecycle hook installed

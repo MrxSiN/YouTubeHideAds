@@ -37,7 +37,7 @@
     <string name="s_channel_exclusions_c9776e">"除外するチャンネル"</string>
     <string name="s_channel_exclusions_saved_dd55cc">"除外するチャンネルを保存しました"</string>
     <string name="s_channel_ids_one_per_line_29c7a5">"チャンネル ID（1 行に 1 つ）"</string>
-    <string name="s_check_compatibility_with_this_youtube_ve_a46644">"この YouTube バージョンとの互換性を確認"</string>
+    <string name="s_check_compatibility_with_this_youtube_ve_a46644">"このスマートフォンで動作する機能を確認"</string>
     <string name="s_check_for_updated_community_data_7eea14">"最新のコミュニティ データを確認"</string>
     <string name="s_check_the_input_and_connection_existing_5df193">"）。入力内容と接続を確認してください。無効なインポートでは既存の設定が保持されます。"</string>
     <string name="s_check_the_range_and_current_video_then_p_abad4c">"範囲と現在の動画を確認し、送信前に正確な範囲をプレビューしてください。"</string>
@@ -51,7 +51,7 @@
     <string name="s_community_username_public_659e57">"コミュニティのユーザー名（公開）"</string>
     <string name="s_compatibility_diagnostics_4d736b">"互換性と診断"</string>
     <string name="s_compatibility_report_copied_c3ab88">"互換性レポートをコピーしました"</string>
-    <string name="s_compatible_65013e">"互換性あり"</string>
+    <string name="s_compatible_65013e">"動作中"</string>
     <string name="s_connection_error_notifications_ad685f">"接続エラーの通知"</string>
     <string name="s_content_4f9be0">"コンテンツ"</string>
     <string name="s_copy_compatibility_report_c74699">"互換性レポートをコピー"</string>
@@ -69,7 +69,7 @@
     <string name="s_export_is_in_the_text_box_exports_includ_7447c8">"エクスポートはテキスト ボックスにあります。プライベート ID を含むエクスポートは共有しないでください。"</string>
     <string name="s_export_settings_private_id_excluded_1b5779">"設定をエクスポート（プライベート ID を除く）"</string>
     <string name="s_failed_524a7d">" 件失敗"</string>
-    <string name="s_feature_compatibility_041762">"機能の互換性"</string>
+    <string name="s_feature_compatibility_041762">"機能の状態"</string>
     <string name="s_feed_33398d">" · フィード "</string>
     <string name="s_feed_and_search_ads_8fae09">"フィードと検索の広告"</string>
     <string name="s_feed_ff1928">"フィード"</string>
@@ -115,7 +115,7 @@
     <string name="s_module_b8ff02">"モジュール"</string>
     <string name="s_move_past_live_streams_in_the_shorts_fee_a467ea">"ショート フィードのライブ配信を飛ばします。"</string>
     <string name="s_non_music_segments_43e8e3">"音楽以外の部分"</string>
-    <string name="s_not_available_on_this_youtube_version_d9649f">"この YouTube バージョンでは利用できません"</string>
+    <string name="s_not_available_on_this_youtube_version_d9649f">"未検出"</string>
     <string name="s_notices_reporting_and_private_identity_d2596d">"通知、報告、プライベート ID"</string>
     <string name="s_opacity_c0e3fa">"不透明度: "</string>
     <string name="s_opacity_f0fa69">"不透明度"</string>
@@ -260,4 +260,6 @@
     <string name="s_white_preset_9791ab">"白のプリセット"</string>
     <string name="s_yellow_preset_86c053">"黄色のプリセット"</string>
     <string name="s_youtubehideads_settings_40c1e2">"YouTube Hide Ads の設定"</string>
+    <string name="s_hide_posts_in_shorts_b7cf84">"ショートの投稿を非表示"</string>
+    <string name="s_remove_community_posts_from_the_shorts_p_445bda">"ショートのプレーヤーからコミュニティ投稿を削除します。"</string>
 </resources>

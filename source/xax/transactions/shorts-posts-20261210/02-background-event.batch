@@ -1,0 +1,77 @@
+R 6892e215cb6de2e47ae74bd4d78f0c7863d33c60a620f3a82445a99891e4ffb2
+F313
+define @observer_install
+(T0,T1,T2)->()
+B0(P0:T0,P1:T1,P2:T2)
+N0 call.foreign entity=27fcb68e40934e4e2f9a67bd7d336049bbf336de0d0dfddd4a5de1eb41627ad2 -> T3
+N1 call.foreign entity=758e7576d2ab3e17245f24db89c4d3ed4c207b3636c01dbc399d4cb3c4b44eb5 -> T4
+N2 call.foreign entity=85edb268e80269e9fed321ecbd802ee70ca107b0a8d9ad6b37cd18654a6ffe55 -> T4
+N3 call.foreign entity=b55b6ef65c693d7528b503b5429b06de03ca4a4c1429fcd375bcbb206c4f429e -> T4
+N4 constant 3 -> T5
+N5 call.foreign entity=62c38f595a98e2b52c1871e9aa996abc8dfaf0b62a359c83f24763259b58fa16 N4 -> T6
+N6 constant 0 -> T5
+N7 call.foreign entity=66adca4005d1677659e7e162f7805933c24fa829eebb78c516477c462dcd3b94 N5 N6 N1
+N8 constant 1 -> T5
+N9 call.foreign entity=66adca4005d1677659e7e162f7805933c24fa829eebb78c516477c462dcd3b94 N5 N8 N2
+N10 constant 2 -> T5
+N11 call.foreign entity=66adca4005d1677659e7e162f7805933c24fa829eebb78c516477c462dcd3b94 N5 N10 N3
+N12 call.foreign entity=add973942e67aaac06509b00b1f7465123dc063d7ddf2ddf43aba5e183954b29 N0 N5 -> T3
+N13 call.foreign entity=7f7035384b3995052b672e136feb87daecd30d2c1f41bbfdff4de118c8e486da -> T7
+N14 call.foreign entity=df4a905fa0b161eac07cb908f000aec0172ef15817a5444309233855c79e01fb N13 N0 -> T7
+N15 call.direct entity=F294 P1 N13 -> T8
+N16 call.foreign entity=83e90e24cf15951fd12a1f512aa0ac40ac3dd14676d571eb5d53f1c95cf632bb N15 -> T5
+N17 constant 1 -> T5
+N18 int.compare N16 N17 -> T9 [1]
+cbr N18 B1() B3()
+B1()
+N19 constant 0 -> T5
+N20 call.foreign entity=6271f3253237b81ed8721e36928bea66710f5c88ef9d5586faa175a60ae6775a N15 N19 -> T10
+N21 call.foreign entity=c761a4451e37b7e7c1534e1b5bd30cd73f8c72ede0f17a605eae1cc75d26e15b N20 -> T4
+N22 call.direct entity=F529 N21 -> T4
+N23 call.foreign entity=27fcb68e40934e4e2f9a67bd7d336049bbf336de0d0dfddd4a5de1eb41627ad2 -> T3
+N24 call.foreign entity=68de99831d828c5b713269c6b81345fd47799874d9b016e4854409c2c5883307 -> T4
+N25 call.foreign entity=7b441ec1c1bc51a7c4f45420068040addf0240b01a3e5519eb03f1b789f97737 N23 N24 -> T3
+N26 call.foreign entity=d127136fad77e29b220140a5a1c86496c273f1259b45e544f9f1afd5cc444048 -> T4
+N27 call.foreign entity=5bde0e7ecd4d038f5f643dd2eaab7c13aa35917a7799b07dcd0fff8df2505095 N23 N26 -> T3
+N28 constant 1 -> T5
+N29 call.foreign entity=62c38f595a98e2b52c1871e9aa996abc8dfaf0b62a359c83f24763259b58fa16 N28 -> T6
+N30 constant 0 -> T5
+N31 call.foreign entity=66adca4005d1677659e7e162f7805933c24fa829eebb78c516477c462dcd3b94 N29 N30 N22
+N32 call.foreign entity=7f956f54bbb21f93203d41fd2815aefdcabcb19f9420a3fd2dd374cc7b0b711d N23 N29 -> T3
+N33 call.foreign entity=7f7035384b3995052b672e136feb87daecd30d2c1f41bbfdff4de118c8e486da -> T7
+N34 call.foreign entity=df4a905fa0b161eac07cb908f000aec0172ef15817a5444309233855c79e01fb N33 N23 -> T7
+N35 call.direct entity=F294 P1 N33 -> T8
+N36 call.foreign entity=83e90e24cf15951fd12a1f512aa0ac40ac3dd14676d571eb5d53f1c95cf632bb N35 -> T5
+N37 constant 1 -> T5
+N38 int.compare N36 N37 -> T9 [1]
+cbr N38 B2() B3()
+B2()
+N39 constant 0 -> T5
+N40 call.foreign entity=6271f3253237b81ed8721e36928bea66710f5c88ef9d5586faa175a60ae6775a N35 N39 -> T10
+N41 call.foreign entity=c761a4451e37b7e7c1534e1b5bd30cd73f8c72ede0f17a605eae1cc75d26e15b N40 -> T4
+N42 call.direct entity=F195 N41 P2 -> T11
+N43 constant 4 -> T5
+N44 call.direct entity=F610 P0 N42 N43
+N45 call.foreign entity=290a842a40fb4e3cc21c5316cb5b9f03ea18e72436822ad1daee498a67c1f005 N42 -> T10
+N46 call.foreign entity=52c604c73dc38b83a02aa67f1fba9aaeab4bc55a8ee3938327259e941d38acb9 N45
+N47 call.foreign entity=ab1fc7bb55c585d8013a59f79330519cbda8e43da3fdd3422a92d492ae91d669 -> T4
+N48 call.foreign entity=646edc5f394799274adb1fadb89956efdd204488e598f248f2c3419e6e3eabc4 -> T4
+N49 call.foreign entity=0907b1e9fa233a98c8519c6f4f71b99aeb46cb8449b1db0a7a3fc9a127b4809b N47 N48 -> T5
+N50 call.direct entity=F595 N48
+ret
+B3()
+ret
+T0 form2 99e56255a000766fcf07744a4cf4f4e24aea9eacc28cc75e89b777612fbcaa80
+T1 form2 aaa90629e1990fec87d368cf7a285791380d040df80e4181ee3164a1f7985b73
+T2 form2 2a21a849c41269863c6b507f63d6be4f1ed58e423cc21ea4083734572c3962e4
+T3 form2 4c157c294bfa4e4e3c1810657055ab7402b16cb7d3c961e50cc28d3a87910cb5
+T4 form2 dc505a06f2802d6ec42fa8c159f8c828345ce2cb62acdb6cf0864f34809f2777
+T5 bits32
+T6 form2 115977b5c4ebc81ad8739f2f911a1c1011fb6c0a7fc9e88c23ba846043e5dbeb
+T7 form2 acc13fc3493aaac7fc63e3fd8ba13ff9cbe3be1811cc32c18e7ef27730c7c7b1
+T8 form2 b4992ccb1717beff6ed98188524c216a9879e18c4ed7ed20563452a74b5cc1f0
+T9 bits1
+T10 form2 aa2c05c07379e5eb8672fd2c37d668bbfd46872b56fb6327c63fba8ad11fe127
+T11 form2 20cce57657ab4086b3803ca35bcef004e99410ad05a2fd2dd15ac6938af7842c
+end
+replace F313 @observer_install

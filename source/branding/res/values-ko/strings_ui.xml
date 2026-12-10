@@ -37,7 +37,7 @@
     <string name="s_channel_exclusions_c9776e">"제외할 채널"</string>
     <string name="s_channel_exclusions_saved_dd55cc">"제외할 채널을 저장했습니다"</string>
     <string name="s_channel_ids_one_per_line_29c7a5">"채널 ID, 한 줄에 하나씩"</string>
-    <string name="s_check_compatibility_with_this_youtube_ve_a46644">"이 YouTube 버전과의 호환성 확인"</string>
+    <string name="s_check_compatibility_with_this_youtube_ve_a46644">"이 휴대전화에서 작동하는 기능 확인"</string>
     <string name="s_check_for_updated_community_data_7eea14">"업데이트된 커뮤니티 데이터 확인"</string>
     <string name="s_check_the_input_and_connection_existing_5df193">"). 입력 내용과 연결을 확인하세요. 잘못된 가져오기에서는 기존 설정이 유지됩니다."</string>
     <string name="s_check_the_range_and_current_video_then_p_abad4c">"범위와 현재 동영상을 확인하고 제출 전에 정확한 범위를 미리 보세요."</string>
@@ -51,7 +51,7 @@
     <string name="s_community_username_public_659e57">"커뮤니티 사용자 이름(공개)"</string>
     <string name="s_compatibility_diagnostics_4d736b">"호환성 및 진단"</string>
     <string name="s_compatibility_report_copied_c3ab88">"호환성 보고서를 복사했습니다"</string>
-    <string name="s_compatible_65013e">"호환됨"</string>
+    <string name="s_compatible_65013e">"작동 중"</string>
     <string name="s_connection_error_notifications_ad685f">"연결 오류 알림"</string>
     <string name="s_content_4f9be0">"콘텐츠"</string>
     <string name="s_copy_compatibility_report_c74699">"호환성 보고서 복사"</string>
@@ -69,7 +69,7 @@
     <string name="s_export_is_in_the_text_box_exports_includ_7447c8">"내보낸 내용은 텍스트 상자에 있습니다. 비공개 ID가 포함된 내보내기는 공유하지 마세요."</string>
     <string name="s_export_settings_private_id_excluded_1b5779">"설정 내보내기(비공개 ID 제외)"</string>
     <string name="s_failed_524a7d">" 실패"</string>
-    <string name="s_feature_compatibility_041762">"기능 호환성"</string>
+    <string name="s_feature_compatibility_041762">"기능 상태"</string>
     <string name="s_feed_33398d">" · 피드 "</string>
     <string name="s_feed_and_search_ads_8fae09">"피드 및 검색 광고"</string>
     <string name="s_feed_ff1928">"피드"</string>
@@ -115,7 +115,7 @@
     <string name="s_module_b8ff02">"모듈"</string>
     <string name="s_move_past_live_streams_in_the_shorts_fee_a467ea">"Shorts 피드의 실시간 스트림을 건너뜁니다."</string>
     <string name="s_non_music_segments_43e8e3">"음악 외 구간"</string>
-    <string name="s_not_available_on_this_youtube_version_d9649f">"이 YouTube 버전에서는 사용할 수 없음"</string>
+    <string name="s_not_available_on_this_youtube_version_d9649f">"감지되지 않음"</string>
     <string name="s_notices_reporting_and_private_identity_d2596d">"알림, 보고 및 비공개 ID"</string>
     <string name="s_opacity_c0e3fa">"불투명도: "</string>
     <string name="s_opacity_f0fa69">"불투명도"</string>
@@ -260,4 +260,6 @@
     <string name="s_white_preset_9791ab">"흰색 프리셋"</string>
     <string name="s_yellow_preset_86c053">"노랑 프리셋"</string>
     <string name="s_youtubehideads_settings_40c1e2">"YouTube Hide Ads 설정"</string>
+    <string name="s_hide_posts_in_shorts_b7cf84">"Shorts에서 게시물 숨기기"</string>
+    <string name="s_remove_community_posts_from_the_shorts_p_445bda">"Shorts 플레이어에서 커뮤니티 게시물을 삭제합니다."</string>
 </resources>

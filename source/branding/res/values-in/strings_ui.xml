@@ -37,7 +37,7 @@
     <string name="s_channel_exclusions_c9776e">"Pengecualian channel"</string>
     <string name="s_channel_exclusions_saved_dd55cc">"Pengecualian channel disimpan"</string>
     <string name="s_channel_ids_one_per_line_29c7a5">"ID channel, satu per baris"</string>
-    <string name="s_check_compatibility_with_this_youtube_ve_a46644">"Periksa kompatibilitas dengan versi YouTube ini"</string>
+    <string name="s_check_compatibility_with_this_youtube_ve_a46644">"Periksa fitur yang berfungsi di ponsel ini"</string>
     <string name="s_check_for_updated_community_data_7eea14">"Periksa data komunitas terbaru"</string>
     <string name="s_check_the_input_and_connection_existing_5df193">"). Periksa input dan koneksi; setelan yang ada tetap dipertahankan jika impor tidak valid."</string>
     <string name="s_check_the_range_and_current_video_then_p_abad4c">"Periksa rentang dan video saat ini, lalu pratinjau rentang tepatnya sebelum mengirim."</string>
@@ -51,7 +51,7 @@
     <string name="s_community_username_public_659e57">"Nama pengguna komunitas (publik)"</string>
     <string name="s_compatibility_diagnostics_4d736b">"Kompatibilitas &amp; diagnostik"</string>
     <string name="s_compatibility_report_copied_c3ab88">"Laporan kompatibilitas disalin"</string>
-    <string name="s_compatible_65013e">"Kompatibel"</string>
+    <string name="s_compatible_65013e">"Berfungsi"</string>
     <string name="s_connection_error_notifications_ad685f">"Notifikasi kesalahan koneksi"</string>
     <string name="s_content_4f9be0">"Konten"</string>
     <string name="s_copy_compatibility_report_c74699">"Salin laporan kompatibilitas"</string>
@@ -69,7 +69,7 @@
     <string name="s_export_is_in_the_text_box_exports_includ_7447c8">"Ekspor ada di kotak teks. Ekspor yang berisi ID pribadi tidak boleh dibagikan."</string>
     <string name="s_export_settings_private_id_excluded_1b5779">"Ekspor setelan (tanpa ID pribadi)"</string>
     <string name="s_failed_524a7d">" gagal"</string>
-    <string name="s_feature_compatibility_041762">"Kompatibilitas fitur"</string>
+    <string name="s_feature_compatibility_041762">"Status fitur"</string>
     <string name="s_feed_33398d">" · Feed "</string>
     <string name="s_feed_and_search_ads_8fae09">"Iklan feed dan penelusuran"</string>
     <string name="s_feed_ff1928">"Feed"</string>
@@ -115,7 +115,7 @@
     <string name="s_module_b8ff02">"Modul"</string>
     <string name="s_move_past_live_streams_in_the_shorts_fee_a467ea">"Lewati siaran langsung di feed Shorts."</string>
     <string name="s_non_music_segments_43e8e3">"Segmen non-musik"</string>
-    <string name="s_not_available_on_this_youtube_version_d9649f">"Tidak tersedia di versi YouTube ini"</string>
+    <string name="s_not_available_on_this_youtube_version_d9649f">"Tidak terdeteksi"</string>
     <string name="s_notices_reporting_and_private_identity_d2596d">"Pemberitahuan, pelaporan, dan identitas pribadi"</string>
     <string name="s_opacity_c0e3fa">"Opasitas: "</string>
     <string name="s_opacity_f0fa69">"Opasitas"</string>
@@ -260,4 +260,6 @@
     <string name="s_white_preset_9791ab">"Preset putih"</string>
     <string name="s_yellow_preset_86c053">"Preset kuning"</string>
     <string name="s_youtubehideads_settings_40c1e2">"Setelan YouTube Hide Ads"</string>
+    <string name="s_hide_posts_in_shorts_b7cf84">"Sembunyikan postingan di Shorts"</string>
+    <string name="s_remove_community_posts_from_the_shorts_p_445bda">"Hapus postingan komunitas dari pemutar Shorts."</string>
 </resources>
