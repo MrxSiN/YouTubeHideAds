@@ -66,6 +66,15 @@
     "registered_stream_keys_maximum": 4096,
     "registered_stream_key": "SHA-256 of validated id, itag, expiry and signature; no URLs or signatures in logs"
   },
+  "picker": {
+    "fallback_trigger": "no usable choices from the VISIONOS response",
+    "fallback_client": {"name": "IOS", "client_id": 5, "version": "21.02.3", "requests": 1},
+    "fallback_response": {"playability_status": 0, "video_details_id": "must match the requested video ID"},
+    "fallback_credentials": "no account headers, cookies, visitor registration or content override flags",
+    "variant_fields": {"variant": 23, "audio_track": 28, "audio_track_id": 5, "dynamic_range_compression": 49},
+    "audio_variants": "accept original audio with track ID suffix .4 and no dynamic range compression field",
+    "existing_hls_manifest": "keep the primary response manifest when replacing the picker choices"
+  },
   "external": {
     "packages_in_order": ["com.junkfood.seal", "com.deniscerri.ytdl", "org.schabi.newpipe", "idm.internet.download.manager.plus", "idm.internet.download.manager", "idm.internet.download.manager.adm.lite"],
     "always_ask_preference": {"key": "external_downloads_chooser", "default": false},

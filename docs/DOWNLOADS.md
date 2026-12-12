@@ -49,10 +49,12 @@ after process termination.
 The module's player Download button (either mode) opens a quality sheet, styled like YouTube's own More menu. So does YouTube's own Download button
 when External downloads is on and a watch page is showing; elsewhere it keeps the external path.
 
-- **Choices.** The picker reads the video's adaptive formats once (one player request) and offers H.264 MP4 up to
+- **Choices.** The picker reads the video's adaptive formats and offers H.264 MP4 up to
   1080p and VP9 WebM above it, highest first. Each video choice is paired with the largest M4A or Opus track, and
-  "Audio only · M4A" is added last. Each line shows its size. Streams that need a cipher or carry a variant field
-  are skipped.
+  "Audio only · M4A" is added last. Each line shows its size. If the VISIONOS lookup yields no usable choices, the
+  picker tries a public iOS player request for the same video. For videos with multiple audio tracks, the picker
+  accepts the original track without dynamic range compression. Ciphered, DRM, expired and unsupported streams
+  are excluded.
 - **Save to phone.** The download runs on a background thread with notification progress. Video and audio are
   split into HTTP range requests of at most 10 MB (googlevideo throttles larger single requests), and four
   workers fetch them in parallel into app cache files. Each range has up to 4 tries, backing off 0.7 s × try, with

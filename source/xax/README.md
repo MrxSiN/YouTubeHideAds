@@ -1,4 +1,7 @@
-Current canonical source is release **1.5.0/code 170** (store SHA-256
+Current canonical source adds the [download picker stream fallback](transactions/download-picker-fallback-20261212/README.md)
+to release 1.5.0 (store SHA-256 `653f18f16ea387fa0b176e37a1dd2f9d22800eb5429b58457f0d98fc5b937992`).
+
+Release **1.5.0/code 170** (store SHA-256
 `0880f436cc0535ecdcffb50c4f6bb5d3e6afd413b6495df201a71d145506c7aa`): the optimization store below plus the
 localization of pull request #30, ported, and the version stages. [Transactions](transactions/release-1.5.0/README.md).
 
