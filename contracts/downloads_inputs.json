@@ -99,7 +99,17 @@
     "existing_hls_manifest": "keep the primary response manifest when replacing the picker choices",
     "music": {
       "default_choice": "Audio only M4A when available",
-      "external_audio_payload": "validated direct audio URL with the track title and .m4a filename",
+      "picker_fallback_trigger": "no usable choices or failed audio URL check in the VISIONOS response",
+      "audio_url_check": {
+        "method": "GET",
+        "range": "bytes=0-0",
+        "accepted_http_status": [200, 206],
+        "connect_timeout_ms": 2500,
+        "read_timeout_ms": 2500,
+        "redirects": false,
+        "caching": false
+      },
+      "external_audio_payload": "verified, unexpired direct audio URL with the track title and .m4a filename",
       "offline_fallback_trigger": "no usable current response or VISIONOS stream"
     }
   },

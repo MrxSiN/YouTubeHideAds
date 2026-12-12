@@ -4,19 +4,20 @@ Each host's settings have **In-app downloads**, **External downloads** and **Exp
 in YouTube on the Downloads page of the settings hub since 1.4.4). Both modes default off and use that host's own
 preferences. They are independent of Hide ads. If both are enabled, external downloads take priority.
 On a YouTube watch page, the module's Download button and YouTube's own Download action can open the
-[quality sheet](#quality-picker-and-save-to-phone). In Music, use **Download** in a song's menu or
-**Download current song** in the module's settings. A matched song menu action uses the selected song
+[quality sheet](#quality-picker-and-save-to-phone). In Music, use **Download** in a song's menu.
+A matched song menu action uses the selected song
 in either download mode. For the native Premium sheet command, the module reads the song ID from the
 open menu. Direct offline upsell endpoints can carry the song ID in their own parameters.
 
 Download labels and guidance use English fallbacks. Physical checks and untested cases are recorded in the dated
 evidence: [build 162](../evidence/downloads_20261117/README.md), [1DM and share sheet](../evidence/downloads_1dm_20261202/README.md),
 [quality sheet](../evidence/settings_downloads_20261206/README.md),
-[Music song menus](../evidence/music_menu_download_20261212/README.md).
+[Music song menus](../evidence/music_menu_download_20261212/README.md),
+[Music audio handoff](../evidence/music_download_transfers_20261213/README.md).
 
 Enable In-app downloads to save the current player item using the host's offline library and
-quality selection. YouTube has a download button beside its player controls. Both settings pages
-also have a current-item action. Music's matched native player download action uses the same path.
+quality selection. YouTube has a download button beside its player controls and a current-video
+action in settings. Music's matched native player download action uses the same path.
 Matched download actions with an unambiguous video or playlist ID are converted to native ADD
 commands. A matched Music song menu can route the download inside its serial command and preserve
 the menu close action. Removal, refresh, unrelated purchases and other command containers retain
@@ -71,8 +72,8 @@ when External downloads is on and a watch page is showing; elsewhere it keeps th
   22.1–23.0 s before. 2160p WebM (362 MB) took 67–71 s, against 66.6 s before, because there the network limits
   the download ([evidence](../evidence/settings_downloads_20261206/README.md)).
 - **Download in YouTube** (shown in in-app mode) adds the video or track to the current app's offline library.
-  If Music's existing player response and VISIONOS lookup cannot supply a usable stream, Music tries the public iOS
-  response for the same track.
+  If Music's current player response and VISIONOS lookup lack a usable stream, Music tries the public
+  iOS response for the same track.
 - **Download with another app** sends YouTube's HLS master playlist (`hlsManifestUrl`), not the watch-page link.
   The playlist lists every quality with its audio track, so download managers such as 1DM fetch and merge it into
   one file with sound; pick the quality in that app (1DM marks the merged entries *Experimental*). The first
@@ -84,13 +85,13 @@ when External downloads is on and a watch page is showing; elsewhere it keeps th
   intent, nor from the playlist link's path, and saves HLS downloads as `untitled.mp4`; use **Save to phone** for a
   titled file there.
 
-Music selects **Audio only · M4A** by default when that option is available. With this row selected,
-**Download with another app** can hand the validated audio stream directly to a download manager such as 1DM,
-with the track title and `.m4a` filename. A video selection can still use an available HLS playlist. When no
-matching media link can be handed off, a downloader can receive the canonical Music watch link.
+Music selects **Audio only · M4A** by default when that option is available. The picker checks the
+audio URL with a one-byte range request and tries the public iOS response if the first source fails
+the check. With the audio row selected, **Download with another app** sends a verified, unexpired
+audio URL to a download manager such as 1DM, with the track title and `.m4a` filename. The picker
+can still hand off an available HLS playlist or the canonical Music watch link.
 
-The sheet sends no account tokens or cookies. Download with another app hands over only the HLS playlist from
-YouTube's own player response.
+The sheet sends no account tokens or cookies.
 
 ## Architecture and bounds
 
@@ -105,9 +106,9 @@ while reopening the same validated video preserves it when the host reuses its p
 
 The host owns download scheduling, database state, playback and native quality selection. A
 bounded off-main response hook marks suitable public streams offline eligible and supplies the
-host's offline policy. Existing usable current-item streams are preferred. Otherwise, a public
-VISIONOS visitor registration and player request obtain direct streams without forwarding account
-headers or cookies. HTTPS requests reject redirects, use four-second connection/read timeouts,
+host's offline policy. Existing usable current-item streams are preferred. Public iOS and VISIONOS
+requests obtain direct streams without forwarding account headers or cookies. HTTPS player requests
+reject redirects, use four-second connection/read timeouts,
 an eight-second read deadline and a four-MiB body limit. Expired, ciphered, DRM and unsupported
 formats are rejected. The Cronet GET override applies only to eligible registered plain streams, including
 the iOS fallback when used by Music;

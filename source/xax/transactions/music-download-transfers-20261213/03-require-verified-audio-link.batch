@@ -1,0 +1,55 @@
+R f6c725185678d81b509bcbbd45092611fc7990954816ad1c35922205e86877bb
+F270
+define @verified_music_external_audio
+(T0,T1,T2,T3)->(T3)
+B0(P0:T0,P1:T1,P2:T2,P3:T3)
+cbr P0 B1() B5()
+B1()
+N0 constant 6 -> T2
+N1 call.foreign entity=e60fa7b08cca3873e99dbfe879d6af2dceda0b4b040c2bbc1a46bd2e3061ee16 P1 N0 -> T4
+N2 call.foreign entity=92286b7703bbf8a794e4c2874a171380f2ce9c9972e63ff3026c819f25c3cda4 N1 -> T0
+cbr N2 B2() B5()
+B2()
+N3 constant 4 -> T2
+N4 call.foreign entity=e60fa7b08cca3873e99dbfe879d6af2dceda0b4b040c2bbc1a46bd2e3061ee16 P1 N3 -> T4
+N5 call.foreign entity=e968bcbd0a19926b7af3440b2858b2adb2120cbe4336b6c6180781c148422246 N4 -> T5
+N6 call.direct entity=F777 N5 P2 -> T3
+N7 call.foreign entity=fda2a2aa73d5041d1c6c8156152c9c648f91dc52695135e9973feac79603b2b8 N6 -> T4
+N8 call.foreign entity=92286b7703bbf8a794e4c2874a171380f2ce9c9972e63ff3026c819f25c3cda4 N7 -> T0
+cbr N8 B3() B5()
+B3()
+N9 call.foreign entity=25f047d1528de3e186eaf6466fcebc0818aa5366b0b1bbb8dd148a29ed06c262 N6 -> T6
+N10 call.foreign entity=9f4b22502cdb88a62fdc06824c6859ee2e73a7355ee95d5922d40b2f958d1529 -> T3
+N11 call.foreign entity=1cba4b18f4766dd3c3ba718899ec1a6ffebadcfd3858445215c32a7486e2e319 N9 N10 -> T3
+N12 call.foreign entity=0202aebaf5fea2c6b1c255dc06fa02d1f28f654c56c5f9068426359172715361 -> T3
+N13 call.foreign entity=fda2a2aa73d5041d1c6c8156152c9c648f91dc52695135e9973feac79603b2b8 N11 -> T4
+N14 call.foreign entity=92286b7703bbf8a794e4c2874a171380f2ce9c9972e63ff3026c819f25c3cda4 N13 -> T0
+cbr N14 B7() B5()
+B4()
+N15 call.foreign entity=4f76fefecd0b87fdc477aec1f7c9bc120493c4243e20162cc4ce720fd04f0cf0 N11 -> T7
+N16 call.foreign entity=c196b3c0cf567b3ca2bc03b6ff108210e4358789f21dc262e4d858ba891a7c9e -> T7
+N17 constant 1000 -> T7
+N18 udiv N16 N17 -> T7
+N19 constant 60 -> T7
+N20 add.wrap N18 N19 -> T7
+N21 int.compare N20 N15 -> T0 [3]
+cbr N21 B6() B5()
+B5()
+ret P3
+B6()
+N22 call.foreign entity=ab295e40e891c360464dee2893d4f38308cf74bfadb8a2e4cfe8d5c8a7d6cbe7 -> T3
+N23 call.direct entity=F379 N22
+ret N6
+B7()
+N24 call.foreign entity=4d58c6e6848cb84dc21432394c2bcc1cada396117d7bbb84d3851f056fb49c8b N11 N12 -> T0
+cbr N24 B4() B5()
+T0 bits1
+T1 form2 aaa90629e1990fec87d368cf7a285791380d040df80e4181ee3164a1f7985b73
+T2 bits32
+T3 form2 dc505a06f2802d6ec42fa8c159f8c828345ce2cb62acdb6cf0864f34809f2777
+T4 form2 aa2c05c07379e5eb8672fd2c37d668bbfd46872b56fb6327c63fba8ad11fe127
+T5 form2 96fa35037260ad589737cc8443015e0d267f064dbf5582b9d58bc7350382e4ec
+T6 form2 1751f45983c9af0775393c1a6276ebf228de504ad514046562f26f5bd912f26c
+T7 bits64
+end
+replace F270 @verified_music_external_audio

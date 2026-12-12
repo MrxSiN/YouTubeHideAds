@@ -1,4 +1,7 @@
-Current canonical source adds the [Music song menu download fix](transactions/music-menu-download-20261212/README.md)
+Current canonical source adds [Music audio link checks and settings cleanup](transactions/music-download-transfers-20261213/README.md)
+(store SHA-256 `247396c85ee5917b93c2b249ef5c7d0e68720eb6194c99fd27101baf588fc848`).
+
+The preceding change adds the [Music song menu download fix](transactions/music-menu-download-20261212/README.md)
 (store SHA-256 `393d6ca3650c8d43ff80d201b9ad7ac8fc77542bf910dce4c564fe4f148799f7`).
 
 The preceding change adds the [Music download fallback and external audio handoff](transactions/music-download-fallback-20261212/README.md)
