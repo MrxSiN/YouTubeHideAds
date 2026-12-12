@@ -12,6 +12,9 @@ Get Music Premium account entry, membership upsell label and promotion mealbar. 
 and fullscreen promotion filtering remains in place. The switch is on by default and follows the
 Music Hide ads master. Restart Music after changing it so native views are reconstructed.
 
+The switch also hides the Premium badge and trial text on recognized song-menu Download rows,
+including the three-dot menus on Home. The row keeps its title, icon and click action.
+
 ## Shared architecture
 
 Music uses the existing settings scaffold, package-local preference file, complete BF ad snapshot,

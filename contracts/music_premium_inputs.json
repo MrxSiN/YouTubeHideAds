@@ -8,7 +8,16 @@
   "output": "Status zero and exactly one byte 01 authorizes; every other response preserves native behavior",
   "snapshot": {"length": 9, "effective_premium_index": 7, "master_dependency": true},
   "preferences": {"file": "youtubehideads", "host_storage": "Music Application Context", "new_keys": []},
-  "surfaces": ["Upgrade tab", "Get Music Premium account entry", "membership upsell label", "promotion mealbar"],
+  "surfaces": ["Upgrade tab", "Get Music Premium account entry", "membership upsell label", "promotion mealbar", "song-menu Download badge and trial subtitle"],
+  "download_menu": {
+    "marker": "premium_upsell",
+    "menu_row_field": 1,
+    "renderer_path": [153515154, 172660663, 1, 168777401, 5, 413471385, 1, 489973921],
+    "title_field": 1,
+    "trial_subtitle_field": 2,
+    "badge_path": [15, 1147, 1],
+    "click_action_field": 997
+  },
   "navigation_enum": "TAB_MUSIC_PREMIUM",
   "membership_opcodes": [84, 114, 12, 110, 12],
   "account_browse_anchors": ["FEmusic_history", "FEmusic_offline"],

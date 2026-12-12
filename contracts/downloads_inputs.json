@@ -12,6 +12,39 @@
   "commands": {
     "download_action": 382320942,
     "offline_upsell": 133724106,
+    "music_encoded_song_upsell": {
+      "endpoint_parameter_field": 1,
+      "encoding": "URI-decoded URL-safe Base64 protobuf",
+      "song_id_field": 4,
+      "maximum_encoded_bytes": 1024,
+      "identity": "one endpoint, one parameter and one valid song ID"
+    },
+    "music_song_menu_offer": {
+      "opener_class_anchor": "MUSIC_MENU_BOTTOM_SHEET_FRAGMENT_TAG",
+      "interaction_tag": "com.google.android.libraries.youtube.innertube.endpoint.tag",
+      "menu_items_field": 1,
+      "watch_identity_path": [66441108, 3, 48687757, 1],
+      "queue_identity_path": [77258115, 3, 163162354, 1, 1],
+      "serial_command_path": [204158123, 170382688, 1, 169495254],
+      "panel_identifier_path": [443434441, 1, 2, 2],
+      "panel_marker": "premium_upsell",
+      "nested_resolution_match_fields": [2, 443434441],
+      "offer_row_tracking_bytes": [24, 128],
+      "maximum_renderer_bytes": 131072,
+      "maximum_renderer_fields": 96,
+      "identity": "one distinct song ID from the opened Music menu, a matching interaction tag or unique offer row click tracking on the serial command, and the matching nested offer payload on the main thread",
+      "external_picker_anchor": "weak reference to the attached menu source view or Music activity decor"
+    },
+    "music_failed_track_retry": {
+      "mode": "in-app",
+      "scope": "Music's existing single-track save callback with the loaded playback data for that track",
+      "save_callback_anchor": "Couldn't save single track through orchestration: %s",
+      "transfer_state": "TRANSFER_STATE_FAILED",
+      "download_state_without_transfer": "DOWNLOAD_STATE_FAILED",
+      "callback_arguments": "Two-element native list containing the optional saved-library match and track model. For the failed state, call the existing save callback with an empty match and the same track model.",
+      "maximum_model_fields": 16,
+      "maximum_status_methods": 128
+    },
     "video_add": 73080600,
     "playlist_add": 73082583,
     "command_executor_container": 204158123,
@@ -62,9 +95,33 @@
     "read_deadline_ms": 8000,
     "maximum_body_bytes": 4194304,
     "minimum_stream_validity_seconds": 60,
-    "stream_request_override": "GET with no upload provider, only for validated registered VISIONOS googlevideo /videoplayback streams",
+    "stream_request_override": "GET with no upload provider, only for validated registered googlevideo /videoplayback streams from VISIONOS or the Music iOS fallback",
     "registered_stream_keys_maximum": 4096,
     "registered_stream_key": "SHA-256 of validated id, itag, expiry and signature; no URLs or signatures in logs"
+  },
+  "picker": {
+    "fallback_trigger": "no usable choices from the VISIONOS response",
+    "fallback_client": {"name": "IOS", "client_id": 5, "version": "21.02.3", "requests": 1},
+    "fallback_response": {"playability_status": 0, "video_details_id": "must match the requested video ID"},
+    "fallback_credentials": "no account headers, cookies, visitor registration or content override flags",
+    "variant_fields": {"variant": 23, "audio_track": 28, "audio_track_id": 5, "dynamic_range_compression": 49},
+    "audio_variants": "accept original audio with track ID suffix .4 and no dynamic range compression field",
+    "existing_hls_manifest": "keep the primary response manifest when replacing the picker choices",
+    "music": {
+      "default_choice": "Audio only M4A when available",
+      "picker_fallback_trigger": "no usable choices or failed audio URL check in the VISIONOS response",
+      "audio_url_check": {
+        "method": "GET",
+        "range": "bytes=0-0",
+        "accepted_http_status": [200, 206],
+        "connect_timeout_ms": 2500,
+        "read_timeout_ms": 2500,
+        "redirects": false,
+        "caching": false
+      },
+      "external_audio_payload": "verified, unexpired direct audio URL with the track title and .m4a filename",
+      "offline_fallback_trigger": "no usable current response or VISIONOS stream"
+    }
   },
   "external": {
     "packages_in_order": ["com.junkfood.seal", "com.deniscerri.ytdl", "org.schabi.newpipe", "idm.internet.download.manager.plus", "idm.internet.download.manager", "idm.internet.download.manager.adm.lite"],

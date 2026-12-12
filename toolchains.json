@@ -7,20 +7,24 @@
     "compiler_sha256": "9f04325a8162accc5070a0f61939e90ecaa1c73c5a2b5c28d0ce83524bb180d8",
     "production_ledger": "0048",
     "reason": "Moved to latest main (ledger 0048) for the YouTube 21.47 fixes. Its xaxc verifies the fixed store, replays both transactions to the same bytes as the 0036 compiler, and rejects a stale replay. Built with it, the 1.4.1 store gives an APK byte-identical to the 1.4.1 release (evidence/youtube_2147_20261201/build.json). Latest main checked 2026-12-01.",
-    "latest_main_checked": "b9108b768c86eeb1c266f1fbc3ed818e183e3a23",
-    "latest_main_checked_on": "2026-12-06",
-    "pin_kept_because": "Latest main (release 0052) is 120 commits ahead; moving the pin needs its own reviewed PR with a full replay and APK comparison. The settings/downloads transaction was made and verified with the pinned f02b613. The empty-string verify failure (MrxSiN/XAX#340) reproduces on both."
+    "latest_main_checked": "890a96c89a5c69c196a587a0c18a43acc999fbd1",
+    "latest_main_checked_on": "2026-12-13",
+    "pin_kept_because": "The Music download edits verify and replay byte for byte with the pinned compiler. A pin update requires a separate full transaction replay and APK comparison."
   },
   "xax_mcp": {
     "repository": "https://github.com/MrxSiN/XAX-MCP",
     "commit": "543ac3cac0688946814ef5daea4275da0375ab7c",
-    "use": "Capability inspection only. The connected server grants read access without a store; native compiler CLI performs edits and builds."
+    "use": "Capability inspection only. The connected server grants read access without a store; native compiler CLI performs edits and builds.",
+    "latest_main_checked": "58f7adf8e58c1ae11114f5d217a101ca65c4f6e9",
+    "latest_main_checked_on": "2026-12-13"
   },
   "bbc": {
     "repository": "https://github.com/MrxSiN/BBC",
     "commit": "61c5c4da2d7418917a4247a1479bb88fb5befc45",
     "use": "Latest main checked 2026-12-03. Changes since ff47c76 are the XAX 0047 pin and a design document for a checked 32-bit cell profile (docs/26_INT32_PROFILE.md, not implemented); no policy source, BBC pass or native ABI changes. Packaged native policy libraries retained unchanged.",
-    "retained_abi_reason": "BBC main still builds bfc_call_v1 shared libraries only through XAX's SDK with a 65,536-cell tape that ignores the instruction budget (BBC docs/05_STATUS.md, 25_NATIVE_COMPILE.md: not migrated). This app ships the 4,096-cell budgeted bfc_call_v1 ABI, so the existing digest-pinned libraries stay; no ABI migration."
+    "retained_abi_reason": "BBC main still builds bfc_call_v1 shared libraries only through XAX's SDK with a 65,536-cell tape that ignores the instruction budget (BBC docs/05_STATUS.md, 25_NATIVE_COMPILE.md: not migrated). This app ships the 4,096-cell budgeted bfc_call_v1 ABI. The picker fallback uses the existing policy and native inputs.",
+    "latest_main_checked": "b0709b00efec685a5fc3646ad4b8317152446682",
+    "latest_main_checked_on": "2026-12-13"
   },
   "aapt2": {
     "version": "9.5.1-16666295",
