@@ -4,19 +4,23 @@ Each host's settings have **In-app downloads**, **External downloads** and **Exp
 in YouTube on the Downloads page of the settings hub since 1.4.4). Both modes default off and use that host's own
 preferences. They are independent of Hide ads. If both are enabled, external downloads take priority.
 On a YouTube watch page, the module's Download button and YouTube's own Download action can open the
-[quality sheet](#quality-picker-and-save-to-phone). In Music, use **Download current song** in the module's
-settings. A matched single-track Download action can also open the picker in External downloads mode.
+[quality sheet](#quality-picker-and-save-to-phone). In Music, use **Download** in a song's menu or
+**Download current song** in the module's settings. A matched song menu action uses the selected song
+in either download mode. For the native Premium sheet command, the module reads the song ID from the
+open menu. Direct offline upsell endpoints can carry the song ID in their own parameters.
 
 Download labels and guidance use English fallbacks. Physical checks and untested cases are recorded in the dated
 evidence: [build 162](../evidence/downloads_20261117/README.md), [1DM and share sheet](../evidence/downloads_1dm_20261202/README.md),
-[quality sheet](../evidence/settings_downloads_20261206/README.md).
+[quality sheet](../evidence/settings_downloads_20261206/README.md),
+[Music song menus](../evidence/music_menu_download_20261212/README.md).
 
 Enable In-app downloads to save the current player item using the host's offline library and
 quality selection. YouTube has a download button beside its player controls. Both settings pages
 also have a current-item action. Music's matched native player download action uses the same path.
-Matched top-level download and upsell commands with an unambiguous video or playlist ID are
-converted to native ADD commands. Removal, refresh, unrelated purchases and command containers
-retain their original behavior. This is not full Morphe album/menu/playlist-page parity.
+Matched download actions with an unambiguous video or playlist ID are converted to native ADD
+commands. A matched Music song menu can route the download inside its serial command and preserve
+the menu close action. Removal, refresh, unrelated purchases and other command containers retain
+their original behavior. Album and playlist page coverage varies by host.
 
 Outside the quality sheet, external downloads send a canonical watch or playlist link as plain text to the first available
 supported app: Seal, YTDLnis, NewPipe, 1DM+, 1DM, then 1DM Lite. When none of them takes the link,

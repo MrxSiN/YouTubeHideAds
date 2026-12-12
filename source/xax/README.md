@@ -1,4 +1,7 @@
-Current canonical source adds the [Music download fallback and external audio handoff](transactions/music-download-fallback-20261212/README.md)
+Current canonical source adds the [Music song menu download fix](transactions/music-menu-download-20261212/README.md)
+(store SHA-256 `393d6ca3650c8d43ff80d201b9ad7ac8fc77542bf910dce4c564fe4f148799f7`).
+
+The preceding change adds the [Music download fallback and external audio handoff](transactions/music-download-fallback-20261212/README.md)
 (store SHA-256 `d02fa28aa570c613d50f513c0583d9311a32aeec121041e9f90d50cded26c563`).
 
 The preceding change adds the [download picker stream fallback](transactions/download-picker-fallback-20261212/README.md)

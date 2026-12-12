@@ -12,6 +12,29 @@
   "commands": {
     "download_action": 382320942,
     "offline_upsell": 133724106,
+    "music_encoded_song_upsell": {
+      "endpoint_parameter_field": 1,
+      "encoding": "URI-decoded URL-safe Base64 protobuf",
+      "song_id_field": 4,
+      "maximum_encoded_bytes": 1024,
+      "identity": "one endpoint, one parameter and one valid song ID"
+    },
+    "music_song_menu_offer": {
+      "opener_class_anchor": "MUSIC_MENU_BOTTOM_SHEET_FRAGMENT_TAG",
+      "interaction_tag": "com.google.android.libraries.youtube.innertube.endpoint.tag",
+      "menu_items_field": 1,
+      "watch_identity_path": [66441108, 3, 48687757, 1],
+      "queue_identity_path": [77258115, 3, 163162354, 1, 1],
+      "serial_command_path": [204158123, 170382688, 1, 169495254],
+      "panel_identifier_path": [443434441, 1, 2, 2],
+      "panel_marker": "premium_upsell",
+      "nested_resolution_match_fields": [2, 443434441],
+      "offer_row_tracking_bytes": [24, 128],
+      "maximum_renderer_bytes": 131072,
+      "maximum_renderer_fields": 96,
+      "identity": "one distinct song ID from the opened Music menu, a matching interaction tag or unique offer row click tracking on the serial command, and the matching nested offer payload on the main thread",
+      "external_picker_anchor": "weak reference to the attached menu source view or Music activity decor"
+    },
     "video_add": 73080600,
     "playlist_add": 73082583,
     "command_executor_container": 204158123,
