@@ -13,15 +13,19 @@ Download labels and guidance use English fallbacks. Physical checks and untested
 evidence: [build 162](../evidence/downloads_20261117/README.md), [1DM and share sheet](../evidence/downloads_1dm_20261202/README.md),
 [quality sheet](../evidence/settings_downloads_20261206/README.md),
 [Music song menus](../evidence/music_menu_download_20261212/README.md),
-[Music audio handoff](../evidence/music_download_transfers_20261213/README.md).
+[Music audio handoff](../evidence/music_download_transfers_20261213/README.md) and
+[Music download recovery](../evidence/music_download_recovery_20261213/README.md).
 
 Enable In-app downloads to save the current player item using the host's offline library and
 quality selection. YouTube has a download button beside its player controls and a current-video
 action in settings. Music's matched native player download action uses the same path.
 Matched download actions with an unambiguous video or playlist ID are converted to native ADD
 commands. A matched Music song menu can route the download inside its serial command and preserve
-the menu close action. Removal, refresh, unrelated purchases and other command containers retain
-their original behavior. Album and playlist page coverage varies by host.
+the menu close action. Tapping Download again for a failed Music track resubmits it through
+Music's save flow. The hook recognizes Music's failed state and ignores the stale saved-library
+match for that call. Music manages the transfer and the offline entry. Removal, refresh, unrelated
+purchases and other command containers retain their original behavior. Album and playlist page
+coverage varies by host.
 
 Outside the quality sheet, external downloads send a canonical watch or playlist link as plain text to the first available
 supported app: Seal, YTDLnis, NewPipe, 1DM+, 1DM, then 1DM Lite. When none of them takes the link,

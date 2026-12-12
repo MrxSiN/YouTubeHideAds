@@ -1,0 +1,249 @@
+R 554e6a7bb035eead4ea91353e6aeda3e25e1a102a32777243523f8f98a6f8db2
+F166
+define @remove_download_offer_decoration
+(T0)->(T0)
+B0(P0:T0)
+N0 call.foreign entity=43127e660ae69131d21d8988dfc054b28cd98e4d8a08e9b6e5fbcc0229e54283 P0 -> T1
+N1 call.foreign entity=cb42dded22d73d6f4431ad7538136d3f4c7b89b0bd993a11bcdb214bb9600e76 -> T4
+N2 call.direct entity=F296 N0 N1 -> T3
+N3 constant 1 -> T2
+cbr N2 B1() B11()
+B1()
+N4 constant 153515154 -> T2
+N5 call.direct entity=F478 N0 N4 -> T2
+N6 int.compare N5 N3 -> T3 [1]
+N7 call.direct entity=F281 N0 N4 -> T1
+cbr N6 B2() B11()
+B2()
+N8 constant 172660663 -> T2
+N9 call.direct entity=F478 N7 N8 -> T2
+N10 int.compare N9 N3 -> T3 [1]
+N11 call.direct entity=F281 N7 N8 -> T1
+cbr N10 B3() B11()
+B3()
+N12 constant 1 -> T2
+N13 call.direct entity=F478 N11 N12 -> T2
+N14 int.compare N13 N3 -> T3 [1]
+N15 call.direct entity=F281 N11 N12 -> T1
+cbr N14 B4() B11()
+B4()
+N16 constant 168777401 -> T2
+N17 call.direct entity=F478 N15 N16 -> T2
+N18 int.compare N17 N3 -> T3 [1]
+N19 call.direct entity=F281 N15 N16 -> T1
+cbr N18 B5() B11()
+B5()
+N20 constant 5 -> T2
+N21 call.direct entity=F478 N19 N20 -> T2
+N22 int.compare N21 N3 -> T3 [1]
+N23 call.direct entity=F281 N19 N20 -> T1
+cbr N22 B6() B11()
+B6()
+N24 constant 413471385 -> T2
+N25 call.direct entity=F478 N23 N24 -> T2
+N26 int.compare N25 N3 -> T3 [1]
+N27 call.direct entity=F281 N23 N24 -> T1
+cbr N26 B7() B11()
+B7()
+N28 constant 1 -> T2
+N29 call.direct entity=F478 N27 N28 -> T2
+N30 int.compare N29 N3 -> T3 [1]
+N31 call.direct entity=F281 N27 N28 -> T1
+cbr N30 B8() B11()
+B8()
+N32 constant 489973921 -> T2
+N33 call.direct entity=F478 N31 N32 -> T2
+N34 int.compare N33 N3 -> T3 [1]
+N35 call.direct entity=F281 N31 N32 -> T1
+cbr N34 B9() B11()
+B9()
+N36 constant 2 -> T2
+N37 constant 15 -> T2
+N38 constant 1147 -> T2
+N39 constant 997 -> T2
+N40 call.direct entity=F281 N35 N39 -> T1
+N41 call.direct entity=F296 N40 N1 -> T3
+N42 call.direct entity=F281 N35 N37 -> T1
+N43 call.direct entity=F281 N42 N38 -> T1
+N44 call.direct entity=F478 N43 N3 -> T2
+N45 int.compare N44 N3 -> T3 [1]
+N46 call.direct entity=F478 N35 N3 -> T2
+N47 int.compare N46 N3 -> T3 [1]
+N48 bit.and N41 N45 -> T3
+N49 bit.and N48 N47 -> T3
+cbr N49 B10() B11()
+B10()
+N50 constant 0 -> T2
+N51 call.foreign entity=f9b16752b601a28616472f397c3abd155b7f8e3bd56e323e0d8eefa5b44bf1c9 N50 -> T1
+N52 call.direct entity=F248 N35 N36 N51 -> T1
+N53 call.direct entity=F248 N52 N37 N51 -> T1
+N54 call.direct entity=F276 N32 N53 -> T1
+N55 call.direct entity=F248 N31 N32 N54 -> T1
+N56 call.direct entity=F276 N28 N55 -> T1
+N57 call.direct entity=F248 N27 N28 N56 -> T1
+N58 call.direct entity=F276 N24 N57 -> T1
+N59 call.direct entity=F248 N23 N24 N58 -> T1
+N60 call.direct entity=F276 N20 N59 -> T1
+N61 call.direct entity=F248 N19 N20 N60 -> T1
+N62 call.direct entity=F276 N16 N61 -> T1
+N63 call.direct entity=F248 N15 N16 N62 -> T1
+N64 call.direct entity=F276 N12 N63 -> T1
+N65 call.direct entity=F248 N11 N12 N64 -> T1
+N66 call.direct entity=F276 N8 N65 -> T1
+N67 call.direct entity=F248 N7 N8 N66 -> T1
+N68 call.direct entity=F276 N4 N67 -> T1
+N69 call.direct entity=F248 N0 N4 N68 -> T1
+N70 call.foreign entity=9ff52280c1b5f747c23bb8a084df5424252e732a4cf37cb4f7e3446e0813549e N69 -> T0
+ret N70
+B11()
+ret P0
+T0 form2 aa2c05c07379e5eb8672fd2c37d668bbfd46872b56fb6327c63fba8ad11fe127
+T1 form2 d439fdd7e3e3777a18f2320ef32b3d3430792469c10a0c6a91d797671ea6d19e
+T2 bits32
+T3 bits1
+T4 form2 dc505a06f2802d6ec42fa8c159f8c828345ce2cb62acdb6cf0864f34809f2777
+end
+define @rewrite_music_download_menu
+(T0)->(T0)
+B0(P0:T0)
+N0 call.foreign entity=92286b7703bbf8a794e4c2874a171380f2ce9c9972e63ff3026c819f25c3cda4 P0 -> T1
+N1 call.direct entity=F126 N0 N0 -> T1
+cbr N1 B1() B4()
+B1()
+N2 call.direct entity=F1 P0 -> T2
+N3 call.direct entity=F962 N2 -> T2
+N4 call.foreign entity=13e288462c34d1a9ab4cd6bd21f6740cee5a72a03917e69f07e983c9ef2c27c6 N3 -> T3
+N5 constant 0 -> T3
+N6 int.compare N5 N4 -> T1 [3]
+cbr N6 B2() B4()
+B2()
+N7 constant 1 -> T3
+N8 function.address entity=@remove_download_offer_decoration -> T4
+N9 call.direct entity=F672 N2 N7 N8 -> T2
+N10 call.foreign entity=baff6c783b94c2e950899462560755beb5ef078cac709a2da823b342c5247b60 N2 N9 -> T1
+cbr N10 B4() B3()
+B3()
+N11 call.direct entity=F565 P0 N9 -> T0
+ret N11
+B4()
+ret P0
+T0 form2 aa2c05c07379e5eb8672fd2c37d668bbfd46872b56fb6327c63fba8ad11fe127
+T1 bits1
+T2 form2 d439fdd7e3e3777a18f2320ef32b3d3430792469c10a0c6a91d797671ea6d19e
+T3 bits32
+T4 form2 63e9f083e2c0a465a78a6f7b69f864951e8b5dd8536bc6c5d19db8e2d2762ed8
+end
+define @proceed_with_music_download_menu
+(T0,T1,T2)->(T1)
+B0(P0:T0,P1:T1,P2:T2)
+N0 call.direct entity=@rewrite_music_download_menu P1 -> T1
+N1 call.foreign entity=b0c54a6d6a051a6360e2965043bb6af5905e1bc615606b556a81b2b750be3d21 P1 N0 -> T3
+cbr N1 B2() B1()
+B1()
+N2 call.foreign entity=349bcb7c2aa88011f0217d351a2aad490f685d166b45fc41ec4754a259ddc1c7 P0 -> T4
+N3 call.foreign entity=9f87190c663933baa4a7832c186180b7e164372408ebab38ec25e5bbceacf6cd N2 -> T5
+N4 call.foreign entity=8bf9d93b272f15e5a32ec6b6f590607993f7575a43ff63680a0c2c450174f160 N3 P2 N0
+N5 call.foreign entity=05414fa13388305a416c95c497fd4690c61377e34cee1ad9993fc088a0fafa3f P0 N3 -> T1
+ret N5
+B2()
+N6 call.foreign entity=fb1e188aa7bcb23c1a1e487c76e7c716091abd083335cad2a545db12a42c5bcd P0 -> T1
+ret N6
+T0 form2 0cc6f1ce379920ffd8ab2ff2161ab2dee840ff3e5068358945b5984a4224660c
+T1 form2 aa2c05c07379e5eb8672fd2c37d668bbfd46872b56fb6327c63fba8ad11fe127
+T2 bits32
+T3 bits1
+T4 form2 b4992ccb1717beff6ed98188524c216a9879e18c4ed7ed20563452a74b5cc1f0
+T5 form2 aaa90629e1990fec87d368cf7a285791380d040df80e4181ee3164a1f7985b73
+end
+define @trim_source_menu
+(T0)->(T1)
+B0(P0:T0)
+N0 call.direct entity=F325 -> T2
+cbr N0 B1() B2()
+B1()
+N1 constant 0 -> T3
+N2 constant 2 -> T3
+N3 call.foreign entity=863ea7763eed52ee0d7b2ea1b56517bea75322373bc9dd677d9c053942797aea P0 N1 -> T1
+N4 call.foreign entity=863ea7763eed52ee0d7b2ea1b56517bea75322373bc9dd677d9c053942797aea P0 N2 -> T1
+N5 constant 1 -> T3
+N6 call.foreign entity=863ea7763eed52ee0d7b2ea1b56517bea75322373bc9dd677d9c053942797aea P0 N5 -> T1
+N7 call.direct entity=F589 N3 N4 N6
+N8 call.direct entity=@proceed_with_music_download_menu P0 N3 N1 -> T1
+ret N8
+B2()
+N9 call.foreign entity=fb1e188aa7bcb23c1a1e487c76e7c716091abd083335cad2a545db12a42c5bcd P0 -> T1
+ret N9
+T0 form2 0cc6f1ce379920ffd8ab2ff2161ab2dee840ff3e5068358945b5984a4224660c
+T1 form2 aa2c05c07379e5eb8672fd2c37d668bbfd46872b56fb6327c63fba8ad11fe127
+T2 bits1
+T3 bits32
+end
+define @trim_sheet_menu
+(T0)->(T1)
+B0(P0:T0)
+N0 call.direct entity=F325 -> T2
+cbr N0 B1() B2()
+B1()
+N1 constant 0 -> T3
+N2 constant 1 -> T3
+N3 call.foreign entity=863ea7763eed52ee0d7b2ea1b56517bea75322373bc9dd677d9c053942797aea P0 N1 -> T1
+N4 call.foreign entity=863ea7763eed52ee0d7b2ea1b56517bea75322373bc9dd677d9c053942797aea P0 N2 -> T1
+N5 call.direct entity=F30 -> T1
+N6 call.direct entity=F589 N3 N4 N5
+N7 call.direct entity=@proceed_with_music_download_menu P0 N3 N1 -> T1
+ret N7
+B2()
+N8 call.foreign entity=fb1e188aa7bcb23c1a1e487c76e7c716091abd083335cad2a545db12a42c5bcd P0 -> T1
+ret N8
+T0 form2 0cc6f1ce379920ffd8ab2ff2161ab2dee840ff3e5068358945b5984a4224660c
+T1 form2 aa2c05c07379e5eb8672fd2c37d668bbfd46872b56fb6327c63fba8ad11fe127
+T2 bits1
+T3 bits32
+end
+define @install_music_menu_without_download_offer
+(T0,T1,T2)->()
+B0(P0:T0,P1:T1,P2:T2)
+N0 constant 4 -> T3
+N1 call.foreign entity=bf8b4bf796c252127609bd2bdbbb01f1e3e62de25367c3f0285e23e77d87fdad -> T4
+N2 call.direct entity=F137 N1 N0 -> T5
+N3 call.direct entity=F364 P1 N2 -> T4
+N4 call.foreign entity=fda2a2aa73d5041d1c6c8156152c9c648f91dc52695135e9973feac79603b2b8 N3 -> T6
+N5 call.foreign entity=92286b7703bbf8a794e4c2874a171380f2ce9c9972e63ff3026c819f25c3cda4 N4 -> T7
+cbr N5 B1() B3()
+B1()
+N6 call.direct entity=F213 N3 P2 -> T8
+N7 function.address entity=@trim_sheet_menu -> T9
+N8 call.direct entity=F514 P0 N6 N7
+N9 call.foreign entity=7a39d8f3f9a40ae57d35b6a35f95620acfc5eb38e66ad514dffe08f6878968c2 -> T4
+N10 call.direct entity=F385 N9
+N11 call.direct entity=F562 N3 -> T4
+N12 call.foreign entity=817842fd9c77548be5ad98113adf8b506079fe1ebfdc7ea8c56ad19427dfd9c6 -> T4
+N13 call.direct entity=F137 N12 N0 -> T5
+N14 call.foreign entity=5bde0e7ecd4d038f5f643dd2eaab7c13aa35917a7799b07dcd0fff8df2505095 N13 N11 -> T5
+N15 call.direct entity=F364 P1 N13 -> T4
+N16 call.foreign entity=fda2a2aa73d5041d1c6c8156152c9c648f91dc52695135e9973feac79603b2b8 N15 -> T6
+N17 call.foreign entity=92286b7703bbf8a794e4c2874a171380f2ce9c9972e63ff3026c819f25c3cda4 N16 -> T7
+cbr N17 B2() B3()
+B2()
+N18 call.direct entity=F213 N15 P2 -> T8
+N19 function.address entity=@trim_source_menu -> T9
+N20 call.direct entity=F514 P0 N18 N19
+N21 call.foreign entity=d682b3e9bd719835a00ec5074db765ecda556a3459f3cbb23fc1bf55d6ccdc2e -> T4
+N22 call.direct entity=F385 N21
+ret
+B3()
+N23 call.foreign entity=8bb8e1be1f5df82b72fb9c4dc1415de44a897c59a43654dc07849a8224dec382 -> T4
+N24 call.direct entity=F385 N23
+ret
+T0 form2 99e56255a000766fcf07744a4cf4f4e24aea9eacc28cc75e89b777612fbcaa80
+T1 form2 aaa90629e1990fec87d368cf7a285791380d040df80e4181ee3164a1f7985b73
+T2 form2 2a21a849c41269863c6b507f63d6be4f1ed58e423cc21ea4083734572c3962e4
+T3 bits32
+T4 form2 dc505a06f2802d6ec42fa8c159f8c828345ce2cb62acdb6cf0864f34809f2777
+T5 form2 4c157c294bfa4e4e3c1810657055ab7402b16cb7d3c961e50cc28d3a87910cb5
+T6 form2 aa2c05c07379e5eb8672fd2c37d668bbfd46872b56fb6327c63fba8ad11fe127
+T7 bits1
+T8 form2 20cce57657ab4086b3803ca35bcef004e99410ad05a2fd2dd15ac6938af7842c
+T9 form2 fe7b1b7536bb80a74179f5072cdc0d64f6dfcee6c3d17259d59e00e1994095f8
+end
+replace F166 @install_music_menu_without_download_offer

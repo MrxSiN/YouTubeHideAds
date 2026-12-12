@@ -35,6 +35,16 @@
       "identity": "one distinct song ID from the opened Music menu, a matching interaction tag or unique offer row click tracking on the serial command, and the matching nested offer payload on the main thread",
       "external_picker_anchor": "weak reference to the attached menu source view or Music activity decor"
     },
+    "music_failed_track_retry": {
+      "mode": "in-app",
+      "scope": "Music's existing single-track save callback with the loaded playback data for that track",
+      "save_callback_anchor": "Couldn't save single track through orchestration: %s",
+      "transfer_state": "TRANSFER_STATE_FAILED",
+      "download_state_without_transfer": "DOWNLOAD_STATE_FAILED",
+      "callback_arguments": "Two-element native list containing the optional saved-library match and track model. For the failed state, call the existing save callback with an empty match and the same track model.",
+      "maximum_model_fields": 16,
+      "maximum_status_methods": 128
+    },
     "video_add": 73080600,
     "playlist_add": 73082583,
     "command_executor_container": 204158123,
