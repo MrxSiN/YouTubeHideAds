@@ -80,7 +80,7 @@ YouTube's settings page (since 1.4.4) is a hub laid out like YouTube's own Setti
 and *More* groups open one page each: Ads & promotions, SponsorBlock, Feed, Shorts, Player, Gestures, Downloads,
 Statistics and About. The switches and keys above are unchanged; only where they appear moved. Statistics writes
 at most once a minute and only when a count changed. It stores no video IDs, history or account data and makes no
-network calls. The Downloads page and the player Download button open the [quality sheet](DOWNLOADS.md#quality-picker-and-save-to-phone-youtube)
+network calls. The Downloads page and the player Download button open the [quality sheet](DOWNLOADS.md#quality-picker-and-save-to-phone)
 (**Save to phone**, **Download in YouTube**, **Download with another app**).
 
 Settings and pages follow YouTube's language: English, 简体中文, 繁體中文, Español, Português, Русский, 日本語, 한국어, Bahasa Indonesia and Bahasa Melayu. The diagnostics page is under About → Compatibility & diagnostics; its **Report a problem** row opens a prefilled GitHub issue. The update check and its strings are English only for now.

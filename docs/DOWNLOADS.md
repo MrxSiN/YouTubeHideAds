@@ -3,9 +3,9 @@
 Each host's settings have **In-app downloads**, **External downloads** and **Export downloads** (since 1.4.0;
 in YouTube on the Downloads page of the settings hub since 1.4.4). Both modes default off and use that host's own
 preferences. They are independent of Hide ads. If both are enabled, external downloads take priority.
-In YouTube, the module's Download button and YouTube's own Download button on a watch page open the
-[quality sheet](#quality-picker-and-save-to-phone-youtube) (1.4.4); the paths below remain for Music, for other
-YouTube entry points, and when no sheet can be built.
+On a YouTube watch page, the module's Download button and YouTube's own Download action can open the
+[quality sheet](#quality-picker-and-save-to-phone). In Music, use **Download current song** in the module's
+settings. A matched single-track Download action can also open the picker in External downloads mode.
 
 Download labels and guidance use English fallbacks. Physical checks and untested cases are recorded in the dated
 evidence: [build 162](../evidence/downloads_20261117/README.md), [1DM and share sheet](../evidence/downloads_1dm_20261202/README.md),
@@ -18,7 +18,7 @@ Matched top-level download and upsell commands with an unambiguous video or play
 converted to native ADD commands. Removal, refresh, unrelated purchases and command containers
 retain their original behavior. This is not full Morphe album/menu/playlist-page parity.
 
-Outside the quality sheet (Music, playlists, or no HLS playlist in the response), external downloads send a canonical watch or playlist link as plain text to the first available
+Outside the quality sheet, external downloads send a canonical watch or playlist link as plain text to the first available
 supported app: Seal, YTDLnis, NewPipe, 1DM+, 1DM, then 1DM Lite. When none of them takes the link,
 Android's share sheet opens with it, so any other downloader can receive it. One package-manager query
 per tap lists the apps that accept the link, and the highest-ranked listed app is chosen from that answer.
@@ -42,7 +42,7 @@ cancellation. Completed files remain; owned temporary files and incomplete outpu
 removed on handled failure or cancellation. This increment has no foreground service or recovery
 after process termination.
 
-## Quality picker and Save to phone (YouTube)
+## Quality picker and Save to phone
 
 <img src="images/download-picker.png" width="240" alt="Download quality picker">
 
@@ -66,7 +66,9 @@ when External downloads is on and a watch page is showing; elsewhere it keeps th
   "done" notification opens the file. On a Pixel 8 Pro over Wi-Fi, 1080p (84 MB) took 14.5–18.0 s, against
   22.1–23.0 s before. 2160p WebM (362 MB) took 67–71 s, against 66.6 s before, because there the network limits
   the download ([evidence](../evidence/settings_downloads_20261206/README.md)).
-- **Download in YouTube** (shown in in-app mode) adds the video to YouTube's offline library as before.
+- **Download in YouTube** (shown in in-app mode) adds the video or track to the current app's offline library.
+  If Music's existing player response and VISIONOS lookup cannot supply a usable stream, Music tries the public iOS
+  response for the same track.
 - **Download with another app** sends YouTube's HLS master playlist (`hlsManifestUrl`), not the watch-page link.
   The playlist lists every quality with its audio track, so download managers such as 1DM fetch and merge it into
   one file with sound; pick the quality in that app (1DM marks the merged entries *Experimental*). The first
@@ -77,6 +79,11 @@ when External downloads is on and a watch page is showing; elsewhere it keeps th
   as `extra_filename`, so 1DM names the file after it (`Me at the zoo.mp4`). FDM reads no name from the share
   intent, nor from the playlist link's path, and saves HLS downloads as `untitled.mp4`; use **Save to phone** for a
   titled file there.
+
+Music selects **Audio only · M4A** by default when that option is available. With this row selected,
+**Download with another app** can hand the validated audio stream directly to a download manager such as 1DM,
+with the track title and `.m4a` filename. A video selection can still use an available HLS playlist. When no
+matching media link can be handed off, a downloader can receive the canonical Music watch link.
 
 The sheet sends no account tokens or cookies. Download with another app hands over only the HLS playlist from
 YouTube's own player response.
@@ -98,7 +105,8 @@ host's offline policy. Existing usable current-item streams are preferred. Other
 VISIONOS visitor registration and player request obtain direct streams without forwarding account
 headers or cookies. HTTPS requests reject redirects, use four-second connection/read timeouts,
 an eight-second read deadline and a four-MiB body limit. Expired, ciphered, DRM and unsupported
-formats are rejected. The Cronet GET override applies only to eligible registered plain streams;
+formats are rejected. The Cronet GET override applies only to eligible registered plain streams, including
+the iOS fallback when used by Music;
 it does not change arbitrary host traffic. See the [exact contract](../contracts/downloads_inputs.json).
 
 Export reads the host's completed offline rows and existing cache key through host APIs. It does

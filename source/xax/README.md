@@ -1,4 +1,7 @@
-Current canonical source adds the [download picker stream fallback](transactions/download-picker-fallback-20261212/README.md)
+Current canonical source adds the [Music download fallback and external audio handoff](transactions/music-download-fallback-20261212/README.md)
+(store SHA-256 `d02fa28aa570c613d50f513c0583d9311a32aeec121041e9f90d50cded26c563`).
+
+The preceding change adds the [download picker stream fallback](transactions/download-picker-fallback-20261212/README.md)
 to release 1.5.0 (store SHA-256 `653f18f16ea387fa0b176e37a1dd2f9d22800eb5429b58457f0d98fc5b937992`).
 
 Release **1.5.0/code 170** (store SHA-256

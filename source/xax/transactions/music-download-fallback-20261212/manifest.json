@@ -1,0 +1,20 @@
+{
+  "schema": "youtubehideads-native-transactions-v1",
+  "baseline_commit": "0e5e7858c7f1166348efdd6280099d514a7980e5",
+  "baseline_source_sha256": "653f18f16ea387fa0b176e37a1dd2f9d22800eb5429b58457f0d98fc5b937992",
+  "baseline_root": "afed5cc5ed3e0abb0459a0f0ca63c7d54d1c0a884d8c3019fda6b89aae052226",
+  "toolchains": "../../../../toolchains.json",
+  "stages": [
+    {
+      "transaction": "01-music-stream-fallback.batch",
+      "sha256": "09fd1198af3fb49aa3c8b6e2125629299866551d5cd05f48d0faf81e96ae669c",
+      "input_root": "afed5cc5ed3e0abb0459a0f0ca63c7d54d1c0a884d8c3019fda6b89aae052226",
+      "output_root": "f8ad5523ee992774ebf2b1de412ef27d5f8d0436a12e206657878d64f31c1a4e",
+      "output_sha256": "d02fa28aa570c613d50f513c0583d9311a32aeec121041e9f90d50cded26c563",
+      "verification": "EXECUTED"
+    }
+  ],
+  "final_root": "f8ad5523ee992774ebf2b1de412ef27d5f8d0436a12e206657878d64f31c1a4e",
+  "final_source_sha256": "d02fa28aa570c613d50f513c0583d9311a32aeec121041e9f90d50cded26c563",
+  "XAX_REQUIRE_NATIVE": "1"
+}

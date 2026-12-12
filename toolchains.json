@@ -9,7 +9,7 @@
     "reason": "Moved to latest main (ledger 0048) for the YouTube 21.47 fixes. Its xaxc verifies the fixed store, replays both transactions to the same bytes as the 0036 compiler, and rejects a stale replay. Built with it, the 1.4.1 store gives an APK byte-identical to the 1.4.1 release (evidence/youtube_2147_20261201/build.json). Latest main checked 2026-12-01.",
     "latest_main_checked": "890a96c89a5c69c196a587a0c18a43acc999fbd1",
     "latest_main_checked_on": "2026-12-12",
-    "pin_kept_because": "The picker stream fallback verifies and replays byte for byte with the pinned compiler. A pin update requires a separate full transaction replay and APK comparison."
+    "pin_kept_because": "The YouTube picker and Music download fallbacks verify and replay byte for byte with the pinned compiler. A pin update requires a separate full transaction replay and APK comparison."
   },
   "xax_mcp": {
     "repository": "https://github.com/MrxSiN/XAX-MCP",
