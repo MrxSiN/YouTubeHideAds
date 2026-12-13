@@ -1,4 +1,7 @@
-Current canonical source adds [Music download recovery and Home menu badge removal](transactions/music-download-recovery-20261213/README.md)
+Current canonical source adds [Music album header downloads](transactions/music-album-download-20261213/README.md)
+(store SHA-256 `4f061e864356f64b4b79ae2c3d08cef468d48b6bc299226cc691a630abf10957`).
+
+The preceding change adds [Music download recovery and Home menu badge removal](transactions/music-download-recovery-20261213/README.md)
 (store SHA-256 `9cde7ddcf019fb1930eaa73a218358fc7ae80d24df8ab4b83ba631ae6b8408d5`).
 
 The preceding change adds [Music audio link checks and settings cleanup](transactions/music-download-transfers-20261213/README.md)

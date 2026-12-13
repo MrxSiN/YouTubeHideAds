@@ -35,6 +35,22 @@
       "identity": "one distinct song ID from the opened Music menu, a matching interaction tag or unique offer row click tracking on the serial command, and the matching nested offer payload on the main thread",
       "external_picker_anchor": "weak reference to the attached menu source view or Music activity decor"
     },
+    "music_album_header_offer": {
+      "header_binder": "Resolve a unique void method with two reference parameters and both the RenderNext Elements services and page padding anchors.",
+      "maximum_header_bytes": 65536,
+      "optional_header_wrapper": [1, 361650780],
+      "header_model_path": [2, 153515154, 172660663, 1, 168777401, 5, 413471385, 1258],
+      "download_button_path": [3, 3],
+      "tap_command_field": 9,
+      "encoded_download_entity_key_field": 13,
+      "album_id_field": 2,
+      "album_id_pattern": "OLAK5uy_[A-Za-z0-9_-]{11,128}",
+      "maximum_encoded_key_bytes": 1024,
+      "maximum_serial_fields": 32,
+      "maximum_panel_marker_bytes": 64,
+      "serial_offer_match": "Exactly one serial item must contain the Premium panel marker at the expected field path. Replace that panel extension with native playlist ADD and keep the other serial items in order.",
+      "direct_offer_match": "One offline upsell endpoint with one encoded parameter. The playlist ID at decoded path [5, 10, 3] must equal the album ID from the Download button."
+    },
     "music_failed_track_retry": {
       "mode": "in-app",
       "scope": "Music's existing single-track save callback with the loaded playback data for that track",
