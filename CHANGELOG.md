@@ -1,5 +1,26 @@
 # Changelog
 
+## 1.5.1 — 2026-12-16 (versionCode 171)
+
+- **Downloads in YouTube:** when the usual stream lookup has no usable formats, the quality sheet tries a public iOS
+  player response, so videos that showed no choices now list them (issue #31). Videos with several audio tracks use
+  the original track. [Transaction](source/xax/transactions/download-picker-fallback-20261212/README.md).
+- **Downloads in YouTube Music:** **Download** in a song's menu and the album page's Download button download instead
+  of opening the Premium sheet, in either download mode. The picker defaults to **Audio only · M4A**, checks the link
+  first, and **Download with another app** hands a verified M4A with the track title to apps such as 1DM. Tapping
+  Download on a failed track submits it again, and the Premium badge is gone from the Download menu row.
+  [Fallback](source/xax/transactions/music-download-fallback-20261212/README.md) ·
+  [song menus](source/xax/transactions/music-menu-download-20261212/README.md) ·
+  [audio checks](source/xax/transactions/music-download-transfers-20261213/README.md) ·
+  [recovery](source/xax/transactions/music-download-recovery-20261213/README.md) ·
+  [albums](source/xax/transactions/music-album-download-20261213/README.md).
+- **Premium promotions:** YouTube Premium shelves in the Home feed, such as "Download, watch offline, and game on with
+  YouTube Premium", are hidden. [Transaction](source/xax/transactions/premium-home-shelf-20261216/README.md).
+- **Fix:** the Music album download hook installs even when Music's menu hook can't be found.
+  [Transaction](source/xax/transactions/review-fixes-20261216/README.md).
+- [Release transactions](source/xax/transactions/release-1.5.1/README.md) ·
+  [evidence](evidence/release_1_5_1_20261216/README.md).
+
 ## 1.5.0 — 2026-12-10 (versionCode 170)
 
 - **New: Hide posts in Shorts** (Shorts page, off by default) removes community posts, such as `1/10` photo

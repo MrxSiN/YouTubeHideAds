@@ -1,8 +1,7 @@
 # Documentation
 
-Current release: **YouTube Hide Ads 1.4.4, versionCode 169** (tag `v1.4.4`).
-[Build identity](../evidence/release_1_4_4_20261207/build.json) owns artifact digests and counts;
-[phone evidence](../evidence/release_1_4_4_20261207/README.md) owns its scoped validation claims.
+Current release: **YouTube Hide Ads 1.5.1, versionCode 171** (tag `v1.5.1`).
+[Release checks](../evidence/release_1_5_1_20261216/README.md) record the APK digest, signer and scoped phone checks.
 Release history: [changelog](../CHANGELOG.md) · [release notes](../RELEASE_NOTES.md).
 Development builds 111 to 152 between 1.0.0 and 1.1.0, and 154 before 1.2.0, are named by build number.
 Dated evidence describes its named build, not the current checkout.

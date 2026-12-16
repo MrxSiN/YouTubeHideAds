@@ -1,5 +1,10 @@
 # Testing
 
+Release 1.5.1 adds no packaged self-check. Its YouTube and Music startup must pass the existing 18 checks. The
+Premium shelf matcher was checked once by a test-only build that ran it on seven inputs at startup
+(`Premium shelf self-check (expected 3)=3`); that build is not shipped.
+[Record](../source/xax/transactions/premium-home-shelf-20261216/README.md).
+
 Release 1.4.4 adds no packaged self-check; its YouTube startup must still pass every existing check,
 including the twelve download protocol cases. The settings hub, statistics, quality sheet saves (720p, 1080p,
 2160p), 1DM naming and issue #24 before/after are device checks of development builds of the same code,

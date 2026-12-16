@@ -1,4 +1,8 @@
-Current canonical source adds [Home feed Premium shelf removal](transactions/premium-home-shelf-20261216/README.md)
+Release **1.5.1/code 171** (store SHA-256
+`4cbed2e78ce14eb6d2dd4fda594bf64979fbf09638662052fc3bd9be30105a56`): the version stages on the store below.
+[Transactions](transactions/release-1.5.1/README.md).
+
+The preceding change adds [Home feed Premium shelf removal](transactions/premium-home-shelf-20261216/README.md)
 (store SHA-256 `24d2753f26df9b7e132bc479c4eb5bc3ace5410d62c124949fa04129b46811c5`).
 
 The preceding change [installs the Music album hook on its own](transactions/review-fixes-20261216/README.md)

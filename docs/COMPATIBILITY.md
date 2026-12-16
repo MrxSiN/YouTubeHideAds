@@ -1,5 +1,9 @@
 # Tested compatibility
 
+Release **1.5.1** passed YouTube and YouTube Music startup on the Pixel 8 Pro (YouTube 21.49.127) and the Pixel 11 Pro
+(YouTube 21.49.128), both with Music 9.50.51: all 18 self-checks, no crash. Only Premium offer is unresolved, as on
+1.5.0. [Release checks](../evidence/release_1_5_1_20261216/README.md).
+
 Release **1.5.0** passed YouTube and YouTube Music startup on the Pixel 8 Pro (YouTube 21.47.483) and the Pixel 11 Pro
 (YouTube 21.49.127), both with Music 9.47.52. [Release checks](../evidence/release_1_5_0_20261210/README.md).
 

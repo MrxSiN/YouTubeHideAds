@@ -19,7 +19,7 @@
 
 ## Ciri
 
-- **Iklan dibuang sebelum dipaparkan:** iklan video dan Shorts, iklan suapan dan carian, promosi Premium dan skrin penuh. Tiada ruang kosong.
+- **Iklan dibuang sebelum dipaparkan:** iklan video dan Shorts, iklan suapan dan carian, promosi Premium dan skrin penuh (termasuk rak Premium dalam suapan Laman Utama). Tiada ruang kosong.
 - **SponsorBlock terbina dalam**, dengan segmen berwarna pada bar kemajuan dan butang dalam pemain untuk langkau manual, mengundi dan menghantar segmen.
 - **Pemain:** kelajuan dan kualiti lalai, bahasa sari kata pilihan, main di latar belakang, audio asal, ingat kedudukan siaran langsung, ketik untuk melompat ke kedudukan lain, ulang, butang kelajuan, dan kiraan Return YouTube Dislike.
 - **Gerak isyarat:** leret untuk kecerahan di kiri dan kelantangan di kanan dalam skrin penuh, tidak pernah di atas sembang langsung, panel atau helaian Video lagi. Penunjuknya diletakkan seperti pada skrin 16:9, jauh daripada kamera lubang tebuk.
@@ -27,7 +27,7 @@
 - **Shorts:** sembunyikan butang dan panel tertentu, sembunyikan siaran komuniti dalam pemain Shorts, dan langkau Shorts siaran langsung.
 - **Tetapan gaya YouTube** di bawah **Anda → Tetapan → YouTube Hide Ads**, dalam bahasa YouTube (10 bahasa): rupanya sama seperti Tetapan YouTube sendiri, dengan satu halaman bagi setiap bahagian.
 - **Statistik:** papan pemuka setempat bagi iklan yang dibuang (7 hari terakhir, mengikut jenis) dan masa yang dijimatkan oleh SponsorBlock. Tiada akaun, sejarah, ID video atau rangkaian.
-- **Muat turun:** pilih kualiti (sehingga 4K) dan simpan terus ke `Download/YouTube`, atau serahkan kepada pengurus muat turun seperti 1DM bersama bunyi. Lihat [muat turun](docs/DOWNLOADS.md).
+- **Muat turun:** pilih kualiti (sehingga 4K) dan simpan terus ke `Download/YouTube`, atau serahkan kepada pengurus muat turun seperti 1DM bersama bunyi. Dalam YouTube Music, muat turun lagu dari menunya dan album dari halamannya, dalam apl atau sebagai M4A. Lihat [muat turun](docs/DOWNLOADS.md).
 
 Tambahan baharu dimatikan secara lalai. Semua tetapan dan nilai lalainya disenaraikan dalam [dokumentasi](docs/README.md#settings-and-defaults).
 
@@ -45,6 +45,7 @@ Memerlukan Android 9 atau lebih baharu pada arm64, dan root untuk rangka kerja. 
 
 | YouTube | Modul | Status |
 |---|---|---|
+| 21.49.127, YouTube Music 9.50.51 | 1.5.1 (build 171) | ✅ Berfungsi |
 | 21.49.127, YouTube Music 9.47.52 | 1.5.0 (build 170) | ✅ Berfungsi |
 | 21.47.483, YouTube Music 9.47.52 | 1.5.0 (build 170) | ✅ Berfungsi |
 | 21.47.483, YouTube Music 9.47.52 | 1.4.4 (build 169) | ✅ Berfungsi |
@@ -56,7 +57,7 @@ Memerlukan Android 9 atau lebih baharu pada arm64, dan root untuk rangka kerja. 
 | 21.43.523 | 1.2.0 | ✅ Berfungsi |
 | 21.42.243 | 1.1.0 | ✅ Berfungsi |
 
-Diuji pada Pixel 8 Pro dengan Android 17 dan Vector 2.2. Binaan pembangunan selepas 1.4.4 juga disemak pada Pixel 11 Pro dengan YouTube 21.49.127, yang tidak lagi mempunyai paparan tawaran Premium. YouTube menukar nama kelas dalamannya dalam kebanyakan
+Diuji pada Pixel 8 Pro dan Pixel 11 Pro dengan Android 17 dan Vector 2.2. YouTube 21.49 tidak lagi mempunyai paparan tawaran Premium, jadi Keserasian & diagnostik memaparkan satu suis itu sebagai Tidak dikesan. YouTube menukar nama kelas dalamannya dalam kebanyakan
 kemas kini. Modul menemui semula sasarannya mengikut strukturnya, dan mematikan sesuatu ciri daripada meneka
 apabila tidak dapat. Sejarah: [log perubahan](CHANGELOG.md) · butiran: [keserasian](docs/COMPATIBILITY.md).
 
