@@ -1,0 +1,66 @@
+R a9fc7be17bac3614461e443f1e8ddc1de26afcf02c540139a635745aae9c7f31
+F57
+define @render_current_video_download
+(T0,T1)->()
+B0(P0:T0,P1:T1)
+N0 call.foreign entity=92252823ffbdd6e7058c9b3d5179fbbd661217096318ed063b145316a4f3c2ce P0 -> T2
+N1 call.foreign entity=fda2a2aa73d5041d1c6c8156152c9c648f91dc52695135e9973feac79603b2b8 N0 -> T3
+N2 call.foreign entity=5830c581d418a97ce3087d853f9b8433ae2f04e012e862ff099982f2c97af3d0 -> T2
+N3 call.foreign entity=c579b6488a36b6bcc1b9572591004341d7a2b182a32c1250c98c6970aacee6e6 N2 N1 -> T4
+cbr N3 B1() B2()
+B1()
+ret
+B2()
+N4 call.foreign entity=813ff96ef82d78f44780305952d72f2045325d54e3b56998e0a7a7ca0a57d1bc -> T2
+N5 call.foreign entity=c10d0b65ba27713100a4712e55a92697e4f23063e0b42fa43750415c5cfb5ea7 -> T2
+N6 call.direct entity=F592 N5 N4 -> T2
+br B3(N6)
+B3(P2:T2)
+N7 call.foreign entity=71ab37ea0676244857683b614236163921e899aa521e862efaea63e6025140e9 -> T2
+N8 call.foreign entity=576ea1b4d6ed1992a3270c2f1b0621f4d40851a1afdbdd49be60c5f0287c2c9d -> T2
+N9 call.direct entity=F592 N8 N7 -> T2
+N10 function.address entity=F178 -> T5
+N11 call.direct entity=F533 -> T6
+N12 constant 11 -> T7
+N13 call.direct entity=F270 N11 N12 -> T6
+N14 constant 1 -> T7
+N15 call.direct entity=F270 N13 N14 -> T6
+N16 constant 0 -> T4
+N17 call.direct entity=F323 N15 N16 -> T4
+N18 constant 15 -> T7
+N19 call.direct entity=F270 N13 N18 -> T6
+N20 call.foreign entity=13e288462c34d1a9ab4cd6bd21f6740cee5a72a03917e69f07e983c9ef2c27c6 N19 -> T7
+N21 constant 0 -> T7
+N22 int.compare N21 N20 -> T4 [3]
+N23 constant 4096 -> T7
+N24 int.compare N20 N23 -> T4 [4]
+N25 bit.and N22 N24 -> T4
+N26 bit.and N17 N25 -> T4
+cbr N26 B4() B5(N9)
+B4()
+N27 call.foreign entity=2b23349d975680b49728dcc0c535fb0432862f5a1953c46374e139ad124ed6d9 -> T2
+N28 call.foreign entity=004161e4a0d493fa480c5c983b39248e86822f9a8a1e55c406e3931ff37317b0 N19 N27 -> T2
+N29 call.foreign entity=3c04d639c7f14103611d7ec9c666b58a864a51c550dbb58f0df57a8a5c88e506 -> T2
+N30 call.foreign entity=2c1a3656b5de3e9d85d04d4be119dbe415d4e39760727419bc1ac879b8896edf -> T2
+N31 call.direct entity=F592 N30 N29 -> T2
+N32 call.foreign entity=5f6805a6a672ea0a0c322a8dc7fe8b1c72d6d99d5b9f31405d00a6f636d59fe7 N31 N28 -> T2
+br B5(N32)
+B5(P3:T2)
+N33 call.direct entity=F447 P0 P2 P3 N10 -> T8
+N34 call.foreign entity=2b23349d975680b49728dcc0c535fb0432862f5a1953c46374e139ad124ed6d9 -> T2
+N35 call.foreign entity=004161e4a0d493fa480c5c983b39248e86822f9a8a1e55c406e3931ff37317b0 N15 N34 -> T2
+N36 call.foreign entity=fda2a2aa73d5041d1c6c8156152c9c648f91dc52695135e9973feac79603b2b8 N35 -> T3
+N37 call.foreign entity=68fd346eed77f326efde27c9c6194ff1a6effec76bdb81cae4973d7249b960cd N33 N36
+N38 call.foreign entity=3b3bfa78f317d7d6e94e0ac8e8f7eb1b61a8ded643641d2e6d4671244ab4aa74 P1 N33
+ret
+T0 form2 398a22175eda65762cc801dcbe146f316fd6360c08c899b6bc260e49c290887a
+T1 form2 74b9ef32c40133b18fc9bc414cbb420352e7c1fd7d932045390be972eb065d9d
+T2 form2 dc505a06f2802d6ec42fa8c159f8c828345ce2cb62acdb6cf0864f34809f2777
+T3 form2 aa2c05c07379e5eb8672fd2c37d668bbfd46872b56fb6327c63fba8ad11fe127
+T4 bits1
+T5 form2 663b9df305ceb56bdad843f4bc579b240a978b794a5465a80566349d749e30c3
+T6 form2 d439fdd7e3e3777a18f2320ef32b3d3430792469c10a0c6a91d797671ea6d19e
+T7 bits32
+T8 form2 8cf05c1ee2489e465ea16fb2b3f806510ec31613e4e75059b0fbaa03433ed39e
+end
+replace F57 @render_current_video_download

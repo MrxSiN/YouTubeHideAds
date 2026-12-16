@@ -1,0 +1,110 @@
+--------- beginning of main
+I YouTubeHideAds: Playables self-check (16 cases)=true
+I YouTubeHideAds: Playables complete self-check (24 cases)=true
+I YouTubeHideAds: Player swipe self-check (28 cases)=true
+I YouTubeHideAds: Feed content self-check (72 cases)=true
+I YouTubeHideAds: Downloads protocol self-check passed (12 cases)
+I YouTubeHideAds: Downloads Music album header hook unavailable
+I YouTubeHideAds: Downloads Music menu opener hook unavailable
+I YouTubeHideAds: Downloads command hook installed
+I YouTubeHideAds: Downloads offlineability hook installed
+I YouTubeHideAds: Downloads host protobuf parser resolved
+I YouTubeHideAds: Downloads offline response hook installed
+I YouTubeHideAds: Music download current-track hook installed
+I YouTubeHideAds: Downloads policy refresh hooks installed
+I YouTubeHideAds: Downloads plain-stream request hook installed
+I YouTubeHideAds: Downloads activity command router installed
+I YouTubeHideAds: Downloads quality limit hook installed
+I YouTubeHideAds: YouTube Premium header hook installed
+I YouTubeHideAds: SponsorBlock seekbar constructor candidates=1
+I YouTubeHideAds: SponsorBlock seekbar draw candidates=1
+I YouTubeHideAds: SponsorBlock seekbar rectangle candidates=1
+I YouTubeHideAds: SponsorBlock seekbar Canvas hook installed with typed rectangle
+I YouTubeHideAds: Background playback player observer installed at startup
+I YouTubeHideAds: Shopping shelf caption inset hook installed
+I YouTubeHideAds: Ad policy self-check passed (70 cases)
+I YouTubeHideAds: Video ad activation hook installed
+I YouTubeHideAds: Player ad layout hook installed
+I YouTubeHideAds: Ad component hook installed
+I YouTubeHideAds: Premium offer unresolved/ambiguous; left unchanged
+I YouTubeHideAds: Fullscreen dialog hook installed
+I YouTubeHideAds: Typed engagement panel identifier resolved
+I YouTubeHideAds: Engagement ad panel hook installed
+I YouTubeHideAds: SponsorBlock self-check passed (277 cases)
+I YouTubeHideAds: SponsorBlock network self-check (18 cases)=true
+I YouTubeHideAds: SponsorBlock controls self-check (20 cases)=true
+I YouTubeHideAds: SponsorBlock integration self-check (67 cases)=true
+I YouTubeHideAds: SponsorBlock player hook installed
+I YouTubeHideAds: Player seek source: SEEK_SOURCE_UNKNOWN
+I YouTubeHideAds: Player video ID and seek bridge resolved
+I YouTubeHideAds: Player duration and active-generation bridge resolved
+I YouTubeHideAds: Shorts ad selection hook installed
+I YouTubeHideAds: Ad hook discovery finished
+I YouTubeHideAds: Shorts feed removal hooks installed (paired, insert, response, restore, seed)
+I YouTubeHideAds: Playables typed element serializer resolved
+I YouTubeHideAds: Feed post row filter installed
+I YouTubeHideAds: Fullscreen swipe state hook installed; touch binds to the actual player Activity
+I YouTubeHideAds: Feed context bindings resolved height=d touch=k
+I YouTubeHideAds: AI/audio self-check (60 cases)=true
+I YouTubeHideAds: Original audio hook installed: public final void atba.a(aqcz)
+I YouTubeHideAds: Playback speed hook installed
+I YouTubeHideAds: Captions hook installed: public final void atzn.p(asmf)
+I YouTubeHideAds: Return YouTube Dislike ready
+I YouTubeHideAds: Speed button hook installed
+I YouTubeHideAds: Loop video hook installed
+I YouTubeHideAds: Tap to seek hook installed
+I YouTubeHideAds: Default video quality hooks installed
+I YouTubeHideAds: DeArrow thumbnail hook installed
+I YouTubeHideAds: Settings lifecycle hook installed
+I YouTubeHideAds: Music background playback self-check passed (12 cases)
+I YouTubeHideAds: Background playback candidates: [public static boolean aaqk.l(ammo)]
+I YouTubeHideAds: Background playback candidates: [public final void joa.c(int, hvz, boolean)]
+I YouTubeHideAds: Music background playback hooks installed (eligibility, kids policy)
+I YouTubeHideAds: Music Premium UI self-check passed (15 cases)
+I YouTubeHideAds: Music Premium role account: Lixi;->l()V
+I YouTubeHideAds: Music Premium role membership: Laijk;->ak()Ljava/lang/CharSequence;
+I YouTubeHideAds: Music Premium role floating layout: Lcom/google/android/apps/youtube/music/activities/MusicActivity;->d()Landroid/view/View;
+I YouTubeHideAds: Music Premium role navigation enum converter: Lamab;->a(I)Lamab;
+I YouTubeHideAds: Music Premium role navigation: Lhix;->a(Ljava/lang/Object;)V
+I YouTubeHideAds: Music Premium UI hooks installed (account, membership, Upgrade tab, mealbar)
+I YouTubeHideAds: Music audio policy/scope self-check passed (12 cases)
+I YouTubeHideAds: Music exclusive audio hooks installed (capability, scoped external restriction)
+I YouTubeHideAds: Music Audio/Video counterpart self-check passed (39 cases)
+I YouTubeHideAds: Music Audio/Video queue discovery accepted: enqueue
+I YouTubeHideAds: Music Audio/Video queue discovery accepted: storage
+I YouTubeHideAds: Music Audio/Video queue discovery accepted: index and displays
+I YouTubeHideAds: Music Audio/Video queue discovery accepted: remover
+I YouTubeHideAds: Music Audio/Video queue discovery accepted: ID, executor and constructor
+I YouTubeHideAds: Music Audio/Video queue discovery accepted: deoptimization
+I YouTubeHideAds: Music Audio/Video queue roles installed
+I YouTubeHideAds: Music Audio/Video Activity dispatcher installed
+I YouTubeHideAds: Downloads protocol self-check passed (12 cases)
+I YouTubeHideAds: Downloads Music album header hook installed
+I YouTubeHideAds: Downloads Music bottom sheet opener hook installed
+I YouTubeHideAds: Downloads Music menu opener hook installed
+I YouTubeHideAds: Downloads command hook installed
+I YouTubeHideAds: Downloads offlineability hook installed
+I YouTubeHideAds: Downloads host protobuf parser resolved
+I YouTubeHideAds: Downloads offline response hook installed
+I YouTubeHideAds: Music download current-track hook installed
+I YouTubeHideAds: Downloads policy refresh hooks installed
+I YouTubeHideAds: Downloads plain-stream request hook installed
+I YouTubeHideAds: Downloads activity command router installed
+I YouTubeHideAds: Downloads quality limit hook installed
+I YouTubeHideAds: Music welcome offer self-check passed (12 cases)
+I YouTubeHideAds: Music welcome offer binding: Lsuq;->d(Lamwq;)V
+I YouTubeHideAds: Music welcome offer hook installed
+I YouTubeHideAds: Music ad self-check passed (26 cases)
+I YouTubeHideAds: Playables typed element serializer resolved
+I YouTubeHideAds: Ad component hook installed
+I YouTubeHideAds: Fullscreen dialog hook installed
+I YouTubeHideAds: Music video ad activation hook installed
+I YouTubeHideAds: Music ad hook discovery finished
+I YouTubeHideAds: Settings lifecycle hook installed
+I YouTubeHideAds: Music settings root page hook installed
+I YouTubeHideAds: Music application ad snapshot: [1, 1, 1, 1, 1, 1, 1, 1, 1]
+I YouTubeHideAds: Music exclusive audio authorized: audio-only capability
+I YouTubeHideAds: Music Audio/Video queue captured
+I YouTubeHideAds: Music Audio/Video Activity resume callback received
+I YouTubeHideAds: Music Audio/Video Music Activity matched
+I YouTubeHideAds: Music Premium UI hidden: Upgrade tab

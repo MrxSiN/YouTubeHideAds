@@ -1,0 +1,50 @@
+R 931879661e1a70880cbc510097ed7706bac11383b91120a7c0bab7f2a8485dde
+F850
+define @install_music_download_menus_and_album
+(T0,T1,T2)->()
+B0(P0:T0,P1:T1,P2:T2)
+N0 constant 4 -> T3
+N1 call.foreign entity=bf8b4bf796c252127609bd2bdbbb01f1e3e62de25367c3f0285e23e77d87fdad -> T4
+N2 call.direct entity=F137 N1 N0 -> T5
+N3 call.direct entity=F369 P1 N2 -> T4
+N4 call.foreign entity=fda2a2aa73d5041d1c6c8156152c9c648f91dc52695135e9973feac79603b2b8 N3 -> T6
+N5 call.foreign entity=92286b7703bbf8a794e4c2874a171380f2ce9c9972e63ff3026c819f25c3cda4 N4 -> T7
+N6 call.direct entity=F862 P0 P1 P2
+cbr N5 B1() B3()
+B1()
+N7 call.direct entity=F216 N3 P2 -> T8
+N8 function.address entity=F155 -> T9
+N9 call.direct entity=F520 P0 N7 N8
+N10 call.foreign entity=7a39d8f3f9a40ae57d35b6a35f95620acfc5eb38e66ad514dffe08f6878968c2 -> T4
+N11 call.direct entity=F393 N10
+N12 call.direct entity=F568 N3 -> T4
+N13 call.foreign entity=817842fd9c77548be5ad98113adf8b506079fe1ebfdc7ea8c56ad19427dfd9c6 -> T4
+N14 call.direct entity=F137 N13 N0 -> T5
+N15 call.foreign entity=5bde0e7ecd4d038f5f643dd2eaab7c13aa35917a7799b07dcd0fff8df2505095 N14 N12 -> T5
+N16 call.direct entity=F369 P1 N14 -> T4
+N17 call.foreign entity=fda2a2aa73d5041d1c6c8156152c9c648f91dc52695135e9973feac79603b2b8 N16 -> T6
+N18 call.foreign entity=92286b7703bbf8a794e4c2874a171380f2ce9c9972e63ff3026c819f25c3cda4 N17 -> T7
+cbr N18 B2() B3()
+B2()
+N19 call.direct entity=F216 N16 P2 -> T8
+N20 function.address entity=F745 -> T9
+N21 call.direct entity=F520 P0 N19 N20
+N22 call.foreign entity=d682b3e9bd719835a00ec5074db765ecda556a3459f3cbb23fc1bf55d6ccdc2e -> T4
+N23 call.direct entity=F393 N22
+ret
+B3()
+N24 call.foreign entity=8bb8e1be1f5df82b72fb9c4dc1415de44a897c59a43654dc07849a8224dec382 -> T4
+N25 call.direct entity=F393 N24
+ret
+T0 form2 99e56255a000766fcf07744a4cf4f4e24aea9eacc28cc75e89b777612fbcaa80
+T1 form2 aaa90629e1990fec87d368cf7a285791380d040df80e4181ee3164a1f7985b73
+T2 form2 2a21a849c41269863c6b507f63d6be4f1ed58e423cc21ea4083734572c3962e4
+T3 bits32
+T4 form2 dc505a06f2802d6ec42fa8c159f8c828345ce2cb62acdb6cf0864f34809f2777
+T5 form2 4c157c294bfa4e4e3c1810657055ab7402b16cb7d3c961e50cc28d3a87910cb5
+T6 form2 aa2c05c07379e5eb8672fd2c37d668bbfd46872b56fb6327c63fba8ad11fe127
+T7 bits1
+T8 form2 20cce57657ab4086b3803ca35bcef004e99410ad05a2fd2dd15ac6938af7842c
+T9 form2 fe7b1b7536bb80a74179f5072cdc0d64f6dfcee6c3d17259d59e00e1994095f8
+end
+replace F850 @install_music_download_menus_and_album

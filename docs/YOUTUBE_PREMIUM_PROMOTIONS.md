@@ -13,6 +13,13 @@ over-budget payload returns unchanged. Bounds are one MiB at the root, 64 KiB pe
 256 bytes per leaf, depth 12, 8,192 parser steps, and a breadth-first limit of 512 nodes/four MiB.
 The [contract](../contracts/youtube_premium_inputs.json) records field numbers and exclusions.
 
+The same switch hides Home feed Premium shelves, such as "Download, watch offline, and game on with YouTube
+Premium" with Featured videos and a trial button. A shelf matches when its root `horizontal_shelf` or
+`horizontal_shelf_slots` element holds the Premium browse ID `SPunlimited` in its own payload. History and Playlists
+shelves are excluded, because a playlist's **Play next in queue** item also holds that ID. Videos inside other
+shelves are never matched, because only the root of a shelf is checked.
+[Transaction](../source/xax/transactions/premium-home-shelf-20261216/README.md).
+
 The behavior reference is Morphe's AdsFilter/LayoutComponentsFilter at
 [`31234a8465683a389bcfba25ad636fd1cd38fd02`](https://github.com/MorpheApp/morphe-patches/tree/31234a8465683a389bcfba25ad636fd1cd38fd02).
 Implementation is native XAX with existing BF authorization and the established guarded startup,

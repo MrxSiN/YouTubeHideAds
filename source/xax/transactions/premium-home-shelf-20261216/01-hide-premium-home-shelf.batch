@@ -1,0 +1,93 @@
+R a453c12e63a9a71c34bd8e22e3c81e804fd8a7877d609996f86cf0fc01c9f357
+F364
+define @shelf_prefix
+object 6 0x5f666f726569676e2d66756e6374696f6e2d7631076a766d2d6c6463106a6176612f6c616e672f537472696e6710686f72697a6f6e74616c5f7368656c660001dc505a06f2802d6ec42fa8c159f8c828345ce2cb62acdb6cf0864f34809f2777
+end
+define @shelf_root
+object 6 0x9f01666f726569676e2d66756e6374696f6e2d7631076a766d2d6c6463106a6176612f6c616e672f537472696e67505e686f72697a6f6e74616c5f7368656c66283f3a5f736c6f7473293f5c2e65283f3a6d6c293f283f3a2d5b612d7a5d2b292a5c7c5b5e7c5d2b5c7c283f3a5b412d5a612d7a5d2b547970655c7c292b240001dc505a06f2802d6ec42fa8c159f8c828345ce2cb62acdb6cf0864f34809f2777
+end
+define @history_browse
+object 6 0x58666f726569676e2d66756e6374696f6e2d7631076a766d2d6c6463106a6176612f6c616e672f537472696e67094645686973746f72790001dc505a06f2802d6ec42fa8c159f8c828345ce2cb62acdb6cf0864f34809f2777
+end
+define @playlists_browse
+object 6 0x65666f726569676e2d66756e6374696f6e2d7631076a766d2d6c6463106a6176612f6c616e672f537472696e67164645706c61796c6973745f6167677265676174696f6e0001dc505a06f2802d6ec42fa8c159f8c828345ce2cb62acdb6cf0864f34809f2777
+end
+define @premium_home_shelf
+(T0,T1)->(T2)
+B0(P0:T0,P1:T1)
+N0 call.foreign entity=@shelf_prefix -> T0
+N1 call.foreign entity=a4f9fa8ab1479e252c58b20d5d2a57ee4c309cb229bc1c4b002040ce6e15b7d0 P0 N0 -> T2
+cbr N1 B1() B2()
+B1()
+N2 call.foreign entity=@shelf_root -> T0
+N3 call.foreign entity=4d58c6e6848cb84dc21432394c2bcc1cada396117d7bbb84d3851f056fb49c8b P0 N2 -> T2
+cbr N3 B3() B2()
+B2()
+N4 constant 0 -> T2
+ret N4
+B3()
+N5 call.foreign entity=78ac9775cb05ae6cfb93a4d834cadc615947bc79285c49f53b0d649754c79c53 -> T0
+N6 call.foreign entity=004161e4a0d493fa480c5c983b39248e86822f9a8a1e55c406e3931ff37317b0 P1 N5 -> T0
+N7 call.foreign entity=05430b6e3332145b123f2e9720d909e0d6d3ea9dade93a9174929f264ab4f7ef -> T0
+N8 call.foreign entity=72ff4121f3685b97cee6ad119caf45eb17400ced1f42646ee82200b7d4de4219 N7 -> T3
+N9 call.foreign entity=e2bbc3a65bf52d7dd3e1305ed85dfeee64e4bd9ec3d4a5c56bc1b71e1f567032 N6 N8 -> T2
+cbr N9 B4() B2()
+B4()
+N10 call.foreign entity=@history_browse -> T0
+N11 call.foreign entity=72ff4121f3685b97cee6ad119caf45eb17400ced1f42646ee82200b7d4de4219 N10 -> T3
+N12 call.foreign entity=e2bbc3a65bf52d7dd3e1305ed85dfeee64e4bd9ec3d4a5c56bc1b71e1f567032 N6 N11 -> T2
+cbr N12 B2() B5()
+B5()
+N13 call.foreign entity=@playlists_browse -> T0
+N14 call.foreign entity=72ff4121f3685b97cee6ad119caf45eb17400ced1f42646ee82200b7d4de4219 N13 -> T3
+N15 call.foreign entity=e2bbc3a65bf52d7dd3e1305ed85dfeee64e4bd9ec3d4a5c56bc1b71e1f567032 N6 N14 -> T2
+cbr N15 B2() B6()
+B6()
+N16 constant 1 -> T2
+ret N16
+T0 form2 dc505a06f2802d6ec42fa8c159f8c828345ce2cb62acdb6cf0864f34809f2777
+T1 form2 d439fdd7e3e3777a18f2320ef32b3d3430792469c10a0c6a91d797671ea6d19e
+T2 bits1
+T3 form2 4c217ab08a085f6a695ef07607efe5b367d1034f0a7772f4849017bddf2da72f
+end
+define @premium_component
+(T0,T1)->(T2)
+B0(P0:T0,P1:T1)
+N0 call.foreign entity=9ee00a81ae018c2dd2c4c659ce8f69b31d6ad3d820df4d889cdc41822faa5988 -> T3
+N1 constant 5 -> T4
+N2 call.foreign entity=e60fa7b08cca3873e99dbfe879d6af2dceda0b4b040c2bbc1a46bd2e3061ee16 N0 N1 -> T5
+N3 call.foreign entity=92286b7703bbf8a794e4c2874a171380f2ce9c9972e63ff3026c819f25c3cda4 N2 -> T2
+cbr N3 B1() B4()
+B1()
+N4 call.foreign entity=43127e660ae69131d21d8988dfc054b28cd98e4d8a08e9b6e5fbcc0229e54283 N2 -> T6
+N5 call.foreign entity=13e288462c34d1a9ab4cd6bd21f6740cee5a72a03917e69f07e983c9ef2c27c6 N4 -> T4
+N6 constant 9 -> T4
+N7 int.compare N5 N6 -> T2 [1]
+cbr N7 B2() B4()
+B2()
+N8 constant 7 -> T4
+N9 call.foreign entity=00833da50333053c6e3f9b2cac71b8fb7fbb399d71765f8c36f9914b159df5e7 N4 N8 -> T7
+N10 constant 1 -> T7
+N11 int.compare N9 N10 -> T2 [1]
+cbr N11 B3() B4()
+B3()
+N12 call.direct entity=F26 P1 -> T6
+N13 call.direct entity=F706 N12 -> T2
+N14 call.direct entity=@premium_home_shelf P0 N12 -> T2
+N15 bit.or N13 N14 -> T2
+N16 constant 1 -> T2
+N17 call.direct entity=F59 N11 N15 N16 -> T2
+ret N17
+B4()
+N18 constant 0 -> T2
+ret N18
+T0 form2 dc505a06f2802d6ec42fa8c159f8c828345ce2cb62acdb6cf0864f34809f2777
+T1 form2 0cc6f1ce379920ffd8ab2ff2161ab2dee840ff3e5068358945b5984a4224660c
+T2 bits1
+T3 form2 aaa90629e1990fec87d368cf7a285791380d040df80e4181ee3164a1f7985b73
+T4 bits32
+T5 form2 aa2c05c07379e5eb8672fd2c37d668bbfd46872b56fb6327c63fba8ad11fe127
+T6 form2 d439fdd7e3e3777a18f2320ef32b3d3430792469c10a0c6a91d797671ea6d19e
+T7 bits8
+end
+replace F364 @premium_component

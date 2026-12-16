@@ -1,5 +1,11 @@
 # Feature coverage
 
+Release **1.5.1** (versionCode 171) adds the quality sheet's public iOS fallback (issue #31), YouTube Music song-menu,
+album, retry and verified M4A downloads, and Home feed Premium shelf removal. Downloads were checked on the Pixel 8
+Pro. The Premium shelf was covered by a startup self-check only, because YouTube did not serve it during testing.
+[Release checks](../evidence/release_1_5_1_20261216/README.md) ·
+[Premium shelf](../evidence/premium_home_shelf_20261216/README.md).
+
 The development build after 1.4.4 adds **Hide posts in Shorts** (Shorts page, off by default), places the swipe
 indicators as on a 16:9 screen, reports **OK** / **Not detected** on Compatibility & diagnostics, and optimizes the
 post filters and swipe indicator updates. Tested on the Pixel 8 Pro (YouTube 21.47.483) and the Pixel 11 Pro

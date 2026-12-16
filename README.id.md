@@ -19,7 +19,7 @@
 
 ## Fitur
 
-- **Iklan dihapus sebelum tampil:** iklan video dan Shorts, iklan di beranda dan pencarian, promosi Premium dan layar penuh. Tanpa ruang kosong.
+- **Iklan dihapus sebelum tampil:** iklan video dan Shorts, iklan di beranda dan pencarian, promosi Premium dan layar penuh (termasuk rak Premium di beranda). Tanpa ruang kosong.
 - **SponsorBlock bawaan**, dengan segmen berwarna di bilah geser dan tombol di pemutar untuk lompat manual, memberi suara, dan mengirim segmen.
 - **Pemutar:** kecepatan dan kualitas default, bahasa teks pilihan, putar di latar belakang, audio asli, ingat posisi siaran langsung, ketuk untuk mencari, ulang, tombol kecepatan, dan jumlah Return YouTube Dislike.
 - **Gestur:** geser untuk kecerahan di kiri dan volume di kanan saat layar penuh, tidak pernah di atas live chat, panel, atau lembar Video lainnya. Indikatornya diletakkan seperti pada layar 16:9, jauh dari kamera punch-hole.
@@ -27,7 +27,7 @@
 - **Shorts:** sembunyikan tombol dan panel tertentu, sembunyikan postingan komunitas di pemutar Shorts, dan lewati Shorts siaran langsung.
 - **Setelan bergaya YouTube** di **Anda → Setelan → YouTube Hide Ads**, dalam bahasa YouTube (10 bahasa): tampilannya sama dengan Setelan YouTube sendiri, dengan satu halaman per bagian.
 - **Statistik:** dasbor lokal iklan yang dihapus (7 hari terakhir, per jenis) dan waktu yang dihemat SponsorBlock. Tanpa akun, riwayat, ID video, atau jaringan.
-- **Unduhan:** pilih kualitas (hingga 4K) dan simpan langsung ke `Download/YouTube`, atau serahkan ke pengelola unduhan seperti 1DM lengkap dengan suara. Lihat [unduhan](docs/DOWNLOADS.md).
+- **Unduhan:** pilih kualitas (hingga 4K) dan simpan langsung ke `Download/YouTube`, atau serahkan ke pengelola unduhan seperti 1DM lengkap dengan suara. Di YouTube Music, unduh lagu dari menunya dan album dari halamannya, di aplikasi atau sebagai M4A. Lihat [unduhan](docs/DOWNLOADS.md).
 
 Tambahan baru nonaktif secara default. Semua setelan dan nilai defaultnya tercantum di [dokumentasi](docs/README.md#settings-and-defaults).
 
@@ -45,6 +45,7 @@ Membutuhkan Android 9 atau lebih baru di arm64, dan root untuk framework. Moduln
 
 | YouTube | Modul | Status |
 |---|---|---|
+| 21.49.127, YouTube Music 9.50.51 | 1.5.1 (build 171) | ✅ Berfungsi |
 | 21.49.127, YouTube Music 9.47.52 | 1.5.0 (build 170) | ✅ Berfungsi |
 | 21.47.483, YouTube Music 9.47.52 | 1.5.0 (build 170) | ✅ Berfungsi |
 | 21.47.483, YouTube Music 9.47.52 | 1.4.4 (build 169) | ✅ Berfungsi |
@@ -56,7 +57,7 @@ Membutuhkan Android 9 atau lebih baru di arm64, dan root untuk framework. Moduln
 | 21.43.523 | 1.2.0 | ✅ Berfungsi |
 | 21.42.243 | 1.1.0 | ✅ Berfungsi |
 
-Diuji di Pixel 8 Pro dengan Android 17 dan Vector 2.2. Build pengembangan setelah 1.4.4 juga diperiksa di Pixel 11 Pro dengan YouTube 21.49.127, yang tidak lagi memiliki tampilan penawaran Premium. YouTube mengganti nama kelas internalnya di sebagian besar
+Diuji di Pixel 8 Pro dan Pixel 11 Pro dengan Android 17 dan Vector 2.2. YouTube 21.49 tidak lagi memiliki tampilan penawaran Premium, jadi Kompatibilitas & diagnostik menampilkan satu sakelar itu sebagai Tidak terdeteksi. YouTube mengganti nama kelas internalnya di sebagian besar
 pembaruan. Modul menemukan lagi targetnya berdasarkan strukturnya, dan mematikan fitur daripada menebak
 saat tidak bisa. Riwayat: [catatan perubahan](CHANGELOG.md) · detail: [kompatibilitas](docs/COMPATIBILITY.md).
 

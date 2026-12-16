@@ -1,0 +1,5 @@
+12-13 09:48:47.074 14209 14209 I YouTubeHideAds: Music Premium UI self-check passed (15 cases)
+12-13 09:48:47.248 14209 14209 I YouTubeHideAds: Downloads protocol self-check passed (12 cases)
+12-13 09:48:47.270 14209 14209 I YouTubeHideAds: Downloads Music album header hook installed
+12-13 09:48:54.156 14209 14209 I YouTubeHideAds: Downloads: Music album header offer routed
+12-13 09:48:58.832 14209 14209 I YouTubeHideAds: Downloads native save command constructed

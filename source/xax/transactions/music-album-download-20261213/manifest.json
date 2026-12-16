@@ -1,0 +1,20 @@
+{
+  "schema": "youtubehideads-native-transactions-v1",
+  "baseline_commit": "ac1fcde6b882b8dd3acad94413e95a8e4d84ff43",
+  "baseline_source_sha256": "9cde7ddcf019fb1930eaa73a218358fc7ae80d24df8ab4b83ba631ae6b8408d5",
+  "baseline_root": "c51fc864c16ca88fbab381ddabb18636fec8829fa67afbfe1cafc9213e0b8127",
+  "toolchains": "../../../../toolchains.json",
+  "stages": [
+    {
+      "transaction": "01-route-music-album-download.batch",
+      "sha256": "b2fdd1c4071cd7eeea99efeb13663fc4cededd8aeb38689afab6be18882f4814",
+      "input_root": "c51fc864c16ca88fbab381ddabb18636fec8829fa67afbfe1cafc9213e0b8127",
+      "output_root": "931879661e1a70880cbc510097ed7706bac11383b91120a7c0bab7f2a8485dde",
+      "output_sha256": "4f061e864356f64b4b79ae2c3d08cef468d48b6bc299226cc691a630abf10957",
+      "verification": "EXECUTED"
+    }
+  ],
+  "final_root": "931879661e1a70880cbc510097ed7706bac11383b91120a7c0bab7f2a8485dde",
+  "final_source_sha256": "4f061e864356f64b4b79ae2c3d08cef468d48b6bc299226cc691a630abf10957",
+  "XAX_REQUIRE_NATIVE": "1"
+}

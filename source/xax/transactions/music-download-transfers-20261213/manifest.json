@@ -1,0 +1,36 @@
+{
+  "schema": "youtubehideads-native-transactions-v1",
+  "baseline_commit": "5ba18885cb0f0269bd9edf729e2235cf3ba9a15a",
+  "baseline_source_sha256": "393d6ca3650c8d43ff80d201b9ad7ac8fc77542bf910dce4c564fe4f148799f7",
+  "baseline_root": "a9fc7be17bac3614461e443f1e8ddc1de26afcf02c540139a635745aae9c7f31",
+  "toolchains": "../../../../toolchains.json",
+  "stages": [
+    {
+      "transaction": "01-hide-current-song-setting.batch",
+      "sha256": "091d76bc7b1bb8d9a821c2c2354a4a82f82296d73c76fd0a71fecd516dfb22ac",
+      "input_root": "a9fc7be17bac3614461e443f1e8ddc1de26afcf02c540139a635745aae9c7f31",
+      "output_root": "747c83d02fc86684224b37d4081281c1e0601c8de6683f5c5dcb7def27e05fff",
+      "output_sha256": "a6ef4f06622430501412b5a9d594715c5aad8e4d2d06702c39d9d1b42474c9bf",
+      "verification": "EXECUTED"
+    },
+    {
+      "transaction": "02-check-music-audio-links.batch",
+      "sha256": "bc38b882a710df3eed18853c246a3e01ae4da1b00ca70ac320dc63e84ce5a4ea",
+      "input_root": "747c83d02fc86684224b37d4081281c1e0601c8de6683f5c5dcb7def27e05fff",
+      "output_root": "f6c725185678d81b509bcbbd45092611fc7990954816ad1c35922205e86877bb",
+      "output_sha256": "746d57ceb93c693a3d842676474c2e59f0d8fd2c0d0d81afa0cff26403f0e0c7",
+      "verification": "EXECUTED"
+    },
+    {
+      "transaction": "03-require-verified-audio-link.batch",
+      "sha256": "7c24f04b2bbb0ea47f254be092d0af0be6fde674da4cc4b477ed0f2746a92fe4",
+      "input_root": "f6c725185678d81b509bcbbd45092611fc7990954816ad1c35922205e86877bb",
+      "output_root": "d0e4ad009dd2541141df3bc56584001594bb38f417a0ee65ba175cddb8338a93",
+      "output_sha256": "247396c85ee5917b93c2b249ef5c7d0e68720eb6194c99fd27101baf588fc848",
+      "verification": "EXECUTED"
+    }
+  ],
+  "final_root": "d0e4ad009dd2541141df3bc56584001594bb38f417a0ee65ba175cddb8338a93",
+  "final_source_sha256": "247396c85ee5917b93c2b249ef5c7d0e68720eb6194c99fd27101baf588fc848",
+  "XAX_REQUIRE_NATIVE": "1"
+}

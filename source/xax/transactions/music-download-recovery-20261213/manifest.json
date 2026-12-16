@@ -1,0 +1,28 @@
+{
+  "schema": "youtubehideads-native-transactions-v1",
+  "baseline_commit": "585d8350e982c52f459cb149ee7c068c6a6aab46",
+  "baseline_source_sha256": "247396c85ee5917b93c2b249ef5c7d0e68720eb6194c99fd27101baf588fc848",
+  "baseline_root": "d0e4ad009dd2541141df3bc56584001594bb38f417a0ee65ba175cddb8338a93",
+  "toolchains": "../../../../toolchains.json",
+  "stages": [
+    {
+      "transaction": "01-resubmit-failed-music-download.batch",
+      "sha256": "122bce42f574daa6c5499c997d798c160de0c8c7ee43b10807dc74a1d30888b2",
+      "input_root": "d0e4ad009dd2541141df3bc56584001594bb38f417a0ee65ba175cddb8338a93",
+      "output_root": "554e6a7bb035eead4ea91353e6aeda3e25e1a102a32777243523f8f98a6f8db2",
+      "output_sha256": "eeaf29746ecbfc88100627b844d3cd3207f58912caeea8b3e4a98e1b73d6d0cb",
+      "verification": "EXECUTED"
+    },
+    {
+      "transaction": "02-remove-music-download-badge.batch",
+      "sha256": "f60b55ef8771e8e3ba1995df0cb230e225ff6e7e1f4c8698cd72a29574a45060",
+      "input_root": "554e6a7bb035eead4ea91353e6aeda3e25e1a102a32777243523f8f98a6f8db2",
+      "output_root": "c51fc864c16ca88fbab381ddabb18636fec8829fa67afbfe1cafc9213e0b8127",
+      "output_sha256": "9cde7ddcf019fb1930eaa73a218358fc7ae80d24df8ab4b83ba631ae6b8408d5",
+      "verification": "EXECUTED"
+    }
+  ],
+  "final_root": "c51fc864c16ca88fbab381ddabb18636fec8829fa67afbfe1cafc9213e0b8127",
+  "final_source_sha256": "9cde7ddcf019fb1930eaa73a218358fc7ae80d24df8ab4b83ba631ae6b8408d5",
+  "XAX_REQUIRE_NATIVE": "1"
+}
