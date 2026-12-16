@@ -22,6 +22,14 @@
     "required_own_payload_marker": "SPunlimited",
     "effect": "existing native EmptyComponent replacement"
   },
+  "home_shelf": {
+    "root_path": "^horizontal_shelf(?:_slots)?\\.e(?:ml)?(?:-[a-z]+)*\\|[^|]+\\|(?:[A-Za-z]+Type\\|)+$",
+    "required_own_payload_marker": "SPunlimited",
+    "excluded_own_payload_markers": ["FEhistory", "FEplaylist_aggregation"],
+    "maximum_payload_bytes": 1048576,
+    "effect": "existing native EmptyComponent replacement",
+    "reference": "Morphe AdsFilter premiumShelf at b3a2b2317"
+  },
   "decoder_discovery": "unique private static Field getter using buf and Class.getDeclaredField; related unique static byte-array decoder using Field.get",
   "unmatched_or_malformed": "preserve the entire original payload",
   "authorization": "existing Brainfuck AND3 policy and fresh shared Premium snapshot"

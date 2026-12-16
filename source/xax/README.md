@@ -1,4 +1,7 @@
-Current canonical source [installs the Music album hook on its own](transactions/review-fixes-20261216/README.md)
+Current canonical source adds [Home feed Premium shelf removal](transactions/premium-home-shelf-20261216/README.md)
+(store SHA-256 `24d2753f26df9b7e132bc479c4eb5bc3ace5410d62c124949fa04129b46811c5`).
+
+The preceding change [installs the Music album hook on its own](transactions/review-fixes-20261216/README.md)
 (store SHA-256 `fecdceaf26a8329e22faa3cfad7592ac15842cd8a8845b9310d98f658667810e`).
 
 The preceding change adds [Music album header downloads](transactions/music-album-download-20261213/README.md)
