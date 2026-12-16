@@ -1,4 +1,7 @@
-Current canonical source adds [Music album header downloads](transactions/music-album-download-20261213/README.md)
+Current canonical source [installs the Music album hook on its own](transactions/review-fixes-20261216/README.md)
+(store SHA-256 `fecdceaf26a8329e22faa3cfad7592ac15842cd8a8845b9310d98f658667810e`).
+
+The preceding change adds [Music album header downloads](transactions/music-album-download-20261213/README.md)
 (store SHA-256 `4f061e864356f64b4b79ae2c3d08cef468d48b6bc299226cc691a630abf10957`).
 
 The preceding change adds [Music download recovery and Home menu badge removal](transactions/music-download-recovery-20261213/README.md)

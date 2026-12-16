@@ -15,10 +15,15 @@ downloads pass the album's Music playlist link to the configured downloader or A
 Download labels and guidance use English fallbacks. Physical checks and untested cases are recorded in the dated
 evidence: [build 162](../evidence/downloads_20261117/README.md), [1DM and share sheet](../evidence/downloads_1dm_20261202/README.md),
 [quality sheet](../evidence/settings_downloads_20261206/README.md),
+[picker stream fallback](../evidence/download_picker_fallback_20261212/README.md),
+[Music download fallback](../evidence/music_download_fallback_20261212/README.md),
 [Music song menus](../evidence/music_menu_download_20261212/README.md),
 [Music audio handoff](../evidence/music_download_transfers_20261213/README.md),
 [Music download recovery](../evidence/music_download_recovery_20261213/README.md) and
 [Music album downloads](../evidence/music_album_download_20261213/README.md).
+Not yet run on a device: a forced Music iOS fallback, a controlled HTTP 403 retry, and an album link
+reaching an external downloader past the share sheet. In-app Music transfers can still end in Music's
+error state; tapping Download again resubmits them.
 
 Enable In-app downloads to save the current player item using the host's offline library and
 quality selection. YouTube has a download button beside its player controls and a current-video

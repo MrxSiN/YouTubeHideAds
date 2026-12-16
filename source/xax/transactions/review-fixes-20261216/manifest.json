@@ -1,0 +1,20 @@
+{
+  "schema": "youtubehideads-native-transactions-v1",
+  "baseline_commit": "854a1b1a0421c98f8b68600efccc537d9b0c1aad",
+  "baseline_source_sha256": "4f061e864356f64b4b79ae2c3d08cef468d48b6bc299226cc691a630abf10957",
+  "baseline_root": "931879661e1a70880cbc510097ed7706bac11383b91120a7c0bab7f2a8485dde",
+  "toolchains": "../../../../toolchains.json",
+  "stages": [
+    {
+      "transaction": "01-install-album-hook-first.batch",
+      "sha256": "e0f4a9f3031b94b268dfb9314562c90b1c4f80e043dabe18294f0a3955df12e2",
+      "input_root": "931879661e1a70880cbc510097ed7706bac11383b91120a7c0bab7f2a8485dde",
+      "output_root": "a453c12e63a9a71c34bd8e22e3c81e804fd8a7877d609996f86cf0fc01c9f357",
+      "output_sha256": "fecdceaf26a8329e22faa3cfad7592ac15842cd8a8845b9310d98f658667810e",
+      "verification": "EXECUTED"
+    }
+  ],
+  "final_root": "a453c12e63a9a71c34bd8e22e3c81e804fd8a7877d609996f86cf0fc01c9f357",
+  "final_source_sha256": "fecdceaf26a8329e22faa3cfad7592ac15842cd8a8845b9310d98f658667810e",
+  "XAX_REQUIRE_NATIVE": "1"
+}
