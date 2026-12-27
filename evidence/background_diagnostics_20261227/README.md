@@ -15,7 +15,8 @@ Development APK (still labelled 1.5.1/171) SHA-256 `1bf4dfc359b7a1d0a1efc86d9572
 | EXECUTED | Pixel 8 Pro | This build, Music, Home and then screen off | Audio continues. Exclusive audio hooks installed and authorized. |
 | EXECUTED | Pixel 8 Pro | Diagnostics page in YouTube and in Music | Every feature row read OK, matching the startup logs. |
 | EXECUTED | Pixel 11 Pro | This build, Music, Home and then screen off, phone locked | Audio continues. |
-| NOT RUN | Pixel 11 Pro | YouTube background playback and both diagnostics pages | The phone was locked; YouTube did not start the video and logged no background playback result. |
+| EXECUTED | Pixel 11 Pro | This build, YouTube, Home and then screen off | Audio continues. Earlier attempts with the phone locked did not start the video. |
+| EXECUTED | Pixel 11 Pro | Diagnostics page in YouTube and in Music | Every feature row seen read OK. Music's Premium promotions row was scrolled past without being read. |
 
 These two checks used earlier builds of the same change, before the Music diagnostics link was added:
 

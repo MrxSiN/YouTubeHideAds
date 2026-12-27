@@ -1,7 +1,7 @@
 # Tested compatibility
 
-The source after 1.5.1 passed background playback in YouTube **21.51.370** and Music **9.51.51** on the Pixel 8 Pro.
-On the Pixel 11 Pro only Music was checked. Release 1.5.1 does not support background playback on YouTube 21.51 or
+The source after 1.5.1 passed background playback in YouTube **21.51.370** and Music **9.51.51** on the Pixel 8 Pro and
+the Pixel 11 Pro. Release 1.5.1 does not support background playback on YouTube 21.51 or
 exclusive audio on Music 9.51. [Evidence](../evidence/background_diagnostics_20261227/README.md).
 
 Release **1.5.1** passed YouTube and YouTube Music startup on the Pixel 8 Pro (YouTube 21.49.127) and the Pixel 11 Pro
