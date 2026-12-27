@@ -135,7 +135,7 @@ the project's source license.
 
 ## Other dependencies and services
 
-- DexKit 2.3.0: prebuilt DEX/native input; inspected upstream terms identify LGPL-3.0.
+- DexKit 2.3.1 (2026-11-27, native parser crash fixes): prebuilt DEX/native input; inspected upstream terms identify LGPL-3.0.
 - flatbuffers-java 23.5.26 and kotlin-stdlib 2.4.10: prebuilt third-party DEX inputs, not authored app code.
 - libxposed API 102 / Vector 2.2: actual tested framework on the Pixel; no other framework is certified.
 - SponsorBlock: independently authored XAX prefix client and explicit community actions; API docs and pinned Morphe references are recorded in the SponsorBlock guide. No upstream client implementation was copied.

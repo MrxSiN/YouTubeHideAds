@@ -1,0 +1,57 @@
+I/YouTubeHideAds( 9112): Music background playback self-check passed (12 cases)
+I/YouTubeHideAds( 9112): Music background playback hooks installed (eligibility, kids policy)
+I/YouTubeHideAds( 9112): Music Premium UI self-check passed (15 cases)
+I/YouTubeHideAds( 9112): Music Premium role account: Ljbs;->l()V
+I/YouTubeHideAds( 9112): Music Premium role membership: Laiwu;->ao()Ljava/lang/CharSequence;
+I/YouTubeHideAds( 9112): Music Premium role floating layout: Lcom/google/android/apps/youtube/music/activities/MusicActivity;->d()Landroid/view/View;
+I/YouTubeHideAds( 9112): Music Premium role navigation enum converter: Lamnc;->a(I)Lamnc;
+I/YouTubeHideAds( 9112): Music Premium role navigation: Lhlw;->a(Ljava/lang/Object;)V
+I/YouTubeHideAds( 9112): Music Premium UI hooks installed (account, membership, Upgrade tab, mealbar)
+I/YouTubeHideAds( 9112): Music audio policy/scope self-check passed (12 cases)
+I/YouTubeHideAds( 9112): Music exclusive audio hooks installed (capability, scoped external restriction)
+I/YouTubeHideAds( 9112): Music Audio/Video counterpart self-check passed (39 cases)
+I/YouTubeHideAds( 9112): Music Audio/Video queue discovery accepted: enqueue
+I/YouTubeHideAds( 9112): Music Audio/Video queue discovery accepted: storage
+I/YouTubeHideAds( 9112): Music Audio/Video queue discovery accepted: index and displays
+I/YouTubeHideAds( 9112): Music Audio/Video queue discovery accepted: remover
+I/YouTubeHideAds( 9112): Music Audio/Video queue discovery accepted: ID, executor and constructor
+I/YouTubeHideAds( 9112): Music Audio/Video queue discovery accepted: deoptimization
+I/YouTubeHideAds( 9112): Music Audio/Video queue roles installed
+I/YouTubeHideAds( 9112): Music Audio/Video Activity dispatcher installed
+I/YouTubeHideAds( 9112): Downloads protocol self-check passed (12 cases)
+I/YouTubeHideAds( 9112): Downloads Music album header hook installed
+I/YouTubeHideAds( 9112): Downloads Music bottom sheet opener hook installed
+I/YouTubeHideAds( 9112): Downloads Music menu opener hook installed
+I/YouTubeHideAds( 9112): Downloads command hook installed
+I/YouTubeHideAds( 9112): Downloads offlineability hook installed
+I/YouTubeHideAds( 9112): Downloads host protobuf parser resolved
+I/YouTubeHideAds( 9112): Downloads offline response hook installed
+I/YouTubeHideAds( 9112): Music download current-track hook installed
+I/YouTubeHideAds( 9112): Downloads policy refresh hooks installed
+I/YouTubeHideAds( 9112): Downloads plain-stream request hook installed
+I/YouTubeHideAds( 9112): Downloads activity command router installed
+I/YouTubeHideAds( 9112): Downloads quality limit hook installed
+I/YouTubeHideAds( 9112): Music welcome offer self-check passed (12 cases)
+I/YouTubeHideAds( 9112): Music welcome offer binding: Ltbx;->d(Lanjl;)V
+I/YouTubeHideAds( 9112): Music welcome offer hook installed
+I/YouTubeHideAds( 9112): Music ad self-check passed (26 cases)
+I/YouTubeHideAds( 9112): Playables typed element serializer resolved
+I/YouTubeHideAds( 9112): Ad component hook installed
+I/YouTubeHideAds( 9112): Fullscreen dialog hook installed
+I/YouTubeHideAds( 9112): Music video ad activation hook installed
+I/YouTubeHideAds( 9112): Music ad hook discovery finished
+I/YouTubeHideAds( 9112): Settings lifecycle hook installed
+I/YouTubeHideAds( 9112): Music settings root page hook installed
+I/YouTubeHideAds( 9112): Music application ad snapshot: [1, 1, 1, 1, 1, 1, 1, 1, 1]
+I/YouTubeHideAds( 9112): Music exclusive audio authorized: audio-only capability
+I/YouTubeHideAds( 9112): Music Audio/Video queue captured
+I/YouTubeHideAds( 9112): Music Audio/Video Activity resume callback received
+I/YouTubeHideAds( 9112): Music Audio/Video Music Activity matched
+I/YouTubeHideAds( 9112): Music Premium UI hidden: Upgrade tab
+I/YouTubeHideAds( 9112): Music background playback authorized: kids policy
+I/YouTubeHideAds( 9112): Downloads command context captured
+I/YouTubeHideAds( 9112): Downloads resolver callback active
+I/YouTubeHideAds( 9112): Music background playback authorized: eligibility
+I/YouTubeHideAds( 9112): Music download current-track binding published
+I/YouTubeHideAds( 9112): Music video ad activation suppressed
+I/YouTubeHideAds( 9112): Music exclusive audio authorized: external playback restriction

@@ -1,0 +1,57 @@
+I/YouTubeHideAds(15855): Music background playback self-check passed (12 cases)
+I/YouTubeHideAds(15855): Music background playback hooks installed (eligibility, kids policy)
+I/YouTubeHideAds(15855): Music Premium UI self-check passed (15 cases)
+I/YouTubeHideAds(15855): Music Premium role account: Ljbs;->l()V
+I/YouTubeHideAds(15855): Music Premium role membership: Laiwu;->ao()Ljava/lang/CharSequence;
+I/YouTubeHideAds(15855): Music Premium role floating layout: Lcom/google/android/apps/youtube/music/activities/MusicActivity;->d()Landroid/view/View;
+I/YouTubeHideAds(15855): Music Premium role navigation enum converter: Lamnc;->a(I)Lamnc;
+I/YouTubeHideAds(15855): Music Premium role navigation: Lhlw;->a(Ljava/lang/Object;)V
+I/YouTubeHideAds(15855): Music Premium UI hooks installed (account, membership, Upgrade tab, mealbar)
+I/YouTubeHideAds(15855): Music audio policy/scope self-check passed (12 cases)
+I/YouTubeHideAds(15855): Music exclusive audio hooks installed (capability, scoped external restriction)
+I/YouTubeHideAds(15855): Music Audio/Video counterpart self-check passed (39 cases)
+I/YouTubeHideAds(15855): Music Audio/Video queue discovery accepted: enqueue
+I/YouTubeHideAds(15855): Music Audio/Video queue discovery accepted: storage
+I/YouTubeHideAds(15855): Music Audio/Video queue discovery accepted: index and displays
+I/YouTubeHideAds(15855): Music Audio/Video queue discovery accepted: remover
+I/YouTubeHideAds(15855): Music Audio/Video queue discovery accepted: ID, executor and constructor
+I/YouTubeHideAds(15855): Music Audio/Video queue discovery accepted: deoptimization
+I/YouTubeHideAds(15855): Music Audio/Video queue roles installed
+I/YouTubeHideAds(15855): Music Audio/Video Activity dispatcher installed
+I/YouTubeHideAds(15855): Downloads protocol self-check passed (12 cases)
+I/YouTubeHideAds(15855): Downloads Music album header hook installed
+I/YouTubeHideAds(15855): Downloads Music bottom sheet opener hook installed
+I/YouTubeHideAds(15855): Downloads Music menu opener hook installed
+I/YouTubeHideAds(15855): Downloads command hook installed
+I/YouTubeHideAds(15855): Downloads offlineability hook installed
+I/YouTubeHideAds(15855): Downloads host protobuf parser resolved
+I/YouTubeHideAds(15855): Downloads offline response hook installed
+I/YouTubeHideAds(15855): Music download current-track hook installed
+I/YouTubeHideAds(15855): Downloads policy refresh hooks installed
+I/YouTubeHideAds(15855): Downloads plain-stream request hook installed
+I/YouTubeHideAds(15855): Downloads activity command router installed
+I/YouTubeHideAds(15855): Downloads quality limit hook installed
+I/YouTubeHideAds(15855): Music welcome offer self-check passed (12 cases)
+I/YouTubeHideAds(15855): Music welcome offer binding: Ltbx;->d(Lanjl;)V
+I/YouTubeHideAds(15855): Music welcome offer hook installed
+I/YouTubeHideAds(15855): Music ad self-check passed (26 cases)
+I/YouTubeHideAds(15855): Playables typed element serializer resolved
+I/YouTubeHideAds(15855): Ad component hook installed
+I/YouTubeHideAds(15855): Fullscreen dialog hook installed
+I/YouTubeHideAds(15855): Music video ad activation hook installed
+I/YouTubeHideAds(15855): Music ad hook discovery finished
+I/YouTubeHideAds(15855): Settings lifecycle hook installed
+I/YouTubeHideAds(15855): Music settings root page hook installed
+I/YouTubeHideAds(15855): Music application ad snapshot: [1, 1, 1, 1, 1, 1, 1, 1, 1]
+I/YouTubeHideAds(15855): Music exclusive audio authorized: audio-only capability
+I/YouTubeHideAds(15855): Music Audio/Video queue captured
+I/YouTubeHideAds(15855): Music Audio/Video Activity resume callback received
+I/YouTubeHideAds(15855): Music Audio/Video Music Activity matched
+I/YouTubeHideAds(15855): Music Premium UI hidden: Upgrade tab
+I/YouTubeHideAds(15855): Music background playback authorized: kids policy
+I/YouTubeHideAds(15855): Downloads command context captured
+I/YouTubeHideAds(15855): Downloads resolver callback active
+I/YouTubeHideAds(15855): Music background playback authorized: eligibility
+I/YouTubeHideAds(15855): Music download current-track binding published
+I/YouTubeHideAds(15855): Music video ad activation suppressed
+I/YouTubeHideAds(15855): Music exclusive audio authorized: external playback restriction

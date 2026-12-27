@@ -14,13 +14,14 @@
   "setting_description": "Allow videos to continue playing when YouTube is in the background or the screen is off, including Made for Kids videos.",
   "reset": "Existing preference clear restores the true default",
   "lifecycle": "Hooks read the saved preference on each eligible evaluation. Restart YouTube after changing the setting to discard native cached capabilities and experiment values. No automatic restart or play command.",
-  "readiness": "All required roles must resolve uniquely, match typed structural relationships, pass startup checks and install successfully before any override is active",
+  "readiness": "The manager, kids, settings and player-context roles must resolve uniquely, match typed structural relationships, pass startup checks and install successfully before any override is active. The foreground resume role is optional: when it is missing or ambiguous only its own effect is left off.",
   "playback_context": "Main thread, validated regular player enum, live weak player-view reference and no visible reel_watch_player in its root. Unknown, hidden, inline or dismissing players preserve native behavior.",
   "effects": {
     "manager": "Preserve native true; authorize false-to-true only for a non-null typed argument and validated regular player context",
     "kids": "Skip only the uniquely identified kids background-policy controller, with both typed object arguments present and validated regular player context",
     "settings": "Allow the uniquely identified background settings capability when preferences and the complete binding set are ready",
-    "foreground_resume_flag": "Disable only experiment 45770945, namespace 288 for the verified int/long/boolean accessor, or the verified legacy long/boolean accessor; all other keys pass through"
+    "foreground_resume_flag": "Up to YouTube 21.49: disable only experiment 45770945, namespace 288 for the verified int/long/boolean accessor, or the verified legacy long/boolean accessor; all other keys pass through",
+    "foreground_resume_method": "YouTube 21.51 (flag removed): skip the unique no-argument void method that uses number 314951, only when the policy authorizes; otherwise call the original"
   },
   "excluded": ["Premium entitlement spoofing", "age verification", "DRM", "account security", "play/pause/stop interception", "audio-focus interception", "services", "wake locks", "resume loops", "Shorts background-playback enablement"],
   "failure": "Discovery runs once on a worker. Missing, ambiguous or changed roles and policy failures leave readiness false. Protective hooks preserve native behavior on callback errors.",

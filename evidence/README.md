@@ -1,13 +1,15 @@
 # Evidence index
 
-The latest published release is **1.4.4, versionCode 169**
-(`io.github.mrxsin.youtubehideads`, tag `v1.4.4`). The canonical source includes the landscape shopping shelf and caption placement fixes. Dated
+The latest release is **1.5.2, versionCode 172**
+(`io.github.mrxsin.youtubehideads`, tag `v1.5.2`). Dated
 directories are immutable measurements of their named builds; their prose may say canonical/installed
 relative to that session. Those statements do not identify today's source store or APK. Preserve
 original hashes, screenshots, logs and measurements when documentation changes.
 
 | Session | Builds and scope |
 | --- | --- |
+| [Release 1.5.2](release_1_5_2_20261227/README.md) | 172. Reset confirmation, version transactions, signed APK, YouTube 21.51.370 and Music 9.51.51 startup and background playback on both phones |
+| [Background playback and diagnostics](background_diagnostics_20261227/README.md) | Development build on 1.5.1 (171), YouTube 21.51.370 and Music 9.51.51: issue #34 before and after, diagnostics pages with a deliberately broken role |
 | [Caption placement with a hidden shopping shelf](../source/xax/transactions/landscape-caption-insets-20261208/README.md) | Development build on 1.4.4 (169). Physical-device reproduction, host method inspection, and a signed caption placement candidate |
 | [Landscape shopping shelf](../source/xax/transactions/landscape-commission-20261207/README.md) | Development build on 1.4.4 (169). Before and after on a Pixel 11 Pro using the same commission-tagged video |
 | [Release 1.4.4](release_1_4_4_20261207/README.md) | 169. Version transactions, signed APK, installed as an update, YouTube 21.47.483 and Music startup checks |

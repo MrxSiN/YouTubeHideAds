@@ -1,0 +1,72 @@
+I/YouTubeHideAds(15274): Playables self-check (16 cases)=true
+I/YouTubeHideAds(15274): Playables complete self-check (24 cases)=true
+I/YouTubeHideAds(15274): Player swipe self-check (28 cases)=true
+I/YouTubeHideAds(15274): Feed content self-check (72 cases)=true
+I/YouTubeHideAds(15274): Downloads protocol self-check passed (12 cases)
+I/YouTubeHideAds(15274): Downloads Music album header hook unavailable
+I/YouTubeHideAds(15274): Downloads Music menu opener hook unavailable
+I/YouTubeHideAds(15274): Downloads command hook installed
+I/YouTubeHideAds(15274): Downloads offlineability hook installed
+I/YouTubeHideAds(15274): Downloads host protobuf parser resolved
+I/YouTubeHideAds(15274): Downloads offline response hook installed
+I/YouTubeHideAds(15274): Music download current-track hook installed
+I/YouTubeHideAds(15274): Downloads policy refresh hooks installed
+I/YouTubeHideAds(15274): Downloads plain-stream request hook installed
+I/YouTubeHideAds(15274): Downloads activity command router installed
+I/YouTubeHideAds(15274): Downloads quality limit hook installed
+I/YouTubeHideAds(15274): YouTube Premium header hook installed
+I/YouTubeHideAds(15274): SponsorBlock seekbar Canvas hook installed with typed rectangle
+I/YouTubeHideAds(15274): Background playback player observer installed at startup
+I/YouTubeHideAds(15274): Shopping shelf caption inset hook installed
+I/YouTubeHideAds(15274): Ad policy self-check passed (70 cases)
+I/YouTubeHideAds(15274): Video ad activation hook installed
+I/YouTubeHideAds(15274): Player ad layout hook installed
+I/YouTubeHideAds(15274): Ad component hook installed
+I/YouTubeHideAds(15274): Premium offer unresolved/ambiguous; left unchanged
+I/YouTubeHideAds(15274): Fullscreen dialog hook installed
+I/YouTubeHideAds(15274): Typed engagement panel identifier resolved
+I/YouTubeHideAds(15274): Engagement ad panel hook installed
+I/YouTubeHideAds(15274): SponsorBlock self-check passed (277 cases)
+I/YouTubeHideAds(15274): SponsorBlock network self-check (18 cases)=true
+I/YouTubeHideAds(15274): SponsorBlock controls self-check (20 cases)=true
+I/YouTubeHideAds(15274): SponsorBlock integration self-check (67 cases)=true
+I/YouTubeHideAds(15274): SponsorBlock player hook installed
+I/YouTubeHideAds(15274): Player seek source: SEEK_SOURCE_UNKNOWN
+I/YouTubeHideAds(15274): Player video ID and seek bridge resolved
+I/YouTubeHideAds(15274): Player duration and active-generation bridge resolved
+I/YouTubeHideAds(15274): Shorts ad selection hook installed
+I/YouTubeHideAds(15274): Ad hook discovery finished
+I/YouTubeHideAds(15274): Shorts feed removal hooks installed (paired, insert, response, restore, seed)
+I/YouTubeHideAds(15274): Playables typed element serializer resolved
+I/YouTubeHideAds(15274): Feed post row filter installed
+I/YouTubeHideAds(15274): Fullscreen swipe state hook installed; touch binds to the actual player Activity
+I/YouTubeHideAds(15274): Feed context bindings resolved height=d touch=k
+I/YouTubeHideAds(15274): AI/audio self-check (60 cases)=true
+I/YouTubeHideAds(15274): Original audio hook installed: public final void atyx.a(aqzx)
+I/YouTubeHideAds(15274): Playback speed hook installed
+I/YouTubeHideAds(15274): Captions hook installed: public final void auxh.p(atjy)
+I/YouTubeHideAds(15274): Return YouTube Dislike ready
+I/YouTubeHideAds(15274): Speed button hook installed
+I/YouTubeHideAds(15274): Loop video hook installed
+I/YouTubeHideAds(15274): Tap to seek hook installed
+I/YouTubeHideAds(15274): Default video quality hooks installed
+I/YouTubeHideAds(15274): DeArrow thumbnail hook installed
+I/YouTubeHideAds(15274): Settings lifecycle hook installed
+I/YouTubeHideAds(15274): Downloads command context captured
+I/YouTubeHideAds(15274): Background playback self-check (28 cases)=true
+I/YouTubeHideAds(15274): Background playback foreground resume hook installed
+I/YouTubeHideAds(15274): Background playback hooks installed (manager, kids, settings, player context)
+I/YouTubeHideAds(15274): Player timely shelf hidden
+I/YouTubeHideAds(15274): Background playback authorized: kids policy
+I/YouTubeHideAds(15274): Feed post rows filtered
+I/YouTubeHideAds(15274): Video ad suppressed
+I/YouTubeHideAds(15274): Background playback authorized: eligibility
+I/YouTubeHideAds(15274): Captions automatic selection DEFAULT reason 2: en / .en
+I/YouTubeHideAds(15274): Video quality list: selected 720p
+I/YouTubeHideAds(15274): Player calibration playbackType=1 durationMs=213089
+I/YouTubeHideAds(15274): SponsorBlock playback generation changed
+I/YouTubeHideAds(15274): SponsorBlock hash-prefix request started
+I/YouTubeHideAds(15274): SponsorBlock controls attached to player overlay
+I/YouTubeHideAds(15274): SponsorBlock response cached
+I/YouTubeHideAds(15274): Player calibration playbackType=1 durationMs=213089
+I/YouTubeHideAds(15274): Player calibration playbackType=1 durationMs=213089

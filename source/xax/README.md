@@ -1,3 +1,10 @@
+Release **1.5.2/code 172** (store SHA-256
+`3c147aafd7426ff40165800290735b70cf6c385cdfb13b1b1e08039e303cc43f`): the reset confirmation and the version stages on the store below.
+[Transactions](transactions/release-1.5.2/README.md).
+
+The preceding change adds the [background playback fix for YouTube 21.51, truthful diagnostics and DexKit 2.3.1](transactions/background-diagnostics-20261227/README.md)
+to release 1.5.1 (store SHA-256 `9ccc372ed3072d29881e051f50e97724ff0daa7b1decf323a5fbac8f2ae5542b`).
+
 Release **1.5.1/code 171** (store SHA-256
 `4cbed2e78ce14eb6d2dd4fda594bf64979fbf09638662052fc3bd9be30105a56`): the version stages on the store below.
 [Transactions](transactions/release-1.5.1/README.md).

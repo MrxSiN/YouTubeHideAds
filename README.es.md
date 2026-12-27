@@ -45,6 +45,7 @@ Requiere Android 9 o posterior en arm64, y root para el framework. El módulo en
 
 | YouTube | Módulo | Estado |
 |---|---|---|
+| 21.51.370, YouTube Music 9.51.51 | 1.5.2 (build 172) | ✅ Funciona |
 | 21.49.127, YouTube Music 9.50.51 | 1.5.1 (build 171) | ✅ Funciona |
 | 21.49.127, YouTube Music 9.47.52 | 1.5.0 (build 170) | ✅ Funciona |
 | 21.47.483, YouTube Music 9.47.52 | 1.5.0 (build 170) | ✅ Funciona |
@@ -57,7 +58,7 @@ Requiere Android 9 o posterior en arm64, y root para el framework. El módulo en
 | 21.43.523 | 1.2.0 | ✅ Funciona |
 | 21.42.243 | 1.1.0 | ✅ Funciona |
 
-Probado en un Pixel 8 Pro y un Pixel 11 Pro con Android 17 y Vector 2.2. YouTube 21.49 ya no tiene la vista de oferta de Premium, así que Compatibilidad y diagnóstico muestra ese único interruptor como No detectado. YouTube cambia el nombre de sus clases internas en la mayoría de las
+Probado en un Pixel 8 Pro y un Pixel 11 Pro con Android 17 y Vector 2.2. YouTube cambia el nombre de sus clases internas en la mayoría de las
 actualizaciones. El módulo vuelve a encontrar sus objetivos por su estructura y desactiva una función en lugar de adivinar
 cuando no puede. Historial: [registro de cambios](CHANGELOG.md) · detalles: [compatibilidad](docs/COMPATIBILITY.md).
 

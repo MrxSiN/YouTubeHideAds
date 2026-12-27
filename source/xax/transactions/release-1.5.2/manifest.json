@@ -1,0 +1,36 @@
+{
+  "schema": "youtubehideads-native-transactions-v1",
+  "baseline_commit": "ea4833c8e2043c9fd7e2bbec35fec81caa40e477",
+  "baseline_source_sha256": "9ccc372ed3072d29881e051f50e97724ff0daa7b1decf323a5fbac8f2ae5542b",
+  "baseline_root": "9c77aa73ad206a8a8be19ad659f086e128f8bcd8ebb95b7a174fb1dca7a8b3fd",
+  "toolchains": "../../../../toolchains.json",
+  "stages": [
+    {
+      "transaction": "00-reset-confirmation.batch",
+      "sha256": "95d85126e43a949c2ef2937cad8b0f8eb8adbc64e500e3e86409358e20cc339f",
+      "input_root": "9c77aa73ad206a8a8be19ad659f086e128f8bcd8ebb95b7a174fb1dca7a8b3fd",
+      "output_root": "ae0396079693d9803ad58c78521e8e95a7ba406dccfd672044772df08c6f69ba",
+      "output_sha256": "c982968002b56db713c7b8cf06e711cd8a5b9efa4cfcfda33b96512b8e07c4da",
+      "verification": "EXECUTED"
+    },
+    {
+      "transaction": "01-update-check.batch",
+      "sha256": "fcf15744506916e04bdc1f6d925940ae247b9201d999cb5f2273162f58306ea3",
+      "input_root": "ae0396079693d9803ad58c78521e8e95a7ba406dccfd672044772df08c6f69ba",
+      "output_root": "fbec1727f806de0e99bc0c42841dcccf2b4724f9a96c96ce3e3aa20e0a3e6fad",
+      "output_sha256": "13d95a1c7100e9f4fe376a3d184a2b605cf0f16e78c22ba35544df8229a73e29",
+      "verification": "EXECUTED"
+    },
+    {
+      "transaction": "02-version.batch",
+      "sha256": "054dab863d51d9beb90231caac09358665dce7bb07cd590bebf9bfdfe078e5f4",
+      "input_root": "fbec1727f806de0e99bc0c42841dcccf2b4724f9a96c96ce3e3aa20e0a3e6fad",
+      "output_root": "6d0b5a6640a90580f3e04aee294f0caf60867fb04b6a576a21a0cbaca2e4b2bb",
+      "output_sha256": "3c147aafd7426ff40165800290735b70cf6c385cdfb13b1b1e08039e303cc43f",
+      "verification": "EXECUTED"
+    }
+  ],
+  "final_root": "6d0b5a6640a90580f3e04aee294f0caf60867fb04b6a576a21a0cbaca2e4b2bb",
+  "final_source_sha256": "3c147aafd7426ff40165800290735b70cf6c385cdfb13b1b1e08039e303cc43f",
+  "XAX_REQUIRE_NATIVE": "1"
+}

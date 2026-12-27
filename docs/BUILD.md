@@ -1,5 +1,10 @@
 # Build
 
+Release **1.5.2 (versionCode 172)** applies two [background playback and diagnostics transactions](../source/xax/transactions/background-diagnostics-20261227/README.md)
+and three [release transactions](../source/xax/transactions/release-1.5.2/README.md) to the 1.5.1 store. Its branding archive adds the reset
+confirmation text in every language and is linked the same way with manifest `versionName` 1.5.2; it pins BLAKE3
+`e3a782a6c4d718ce0b3d98efbb877634c4e5f30e064abd4a55ac71e149687edb`. Always run `apksigner verify` on the built APK before installing it.
+
 Release **1.5.1 (versionCode 171)** applies two [release transactions](../source/xax/transactions/release-1.5.1/README.md)
 to the store after the post-1.5.0 download, review-fix and Premium shelf transactions. Its branding archive is linked
 the same way with manifest `versionName` 1.5.1; it pins BLAKE3 `23065ef309eb1069ffa5a30e7a49302c991e7e504ce60248bdddbab3cfa346cb`.
@@ -182,7 +187,7 @@ this application repository.
   Earlier builds used the generic bridge below.
 - Generic `libbrainfuckc_bridge.so`, built externally from the JNI bridge of BrainfuckCC (now BBC) with the Android
   NDK for AArch64/API 28, 16 KiB maximum page size and `-ldl`.
-- DexKit 2.3.0 arm64 `libdexkit.so` from its AAR.
+- DexKit 2.3.1 arm64 `libdexkit.so` from its AAR. Its Java classes are identical to 2.3.0, so the DEX below is unchanged.
 - A prebuilt third-party `classes.dex` combining DexKit, flatbuffers-java 23.5.26 and kotlin-stdlib
   2.4.10. D8 was used once with release/min-api 28 for these dependencies; application DEX is XAX-generated.
 - Static `branding.apk`, compiled below. It is an input archive, not the installable module.

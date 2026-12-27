@@ -162,6 +162,7 @@
     <string name="s_report_skipped_segments_17140a">"スキップしたセグメントを報告"</string>
     <string name="s_reset_to_defaults_ddefe4">"デフォルトに戻す"</string>
     <string name="s_restore_recommended_defaults_28547e">"推奨のデフォルトに戻す"</string>
+    <string name="s_reset_confirm">"YouTube Hide Ads のすべての設定がデフォルトに戻ります。この操作は元に戻せません。"</string>
     <string name="s_review_segment_f0e913">"セグメントを確認"</string>
     <string name="s_save_button_991973">"保存ボタン"</string>
     <string name="s_save_efc007">"保存"</string>

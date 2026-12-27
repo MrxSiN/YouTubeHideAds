@@ -1,3 +1,48 @@
+# YouTube Hide Ads v1.5.2
+
+## What's new since 1.5.1
+
+- **Background playback** works again on YouTube 21.51 (issue #34).
+- **Compatibility & diagnostics** shows OK only when every hook a feature needs was installed. YouTube Music now has
+  this page too, at the end of the module's settings.
+- **Exclusive audio playback** works again on YouTube Music 9.51.
+- **Reset to defaults** asks for confirmation before it clears your settings.
+- DexKit updated to 2.3.1.
+
+### Known issues
+
+- OK on Compatibility & diagnostics means the feature's hooks were installed, not that it was tried in use.
+- On YouTube 21.51, a video may not resume by itself after you close a Short opened over it. This was not tested.
+- In-app YouTube Music downloads can still end in Music's error state; tapping Download again resubmits them.
+- SponsorBlock, Return YouTube Dislike and DeArrow are YouTube only.
+- Free Download Manager saves downloads from **Download with another app** as `untitled.mp4`.
+- AdGuard and similar apps with a system HTTPS certificate stop SponsorBlock, dislikes, Audio/Video search and the
+  update check from connecting. [Details](README.md#sponsorblock-or-update-check-never-connects).
+
+### Verified
+
+Pixel 8 Pro (development device) and Pixel 11 Pro (release validation device) with YouTube 21.51.370, YouTube Music
+9.51.51, Android 17 and Vector: startup self-checks, and playback after Home and with the screen off in both apps.
+[Release checks](evidence/release_1_5_2_20261227/README.md) ·
+[background playback and diagnostics](evidence/background_diagnostics_20261227/README.md).
+
+Other app versions, devices and 32-bit/x86 ABIs are not certified. The APK is arm64-v8a only.
+
+### Version metadata
+
+- Version name: `1.5.2`
+- Android version code: `172`
+- Package: `io.github.mrxsin.youtubehideads`
+- Git tag: `v1.5.2`
+- APK filename: `YouTubeHideAds-v1.5.2.apk`
+- APK SHA-256: `11d1951e80be6d4eb9a898eb9f2c727afb09fde29d9a0ae8e40944ddd019f5df`
+- Signing certificate SHA-256: `1218cf622afdf8ecec0d46b7a13b6377013d865ec7dc86303098a27a065e4c0f`
+
+### Installing
+
+Install the APK over 1.4.1 or newer; settings are kept in each app's data. Coming from 1.4.0 or older, uninstall
+first (the signing key changed in 1.4.1), install, then enable the module again for YouTube and YouTube Music.
+
 # YouTube Hide Ads v1.5.1
 
 ## What's new since 1.5.0

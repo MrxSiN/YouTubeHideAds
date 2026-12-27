@@ -162,6 +162,7 @@
     <string name="s_report_skipped_segments_17140a">"回報已略過的片段"</string>
     <string name="s_reset_to_defaults_ddefe4">"還原為預設值"</string>
     <string name="s_restore_recommended_defaults_28547e">"還原建議的預設值"</string>
+    <string name="s_reset_confirm">"所有 YouTube Hide Ads 設定都會還原為預設值，此操作無法復原。"</string>
     <string name="s_review_segment_f0e913">"檢查片段"</string>
     <string name="s_save_button_991973">"儲存按鈕"</string>
     <string name="s_save_efc007">"儲存"</string>

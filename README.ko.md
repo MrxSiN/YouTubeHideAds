@@ -45,6 +45,7 @@ arm64 기기의 Android 9 이상과 프레임워크용 root가 필요합니다. 
 
 | YouTube | 모듈 | 상태 |
 |---|---|---|
+| 21.51.370, YouTube Music 9.51.51 | 1.5.2 (build 172) | ✅ 작동 |
 | 21.49.127, YouTube Music 9.50.51 | 1.5.1 (build 171) | ✅ 작동 |
 | 21.49.127, YouTube Music 9.47.52 | 1.5.0 (build 170) | ✅ 작동 |
 | 21.47.483, YouTube Music 9.47.52 | 1.5.0 (build 170) | ✅ 작동 |
@@ -57,7 +58,7 @@ arm64 기기의 Android 9 이상과 프레임워크용 root가 필요합니다. 
 | 21.43.523 | 1.2.0 | ✅ 작동 |
 | 21.42.243 | 1.1.0 | ✅ 작동 |
 
-Android 17과 Vector 2.2가 있는 Pixel 8 Pro와 Pixel 11 Pro에서 테스트했습니다. YouTube 21.49에는 Premium 제안 화면이 없어 호환성 및 진단에서 해당 스위치 하나가 감지 안 됨으로 표시됩니다. YouTube는 대부분의 업데이트에서
+Android 17과 Vector 2.2가 있는 Pixel 8 Pro와 Pixel 11 Pro에서 테스트했습니다. YouTube는 대부분의 업데이트에서
 내부 클래스 이름을 바꿉니다. 모듈은 구조를 보고 대상을 다시 찾으며, 찾지 못하면 추측하지 않고
 해당 기능을 끕니다. 기록: [변경 내역](CHANGELOG.md) · 자세한 내용: [호환성](docs/COMPATIBILITY.md).
 
