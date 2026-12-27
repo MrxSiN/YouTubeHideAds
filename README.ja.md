@@ -45,6 +45,7 @@ arm64 の Android 9 以降と、フレームワーク用の root が必要です
 
 | YouTube | モジュール | 状態 |
 |---|---|---|
+| 21.51.370, YouTube Music 9.51.51 | 1.5.2 (build 172) | ✅ 動作 |
 | 21.49.127, YouTube Music 9.50.51 | 1.5.1 (build 171) | ✅ 動作 |
 | 21.49.127, YouTube Music 9.47.52 | 1.5.0 (build 170) | ✅ 動作 |
 | 21.47.483, YouTube Music 9.47.52 | 1.5.0 (build 170) | ✅ 動作 |
@@ -57,7 +58,7 @@ arm64 の Android 9 以降と、フレームワーク用の root が必要です
 | 21.43.523 | 1.2.0 | ✅ 動作 |
 | 21.42.243 | 1.1.0 | ✅ 動作 |
 
-Android 17 と Vector 2.2 の Pixel 8 Pro と Pixel 11 Pro で確認しています。YouTube 21.49 には Premium オファーの表示がないため、互換性と診断ではそのスイッチ 1 つだけが「未検出」と表示されます。YouTube はほとんどの
+Android 17 と Vector 2.2 の Pixel 8 Pro と Pixel 11 Pro で確認しています。YouTube はほとんどの
 アップデートで内部クラス名を変えます。モジュールは構造からもう一度対象を見つけ、見つからないときは
 推測せずにその機能をオフにします。履歴: [変更履歴](CHANGELOG.md) · 詳細: [互換性](docs/COMPATIBILITY.md)。
 

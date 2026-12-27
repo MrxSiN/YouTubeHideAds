@@ -1,7 +1,7 @@
 # Documentation
 
-Current release: **YouTube Hide Ads 1.5.1, versionCode 171** (tag `v1.5.1`).
-[Release checks](../evidence/release_1_5_1_20261216/README.md) record the APK digest, signer and scoped phone checks.
+Current release: **YouTube Hide Ads 1.5.2, versionCode 172** (tag `v1.5.2`).
+[Release checks](../evidence/release_1_5_2_20261227/README.md) record the APK digest, signer and scoped phone checks.
 Release history: [changelog](../CHANGELOG.md) · [release notes](../RELEASE_NOTES.md).
 Development builds 111 to 152 between 1.0.0 and 1.1.0, and 154 before 1.2.0, are named by build number.
 Dated evidence describes its named build, not the current checkout.
@@ -87,7 +87,7 @@ Settings and pages follow YouTube's language: English, 简体中文, 繁體中�
 Ad and SponsorBlock defaults/master gating are computed by their BF snapshots. Independent content
 and player preferences use XAX/Android defaults and final BF authorization. Turning Hide ads off
 does not disable those independent features. Settings and AI caches live in YouTube's private data.
-Reset uses the existing preference reset; clearing YouTube data also loses preferences/caches.
+**Reset to defaults** asks for confirmation; **Cancel** changes nothing. Reset uses the existing preference reset; clearing YouTube data also loses preferences/caches.
 Reload feeds for removal changes. Original audio applies to a fresh track list/controller, normally
 the next video; a manual choice on the current loaded list remains usable.
 Background playback reads its independent saved switch on each eligible call. Restart YouTube

@@ -162,6 +162,7 @@
     <string name="s_report_skipped_segments_17140a">"Сообщать о пропущенных сегментах"</string>
     <string name="s_reset_to_defaults_ddefe4">"Сбросить настройки"</string>
     <string name="s_restore_recommended_defaults_28547e">"Вернуть рекомендуемые значения"</string>
+    <string name="s_reset_confirm">"Все настройки YouTube Hide Ads вернутся к значениям по умолчанию. Это действие нельзя отменить."</string>
     <string name="s_review_segment_f0e913">"Проверка сегмента"</string>
     <string name="s_save_button_991973">"Кнопка «Сохранить»"</string>
     <string name="s_save_efc007">"Сохранить"</string>

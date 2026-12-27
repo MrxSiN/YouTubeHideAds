@@ -1,5 +1,10 @@
 # Feature coverage
 
+Release **1.5.2** (versionCode 172) restores background playback on YouTube 21.51 (issue #34) and exclusive audio on Music
+9.51, shows OK on Compatibility & diagnostics only when every hook a feature needs was installed, adds that page to Music,
+and asks for confirmation before **Reset to defaults**. [Release checks](../evidence/release_1_5_2_20261227/README.md) ·
+[background playback evidence](../evidence/background_diagnostics_20261227/README.md).
+
 Release **1.5.1** (versionCode 171) adds the quality sheet's public iOS fallback (issue #31), YouTube Music song-menu,
 album, retry and verified M4A downloads, and Home feed Premium shelf removal. Downloads were checked on the Pixel 8
 Pro. The Premium shelf was covered by a startup self-check only, because YouTube did not serve it during testing.
@@ -102,7 +107,7 @@ Evidence below retains the build on which each behavior was exercised;
 | DeArrow | Build 157: hook installed, Home thumbnails load, branding cached; titles BLOCKED |
 | Languages | 259 strings in nine languages through one lookup; rendering verified with a forced zh-CN probe |
 | SponsorBlock | Bounded retry, origin-scoped cache, ten category modes/colors, seekbar markers, manual skip/undo, preview/review/submission, votes, exclusions, statistics and settings transfer; production POSTs untested |
-| Settings and branding | Own section above Account in YouTube Settings, YouTube-style pages, Compatibility & diagnostics, persistent/reset preferences, exact YouTubeHideAds title and static shield/strike adaptive/monochrome icon |
+| Settings and branding | Own section above Account in YouTube Settings, YouTube-style pages, Compatibility & diagnostics (YouTube and Music), persistent preferences and a confirmed reset, exact YouTubeHideAds title and static shield/strike adaptive/monochrome icon |
 
 [Settings/defaults and master dependencies](README.md#settings-and-defaults) are listed centrally.
 Playables, feed filters, AI filters, swipes and original audio are independent of the ad master.

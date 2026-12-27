@@ -162,6 +162,7 @@
     <string name="s_report_skipped_segments_17140a">"Laporkan segmen yang dilewati"</string>
     <string name="s_reset_to_defaults_ddefe4">"Setel ulang ke default"</string>
     <string name="s_restore_recommended_defaults_28547e">"Pulihkan default yang disarankan"</string>
+    <string name="s_reset_confirm">"Semua setelan YouTube Hide Ads akan kembali ke default. Tindakan ini tidak dapat diurungkan."</string>
     <string name="s_review_segment_f0e913">"Tinjau segmen"</string>
     <string name="s_save_button_991973">"Tombol simpan"</string>
     <string name="s_save_efc007">"Simpan"</string>

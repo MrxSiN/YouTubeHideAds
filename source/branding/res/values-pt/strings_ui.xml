@@ -162,6 +162,7 @@
     <string name="s_report_skipped_segments_17140a">"Informar segmentos pulados"</string>
     <string name="s_reset_to_defaults_ddefe4">"Restaurar padrões"</string>
     <string name="s_restore_recommended_defaults_28547e">"Restaura os padrões recomendados"</string>
+    <string name="s_reset_confirm">"Todas as suas configurações do YouTube Hide Ads voltarão aos padrões. Esta ação não pode ser desfeita."</string>
     <string name="s_review_segment_f0e913">"Revisar segmento"</string>
     <string name="s_save_button_991973">"Botão de salvar"</string>
     <string name="s_save_efc007">"Salvar"</string>

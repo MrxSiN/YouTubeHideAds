@@ -162,6 +162,7 @@
     <string name="s_report_skipped_segments_17140a">"Laporkan segmen yang dilangkau"</string>
     <string name="s_reset_to_defaults_ddefe4">"Tetapkan semula kepada lalai"</string>
     <string name="s_restore_recommended_defaults_28547e">"Pulihkan lalai yang disyorkan"</string>
+    <string name="s_reset_confirm">"Semua tetapan YouTube Hide Ads akan kembali kepada lalai. Tindakan ini tidak boleh dibuat asal."</string>
     <string name="s_review_segment_f0e913">"Semak segmen"</string>
     <string name="s_save_button_991973">"Butang simpan"</string>
     <string name="s_save_efc007">"Simpan"</string>

@@ -45,6 +45,7 @@ Memerlukan Android 9 atau lebih baharu pada arm64, dan root untuk rangka kerja. 
 
 | YouTube | Modul | Status |
 |---|---|---|
+| 21.51.370, YouTube Music 9.51.51 | 1.5.2 (build 172) | ✅ Berfungsi |
 | 21.49.127, YouTube Music 9.50.51 | 1.5.1 (build 171) | ✅ Berfungsi |
 | 21.49.127, YouTube Music 9.47.52 | 1.5.0 (build 170) | ✅ Berfungsi |
 | 21.47.483, YouTube Music 9.47.52 | 1.5.0 (build 170) | ✅ Berfungsi |
@@ -57,7 +58,7 @@ Memerlukan Android 9 atau lebih baharu pada arm64, dan root untuk rangka kerja. 
 | 21.43.523 | 1.2.0 | ✅ Berfungsi |
 | 21.42.243 | 1.1.0 | ✅ Berfungsi |
 
-Diuji pada Pixel 8 Pro dan Pixel 11 Pro dengan Android 17 dan Vector 2.2. YouTube 21.49 tidak lagi mempunyai paparan tawaran Premium, jadi Keserasian & diagnostik memaparkan satu suis itu sebagai Tidak dikesan. YouTube menukar nama kelas dalamannya dalam kebanyakan
+Diuji pada Pixel 8 Pro dan Pixel 11 Pro dengan Android 17 dan Vector 2.2. YouTube menukar nama kelas dalamannya dalam kebanyakan
 kemas kini. Modul menemui semula sasarannya mengikut strukturnya, dan mematikan sesuatu ciri daripada meneka
 apabila tidak dapat. Sejarah: [log perubahan](CHANGELOG.md) · butiran: [keserasian](docs/COMPATIBILITY.md).
 

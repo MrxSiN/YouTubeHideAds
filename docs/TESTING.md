@@ -1,5 +1,9 @@
 # Testing
 
+Release 1.5.2 adds no packaged self-check. Reset to defaults is a device check: **Cancel** must leave the saved preferences
+unchanged, and **OK** must clear them. Back up `shared_prefs/youtubehideads.xml` first and restore it afterwards.
+[Record](../evidence/release_1_5_2_20261227/README.md).
+
 A background playback check needs more than the startup log: play a video, press Home, turn the screen off, and confirm
 Android still lists a started audio player for the app. Read logs live with `adb logcat -s YouTubeHideAds`, because a
 256 KiB log buffer can drop the startup lines within seconds. After changing the diagnostics page, also check a build

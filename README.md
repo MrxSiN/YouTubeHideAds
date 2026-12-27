@@ -50,6 +50,7 @@ Needs Android 9 or newer on arm64, and root for the framework. The module itself
 
 | YouTube | Module | Status |
 |---|---|---|
+| 21.51.370, YouTube Music 9.51.51 | 1.5.2 (build 172) | ✅ Working |
 | 21.49.127, YouTube Music 9.50.51 | 1.5.1 (build 171) | ✅ Working |
 | 21.49.127, YouTube Music 9.47.52 | 1.5.0 (build 170) | ✅ Working |
 | 21.47.483, YouTube Music 9.47.52 | 1.5.0 (build 170) | ✅ Working |
@@ -62,7 +63,7 @@ Needs Android 9 or newer on arm64, and root for the framework. The module itself
 | 21.43.523 | 1.2.0 | ✅ Working |
 | 21.42.243 | 1.1.0 | ✅ Working |
 
-Tested on a Pixel 8 Pro and a Pixel 11 Pro with Android 17 and Vector 2.2. YouTube 21.49 no longer has the Premium offer view, so Compatibility & diagnostics shows that one switch as Not detected. YouTube renames its internal classes in most
+Tested on a Pixel 8 Pro and a Pixel 11 Pro with Android 17 and Vector 2.2. YouTube renames its internal classes in most
 updates. The module finds its targets again by their structure, and turns a feature off rather than guess
 when it can't. History: [changelog](CHANGELOG.md) · details: [compatibility](docs/COMPATIBILITY.md).
 

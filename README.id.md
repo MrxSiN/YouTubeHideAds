@@ -45,6 +45,7 @@ Membutuhkan Android 9 atau lebih baru di arm64, dan root untuk framework. Moduln
 
 | YouTube | Modul | Status |
 |---|---|---|
+| 21.51.370, YouTube Music 9.51.51 | 1.5.2 (build 172) | ✅ Berfungsi |
 | 21.49.127, YouTube Music 9.50.51 | 1.5.1 (build 171) | ✅ Berfungsi |
 | 21.49.127, YouTube Music 9.47.52 | 1.5.0 (build 170) | ✅ Berfungsi |
 | 21.47.483, YouTube Music 9.47.52 | 1.5.0 (build 170) | ✅ Berfungsi |
@@ -57,7 +58,7 @@ Membutuhkan Android 9 atau lebih baru di arm64, dan root untuk framework. Moduln
 | 21.43.523 | 1.2.0 | ✅ Berfungsi |
 | 21.42.243 | 1.1.0 | ✅ Berfungsi |
 
-Diuji di Pixel 8 Pro dan Pixel 11 Pro dengan Android 17 dan Vector 2.2. YouTube 21.49 tidak lagi memiliki tampilan penawaran Premium, jadi Kompatibilitas & diagnostik menampilkan satu sakelar itu sebagai Tidak terdeteksi. YouTube mengganti nama kelas internalnya di sebagian besar
+Diuji di Pixel 8 Pro dan Pixel 11 Pro dengan Android 17 dan Vector 2.2. YouTube mengganti nama kelas internalnya di sebagian besar
 pembaruan. Modul menemukan lagi targetnya berdasarkan strukturnya, dan mematikan fitur daripada menebak
 saat tidak bisa. Riwayat: [catatan perubahan](CHANGELOG.md) · detail: [kompatibilitas](docs/COMPATIBILITY.md).
 

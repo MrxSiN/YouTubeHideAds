@@ -45,6 +45,7 @@
 
 | YouTube | 模块 | 状态 |
 |---|---|---|
+| 21.51.370, YouTube Music 9.51.51 | 1.5.2 (build 172) | ✅ 正常 |
 | 21.49.127, YouTube Music 9.50.51 | 1.5.1 (build 171) | ✅ 正常 |
 | 21.49.127, YouTube Music 9.47.52 | 1.5.0 (build 170) | ✅ 正常 |
 | 21.47.483, YouTube Music 9.47.52 | 1.5.0 (build 170) | ✅ 正常 |
@@ -57,7 +58,7 @@
 | 21.43.523 | 1.2.0 | ✅ 正常 |
 | 21.42.243 | 1.1.0 | ✅ 正常 |
 
-在运行 Android 17 和 Vector 2.2 的 Pixel 8 Pro 和 Pixel 11 Pro 上测试。YouTube 21.49 已没有 Premium 优惠视图，因此兼容性与诊断页会把这一个开关显示为未检测到。YouTube 在大多数更新中会重命名其内部类。模块会按结构重新找到目标，找不到时会关闭该功能，而不是去猜。历史：[更新日志](CHANGELOG.md) · 详情：[兼容性](docs/COMPATIBILITY.md)。
+在运行 Android 17 和 Vector 2.2 的 Pixel 8 Pro 和 Pixel 11 Pro 上测试。YouTube 在大多数更新中会重命名其内部类。模块会按结构重新找到目标，找不到时会关闭该功能，而不是去猜。历史：[更新日志](CHANGELOG.md) · 详情：[兼容性](docs/COMPATIBILITY.md)。
 
 ## 已知限制
 

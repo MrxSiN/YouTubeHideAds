@@ -162,6 +162,7 @@
     <string name="s_report_skipped_segments_17140a">"건너뛴 세그먼트 보고"</string>
     <string name="s_reset_to_defaults_ddefe4">"기본값으로 재설정"</string>
     <string name="s_restore_recommended_defaults_28547e">"권장 기본값 복원"</string>
+    <string name="s_reset_confirm">"모든 YouTube Hide Ads 설정이 기본값으로 돌아갑니다. 이 작업은 취소할 수 없습니다."</string>
     <string name="s_review_segment_f0e913">"세그먼트 검토"</string>
     <string name="s_save_button_991973">"저장 버튼"</string>
     <string name="s_save_efc007">"저장"</string>
