@@ -8,7 +8,7 @@
   "authorization": "The existing native BF AND3 bridge authorizes a preference, resolved feature and fresh context. Any malformed or failed policy reply denies the effect.",
   "exclusive_audio": {
     "capability": {"shorty":"Z", "access_flags":17, "contiguous_opcodes":[110,12,31,57,84,31,110,10]},
-    "external_controller": {"shorty":"VL", "opcodes":[113,10,56,84,31,84,31,84,84,110,12,113,12,34,112,114,10], "required_public_invokes":["j$.util.concurrent.ConcurrentHashMap.keySet", "j$.util.stream.Stream.anyMatch", "j$.util.Objects.equals"]},
+    "external_controller": {"shorty":"VL", "required_public_invokes":["j$.util.concurrent.ConcurrentHashMap.keySet", "j$.util.stream.Stream.anyMatch", "j$.util.Objects.equals"]},
     "restriction": "Unique static boolean predicate with the exact playability model parameter from the Null initialPlayabilityStatus initializer. Override only while the discovered external controller is on the bounded current stack.",
     "stack_limit":128
   },

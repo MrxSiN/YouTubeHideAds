@@ -9,6 +9,10 @@ controller's playback restriction. The shared predicate is overridden only when 
 external controller is on the current bounded stack. Its ordinary phone-player callers retain
 native behavior. This does not grant a server subscription or change offline entitlements.
 
+Music 9.51.51 changed the controller's opcodes, so 1.5.1 leaves this feature off there. The controller is now found by
+its prototype and its calls to `ConcurrentHashMap.keySet`, `Stream.anyMatch` and `Objects.equals`.
+[Evidence](../evidence/background_diagnostics_20261227/README.md).
+
 Enable Audio/Video switch lets a tap in the **left half** of Music's native Song/Video pill select
 the matching version in either direction. The right half keeps its native action: selecting a video
 version can retain Music's audio-only presentation until you use that native control. Searches use

@@ -73,7 +73,8 @@ would race its lifetime. Discovery adds no main-thread DEX scan, polling, servic
 | Regular manager | Boolean return, one reference parameter, public static, full upstream 25-opcode sequence and integer `64657230` | Preserve native true; allow native false only for a non-null argument and valid regular-player context |
 | Kids controller | Void return, int/reference/reference parameters, public final instance method, upstream eight-opcode sequence and integer `5`; second parameter is the discovered player enum, third is a reference. YouTube 21.46+: private final `void(int, boolean, boolean, boolean, ref)` (`VIZZZL`, numbers 5, 19, 3), fifth parameter a reference, queried only when the legacy shape is not unique | Skip this restriction controller only with both object arguments present and valid regular-player context |
 | Background settings | Object(Object) caller using both background-category string resource IDs, resolved by resource name; unique instance Boolean no-argument callee excluding `java.lang.Boolean` | Allow that background capability |
-| Foreground resume | Unique Boolean no-argument method using long `45770945`; unique invoked instance Boolean accessor with `(int,long,boolean)` or verified legacy `(long,boolean)` parameters | Return false only for that key, with namespace `288` for the current signature |
+| Foreground resume (optional), up to YouTube 21.49 | Unique Boolean no-argument method using long `45770945`; unique invoked instance Boolean accessor with `(int,long,boolean)` or verified legacy `(long,boolean)` parameters | Return false only for that key, with namespace `288` for the current signature |
+| Foreground resume (optional), YouTube 21.51 | The flag no longer exists. Unique void no-argument method that uses number `314951` | Skip it when the policy authorizes; otherwise call the original |
 | Player context | Enum initializer containing the fullscreen, inline and PiP names; unique typed updater on YouTube's public player View class | Observe the returned native state and retain a weak View reference |
 
 DexKit numeric matchers preserve literal types: protobuf/resource constants are Integers and
@@ -81,7 +82,9 @@ the experiment is a Long. Repeated invokes of the same accessor are deduplicated
 encoded method identity; distinct candidates still reject. Reflection confirms the static/instance
 modifiers and the kids/player enum relationship. Names such as `aqug.y` are diagnostics, never selectors.
 
-All required roles resolve and validate before installation. Relevant direct callers and methods
+The manager, kids, settings and player-context roles resolve and validate before installation. The foreground
+resume role is separate: if it is missing, only automatic resume is left to YouTube and background playback still
+installs. Up to 1.5.1 it was required, so YouTube 21.51 removing the flag turned the whole feature off (issue #34). Relevant direct callers and methods
 containing the resume experiment are deoptimized, with a 128-caller bound; failures leave readiness
 false. Hooks use libxposed's protective exception mode. Readiness becomes true only after the
 complete hook installation; callbacks from a partial installation remain inactive.
@@ -102,7 +105,15 @@ Logs include `Background playback self-check (28 cases)=true`, candidate methods
 installation, and the first authorization for each of eligibility, kids policy, settings capability
 and foreground resume. Missing/ambiguous roles and worker exceptions log native preservation.
 
-Runtime acceptance currently covers Pixel 8 Pro, Android 17, Vector 2.2/API 102 and YouTube 21.43.523
+Compatibility & diagnostics shows **OK** only after `Background playback hooks installed`, which is logged when all
+required hooks are in place. The earlier player observer line no longer counts.
+
+On YouTube 21.51 the resume hook may also stop YouTube from resuming a video after you close a Short opened over it.
+This comes from reading the host code: **NOT RUN** on a device.
+
+YouTube 21.51.370 was checked on 2026-12-27. [Evidence](../evidence/background_diagnostics_20261227/README.md).
+
+Earlier runtime acceptance covers Pixel 8 Pro, Android 17, Vector 2.2/API 102 and YouTube 21.43.523
 (build 154: the settings callee must be declared in a YouTube default-package class) and YouTube
 21.42.243. The 21.41.525 APK and legacy accessor were inspected; this change was not installed
 against that version. Pre-21.23 settings fingerprints are unsupported and fail closed.

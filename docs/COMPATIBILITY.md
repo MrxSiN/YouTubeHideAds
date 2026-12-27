@@ -1,5 +1,9 @@
 # Tested compatibility
 
+The source after 1.5.1 passed background playback in YouTube **21.51.370** and Music **9.51.51** on the Pixel 8 Pro.
+On the Pixel 11 Pro only Music was checked. Release 1.5.1 does not support background playback on YouTube 21.51 or
+exclusive audio on Music 9.51. [Evidence](../evidence/background_diagnostics_20261227/README.md).
+
 Release **1.5.1** passed YouTube and YouTube Music startup on the Pixel 8 Pro (YouTube 21.49.127) and the Pixel 11 Pro
 (YouTube 21.49.128), both with Music 9.50.51: all 18 self-checks, no crash. Only Premium offer is unresolved, as on
 1.5.0. [Release checks](../evidence/release_1_5_1_20261216/README.md).
@@ -18,9 +22,10 @@ checked by screenshot. Every other named class (`YouTubePlayerViewNotForReflecti
 `UpbMessage.jniEncode`, `FullscreenEngagementPanelCoordinatorLayout`) is present in both 21.47.483 and 21.49.127.
 Downloads, Music and gestures were not exercised on 21.49.127: **NOT RUN**.
 
-The Compatibility & diagnostics page shows **OK** for a feature whose hook was seen at startup and **Not detected**
+Up to 1.5.1, the Compatibility & diagnostics page shows **OK** for a feature whose first hook was seen at startup and **Not detected**
 otherwise; it no longer says a feature is unavailable on this YouTube version. On 21.49.127 only **Premium
-promotions** reads Not detected, because YouTube removed that view. [Transaction](../source/xax/transactions/shorts-posts-20261210/README.md).
+promotions** reads Not detected, because YouTube removed that view. After 1.5.1, OK requires every hook the feature needs, and Premium promotions
+follows the hooks that still apply. [Transaction](../source/xax/transactions/shorts-posts-20261210/README.md).
 
 Releases **1.4.2**, **1.4.3** and **1.4.4** target YouTube **21.47.483** and Music **9.47.52** on the
 Pixel 8 Pro, Android 17 and Vector. 1.4.4 passed YouTube and Music startup on that phone ([release record](../evidence/release_1_4_4_20261207/README.md)).

@@ -182,7 +182,7 @@ this application repository.
   Earlier builds used the generic bridge below.
 - Generic `libbrainfuckc_bridge.so`, built externally from the JNI bridge of BrainfuckCC (now BBC) with the Android
   NDK for AArch64/API 28, 16 KiB maximum page size and `-ldl`.
-- DexKit 2.3.0 arm64 `libdexkit.so` from its AAR.
+- DexKit 2.3.1 arm64 `libdexkit.so` from its AAR. Its Java classes are identical to 2.3.0, so the DEX below is unchanged.
 - A prebuilt third-party `classes.dex` combining DexKit, flatbuffers-java 23.5.26 and kotlin-stdlib
   2.4.10. D8 was used once with release/min-api 28 for these dependencies; application DEX is XAX-generated.
 - Static `branding.apk`, compiled below. It is an input archive, not the installable module.

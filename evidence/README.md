@@ -8,6 +8,7 @@ original hashes, screenshots, logs and measurements when documentation changes.
 
 | Session | Builds and scope |
 | --- | --- |
+| [Background playback and diagnostics](background_diagnostics_20261227/README.md) | Development build on 1.5.1 (171), YouTube 21.51.370 and Music 9.51.51: issue #34 before and after, diagnostics pages with a deliberately broken role |
 | [Caption placement with a hidden shopping shelf](../source/xax/transactions/landscape-caption-insets-20261208/README.md) | Development build on 1.4.4 (169). Physical-device reproduction, host method inspection, and a signed caption placement candidate |
 | [Landscape shopping shelf](../source/xax/transactions/landscape-commission-20261207/README.md) | Development build on 1.4.4 (169). Before and after on a Pixel 11 Pro using the same commission-tagged video |
 | [Release 1.4.4](release_1_4_4_20261207/README.md) | 169. Version transactions, signed APK, installed as an update, YouTube 21.47.483 and Music startup checks |

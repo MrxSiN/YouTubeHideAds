@@ -1,5 +1,10 @@
 # Testing
 
+A background playback check needs more than the startup log: play a video, press Home, turn the screen off, and confirm
+Android still lists a started audio player for the app. Read logs live with `adb logcat -s YouTubeHideAds`, because a
+256 KiB log buffer can drop the startup lines within seconds. After changing the diagnostics page, also check a build
+in which one role cannot be found: its row must read **Not detected**. [Record](../evidence/background_diagnostics_20261227/README.md).
+
 Release 1.5.1 adds no packaged self-check. Its YouTube and Music startup must pass the existing 18 checks. The
 Premium shelf matcher was checked once by a test-only build that ran it on seven inputs at startup
 (`Premium shelf self-check (expected 3)=3`); that build is not shipped.

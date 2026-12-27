@@ -1,5 +1,14 @@
 # Changelog
 
+## Unreleased
+
+- **Background playback** works again on YouTube 21.51 (issue #34).
+- **Compatibility & diagnostics** shows OK only when every hook a feature needs was installed. YouTube Music now has this
+  page too, at the end of the module's settings.
+- **Exclusive audio playback** works again on YouTube Music 9.51.
+- DexKit updated to 2.3.1.
+- [Transaction](source/xax/transactions/background-diagnostics-20261227/README.md) · [evidence](evidence/background_diagnostics_20261227/README.md).
+
 ## 1.5.1 — 2026-12-16 (versionCode 171)
 
 - **Downloads in YouTube:** when the usual stream lookup has no usable formats, the quality sheet tries a public iOS

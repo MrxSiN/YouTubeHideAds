@@ -1,5 +1,10 @@
 # DexKit resolution
 
+After 1.5.1, two roles stopped depending on details that YouTube changes often. The Music external audio controller is
+found by its prototype and three public library calls instead of an exact opcode run. The YouTube foreground resume
+role falls back to a prototype and one number, and no longer gates background playback.
+[Transaction](../source/xax/transactions/background-diagnostics-20261227/README.md).
+
 Music build 163 resolves the exclusive-audio capability, caller-scoped external restriction and
 native queue roles by unique structural relationships. Its gesture uses MusicActivity's public
 dispatcher, matching YouTube's existing architecture below. Missing or ambiguous roles leave the
@@ -28,7 +33,7 @@ DexKit runs once per process and resolves typed roles by structure: component pa
 seek and duration bridges, Shorts response and pager seed, the original-audio controller. Each role must match
 exactly one target; anything missing or ambiguous leaves its feature off, and the log says so.
 
-DexKit 2.3.0 is bundled as third-party DEX/native input. Discovery and reflection are XAX. This guide describes build 77; obfuscated names below are
+DexKit 2.3.1 is bundled as third-party DEX/native input. Discovery and reflection are XAX. This guide describes build 77; obfuscated names below are
 observations on YouTube 21.41.525, never hardcoded selectors. [Compatibility](COMPATIBILITY.md).
 
 | Role | Required discovery evidence |

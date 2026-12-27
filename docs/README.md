@@ -82,7 +82,7 @@ at most once a minute and only when a count changed. It stores no video IDs, his
 network calls. The Downloads page and the player Download button open the [quality sheet](DOWNLOADS.md#quality-picker-and-save-to-phone)
 (**Save to phone**, **Download in YouTube**, **Download with another app**).
 
-Settings and pages follow YouTube's language: English, 简体中文, 繁體中文, Español, Português, Русский, 日本語, 한국어, Bahasa Indonesia and Bahasa Melayu. The diagnostics page is under About → Compatibility & diagnostics; its **Report a problem** row opens a prefilled GitHub issue. The update check and its strings are English only for now.
+Settings and pages follow YouTube's language: English, 简体中文, 繁體中文, Español, Português, Русский, 日本語, 한국어, Bahasa Indonesia and Bahasa Melayu. The diagnostics page is under About → Compatibility & diagnostics (in Music, at the end of the module's page); its **Report a problem** row opens a prefilled GitHub issue. The update check and its strings are English only for now.
 
 Ad and SponsorBlock defaults/master gating are computed by their BF snapshots. Independent content
 and player preferences use XAX/Android defaults and final BF authorization. Turning Hide ads off

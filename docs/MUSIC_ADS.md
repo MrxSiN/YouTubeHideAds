@@ -54,6 +54,9 @@ entry, dialog, sections, rows, switch persistence and BF snapshot design as YouT
 is resolved by name for those shared views because its settings theme does not provide every text-style
 attribute. New Music labels have English resource defaults.
 
+**Compatibility & diagnostics** at the end of that page lists Music's own features, with OK only when every hook a
+feature needs was installed.
+
 The entry's "Settings" row inflates Music's own `preference_material` row, so it lines up with Music's rows. It is
 attached when the Settings window gains focus and again whenever Music recreates its root page
 (`SettingsHeadersFragment.onViewCreated`), so it stays after a sub-page and Back. In Music the module page uses a black
